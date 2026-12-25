@@ -24,7 +24,11 @@ TOP = {
     "CODE_OF_CONDUCT.md", "CITATION.cff", "CHANGELOG.md",
     ".gitignore", "package.json", "package-lock.json", "tsconfig.json", "vite.config.ts", "index.html",
 }
-SCRIPTS = {"check-atlas.mjs", "render-cards.mjs", "record-demo.mjs", "package_public.py", "test_package_public.py"}
+SCRIPTS = {
+    "check-atlas.mjs", "check-i18n.mjs", "build-i18n-data.mjs", "check-translations.mjs",
+    "i18n-data-lib.mjs", "i18n-data-lib.d.mts", "render-cards.mjs", "record-demo.mjs",
+    "package_public.py", "test_package_public.py",
+}
 E2E_SCRIPTS = {"smoke.spec.mjs"}
 ATLAS_SCRIPTS = {"common.py", "gen_text.py", "gen_images.py", "gen_brand.py", "gen_word_audio.py", "gen_sentence_audio.py", "gen_sfx.py", "gen_galaxy_audio.sh", "fix_blocked.py", "build_atlas.py", "build_sfx.py"}
 TEXT = {".ts", ".tsx", ".css", ".svg", ".md", ".json", ".mjs", ".js", ".py", ".html", ".csv", ".yml", ".yaml", ".cff", ".webmanifest", ""}
@@ -54,7 +58,11 @@ def allowed(rel: Path) -> bool:
     if p[0] == "docs":
         return (len(p) == 2 and rel.suffix == ".md") or (len(p) == 3 and p[1] == "assets" and rel.suffix in {".jpg", ".png", ".gif", ".webp", ".mp4"})
     if p[0] == "data":
-        return len(p) == 2 and p[1] in {"word-atlas.json", "word-atlas.csv", "README.md"}
+        if len(p) == 2 and p[1] in {"word-atlas.json", "word-atlas.csv", "README.md"}:
+            return True
+        if len(p) == 4 and p[1] == "translations" and p[2] == "id":
+            return re.fullmatch(r"\d+\.json", p[3]) is not None
+        return False
     if p[0] == ".github":
         if name in {
             ".github/workflows/check.yml",
@@ -80,6 +88,12 @@ def allowed(rel: Path) -> bool:
                 return True
             if len(sub) == 2 and sub[0] == "entries":
                 return re.fullmatch(r"\d+\.json", sub[1]) is not None
+            if len(sub) >= 3 and sub[0] == "i18n" and sub[1] == "id":
+                if sub[2:] == ("index.json",):
+                    return True
+                if len(sub) == 4 and sub[2] == "entries":
+                    return re.fullmatch(r"\d+\.json", sub[3]) is not None
+                return False
             if len(sub) == 2 and sub[0] in {"img", "thumb"}:
                 return rel.suffix == ".webp"
             if len(sub) == 3 and sub[0] == "audio" and sub[1] in {"uk", "us", "ex", "ex2"}:

@@ -1,0 +1,20 @@
+{
+  "water": {
+    "src": "4bde0b2ca49d",
+    "senses": [
+      "air",
+      "menyiram"
+    ],
+    "ex": [
+      "Tolong siram tanaman sebelum kita berangkat hari ini.",
+      "Akses terhadap air minum bersih sangat penting untuk mencegah penyakit dan meningkatkan kesehatan masyarakat."
+    ],
+    "col": [
+      "air minum",
+      "air ledeng; air mengalir",
+      "kekurangan air",
+      "menyiram kebun"
+    ],
+    "tip": "Sebagai kata benda, water biasanya tidak dapat dihitung: gunakan a glass of water, bukan a water."
+  }
+}

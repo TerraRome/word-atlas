@@ -800,7 +800,7 @@ function VirtualGrid({
               <span className={`tile-lv lv-${atlas.cefr[w.cefr]}`}>
                 {atlas.cefr[w.cefr]}
               </span>
-              <span className="tile-zh">{glossFor(w, query)}</span>
+              {glossFor(w, query) && <span className="tile-zh">{glossFor(w, query)}</span>}
             </span>
           </button>,
         );
@@ -858,7 +858,7 @@ function VirtualList({
               {w.word}
             </span>
             <span className="row-ipa ipa">{w.ipa}</span>
-            <span className="row-zh">{glossFor(w, query)}</span>
+            {glossFor(w, query) && <span className="row-zh">{glossFor(w, query)}</span>}
             <span className={`row-dot ${dotState}`} />
             <Speak
               url={atlas.audio(w, accent)}

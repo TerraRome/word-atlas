@@ -75,7 +75,7 @@ export function Palette({ open, onClose }: { open: boolean; onClose: () => void 
               <span className="palette-word" lang="en">
                 {w.word}
               </span>
-              <span className="palette-zh">{gloss(w)}</span>
+              {gloss(w) && <span className="palette-zh">{gloss(w)}</span>}
               {i === sel && <CornerDownLeft size={15} className="palette-enter" />}
             </li>
           ))}
