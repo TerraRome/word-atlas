@@ -3387,6 +3387,12 @@ code {
   text-align: center;
   font-size: 12.5px;
 }
+@media (max-width: 480px) {
+  .onboard .segmented-wide button {
+    padding: 0 8px;
+    font-size: 13px;
+  }
+}
 @media (min-width: 760px) {
   .onboard {
     align-items: center;
@@ -3686,6 +3692,7 @@ a:hover .mark-needle,
   left: 0;
   right: 0;
   bottom: max(11vh, 72px);
+  padding: 0 20px;
   display: grid;
   justify-items: center;
   gap: 18px;
@@ -3693,9 +3700,9 @@ a:hover .mark-needle,
   pointer-events: none;
 }
 .splash-tag {
-  font: 600 clamp(20px, 3vw, 30px) / 1.2 "Songti SC", "STSong", "Noto Serif SC", serif;
-  letter-spacing: 0.32em;
-  padding-left: 0.32em;
+  font: 600 clamp(20px, 3vw, 30px) / 1.25 var(--serif);
+  letter-spacing: 0.08em;
+  padding-left: 0.08em;
   opacity: 0;
   transform: translateY(10px);
   filter: blur(6px);
@@ -3758,7 +3765,7 @@ a:hover .mark-needle,
   transition: opacity 0.3s;
 }
 .splash.is-open .splash-tag {
-  letter-spacing: 0.6em;
+  letter-spacing: 0.18em;
   opacity: 0;
   transition: opacity 1s 0.5s, letter-spacing 1.6s var(--ease);
 }
@@ -3793,13 +3800,15 @@ a:hover .mark-needle,
   display: grid;
   place-content: center;
   justify-items: center;
+  text-align: center;
+  padding: 0 24px;
   gap: 8px;
-  font: 700 72px "Songti SC", serif;
+  font: 700 clamp(36px, 10vw, 72px) var(--serif);
   transition: opacity 0.4s;
 }
 .splash-static small {
   font: 600 14px var(--serif);
-  letter-spacing: 0.4em;
+  letter-spacing: 0.12em;
   opacity: 0.7;
 }
 .splash.is-reduced .door {
@@ -3916,6 +3925,7 @@ a:hover .mark-needle,
 .galaxy-hud {
   position: absolute;
   left: 22px;
+  right: 60px;
   top: 20px;
   pointer-events: none;
 }
@@ -3934,7 +3944,8 @@ a:hover .mark-needle,
   margin: 10px 0 0;
   padding: 0;
   display: flex;
-  gap: 14px;
+  flex-wrap: wrap;
+  gap: 4px 14px;
   font-size: 12px;
   color: rgba(243, 236, 223, 0.6);
 }
@@ -3981,6 +3992,7 @@ a:hover .mark-needle,
   left: 0;
   right: 0;
   bottom: 16px;
+  padding: 0 16px;
   text-align: center;
   font-size: 12px;
   letter-spacing: 0.08em;
