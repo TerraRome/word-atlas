@@ -29,7 +29,7 @@ function formatMeaning(pos, text) {
   return pos ? `${pos} ${text}`.trim() : text.trim();
 }
 
-function loadOriginalDataset(rootDir) {
+export function loadOriginalDataset(rootDir) {
   const pubAtlas = path.join(rootDir, "public/atlas");
   const index = readJson(path.join(pubAtlas, "index.json"));
   const chunkCount = Math.ceil(index.count / index.chunk);
@@ -157,6 +157,138 @@ function countEquivalents(senseText) {
 }
 
 /**
+ * Validates a single word translation against its original entry.
+ * Shared by checkTranslations and the translation runner so both enforce the exact same rules.
+ */
+export function validateWordTranslation(
+  entry,
+  tr,
+  { checkFingerprint = true, prefix = entry?.id ?? "" } = {},
+) {
+  const errors = [];
+  let flag = null;
+  const label = prefix ? `${prefix}: ` : "";
+  const fail = (code, detail) => {
+    errors.push(`[${code}] ${label}${detail}`);
+  };
+
+  if (!tr || typeof tr !== "object" || Array.isArray(tr)) {
+    fail("invalid-format", "translation must be an object");
+    return { ok: false, errors, flag };
+  }
+
+  // Fingerprint
+  if (checkFingerprint) {
+    if (typeof tr.src !== "string" || !tr.src.trim()) {
+      fail("empty-field", "missing or empty src fingerprint");
+    } else {
+      const expectedSrc = fingerprint(entry);
+      if (tr.src !== expectedSrc) {
+        fail("stale-fingerprint", `src "${tr.src}" != expected "${expectedSrc}"`);
+      }
+    }
+  }
+
+  // Senses
+  if (!Array.isArray(tr.senses)) {
+    fail("length-mismatch", "senses must be an array");
+  } else {
+    if (tr.senses.length !== entry.senses.length) {
+      fail("length-mismatch", `senses length ${tr.senses.length} != ${entry.senses.length}`);
+    }
+    tr.senses.forEach((s, i) => {
+      if (typeof s !== "string" || !s.trim()) {
+        fail("empty-field", `senses[${i}] is empty`);
+        return;
+      }
+      if (HAN_RE.test(s)) {
+        fail("chinese-text", `senses[${i}] contains Chinese characters`);
+      }
+      if (POS_PREFIX_RE.test(s.trim())) {
+        fail("pos-in-sense", `senses[${i}] should not include part-of-speech label`);
+      }
+      const count = countEquivalents(s);
+      if (count < 1 || count > 3) {
+        fail("sense-count", `senses[${i}] has ${count} equivalents (expected 1-3)`);
+      }
+    });
+  }
+
+  // Examples
+  if (!Array.isArray(tr.ex)) {
+    fail("length-mismatch", "ex must be an array");
+  } else {
+    if (tr.ex.length !== entry.ex.length) {
+      fail("length-mismatch", `ex length ${tr.ex.length} != ${entry.ex.length}`);
+    }
+    tr.ex.forEach((x, i) => {
+      if (typeof x !== "string" || !x.trim()) {
+        fail("empty-field", `ex[${i}] is empty`);
+        return;
+      }
+      if (HAN_RE.test(x)) {
+        fail("chinese-text", `ex[${i}] contains Chinese characters`);
+      }
+    });
+  }
+
+  // Collocations
+  if (!Array.isArray(tr.col)) {
+    fail("length-mismatch", "col must be an array");
+  } else {
+    if (tr.col.length !== entry.col.length) {
+      fail("length-mismatch", `col length ${tr.col.length} != ${entry.col.length}`);
+    }
+    tr.col.forEach((c, i) => {
+      if (typeof c !== "string" || !c.trim()) {
+        fail("empty-field", `col[${i}] is empty`);
+        return;
+      }
+      if (HAN_RE.test(c)) {
+        fail("chinese-text", `col[${i}] contains Chinese characters`);
+      }
+      if (/[｜|]/.test(c)) {
+        fail("col-separator", `col[${i}] must contain only Indonesian meaning without separator`);
+      }
+    });
+  }
+
+  // Tip
+  const hasOrigTip = Boolean(entry.tip && entry.tip.trim());
+  if (hasOrigTip && (typeof tr.tip !== "string" || !tr.tip.trim())) {
+    fail("empty-field", "tip is empty");
+  } else if (typeof tr.tip === "string" && HAN_RE.test(tr.tip)) {
+    fail("chinese-text", "tip contains Chinese characters");
+  }
+
+  // Note
+  const hasOrigNote = Boolean(entry.note && entry.note.trim());
+  if (hasOrigNote && (typeof tr.note !== "string" || !tr.note.trim())) {
+    fail("empty-field", "note is required because original entry has a note");
+  } else if (tr.note !== undefined) {
+    if (typeof tr.note !== "string" || !tr.note.trim()) {
+      fail("empty-field", "note is empty");
+    } else if (HAN_RE.test(tr.note)) {
+      fail("chinese-text", "note contains Chinese characters");
+    }
+  }
+
+  // Flag
+  if (tr.flag !== undefined) {
+    if (typeof tr.flag !== "string" || !tr.flag.trim()) {
+      fail("empty-field", "flag is empty");
+    } else {
+      if (HAN_RE.test(tr.flag)) {
+        fail("chinese-text", "flag contains Chinese characters");
+      }
+      flag = tr.flag;
+    }
+  }
+
+  return { ok: errors.length === 0, errors, flag };
+}
+
+/**
  * Validates `data/translations/id/` against the original dataset and verifies
  * `public/atlas/i18n/id/` generated files are present and up to date.
  */
@@ -200,115 +332,13 @@ export function checkTranslations(rootDir, { final = false } = {}) {
       seenIds.add(id);
 
       const { entry } = orig;
-      if (!tr || typeof tr !== "object" || Array.isArray(tr)) {
-        fail("invalid-format", `${fileName}:${id}: translation must be an object`);
-        continue;
-      }
-
-      // Fingerprint
-      if (typeof tr.src !== "string" || !tr.src.trim()) {
-        fail("empty-field", `${fileName}:${id}: missing or empty src fingerprint`);
-      } else {
-        const expectedSrc = fingerprint(entry);
-        if (tr.src !== expectedSrc) {
-          fail("stale-fingerprint", `${fileName}:${id}: src "${tr.src}" != expected "${expectedSrc}"`);
-        }
-      }
-
-      // Senses
-      if (!Array.isArray(tr.senses)) {
-        fail("length-mismatch", `${fileName}:${id}: senses must be an array`);
-      } else {
-        if (tr.senses.length !== entry.senses.length) {
-          fail("length-mismatch", `${fileName}:${id}: senses length ${tr.senses.length} != ${entry.senses.length}`);
-        }
-        tr.senses.forEach((s, i) => {
-          if (typeof s !== "string" || !s.trim()) {
-            fail("empty-field", `${fileName}:${id}: senses[${i}] is empty`);
-            return;
-          }
-          if (HAN_RE.test(s)) {
-            fail("chinese-text", `${fileName}:${id}: senses[${i}] contains Chinese characters`);
-          }
-          if (POS_PREFIX_RE.test(s.trim())) {
-            fail("pos-in-sense", `${fileName}:${id}: senses[${i}] should not include part-of-speech label`);
-          }
-          const count = countEquivalents(s);
-          if (count < 1 || count > 3) {
-            fail("sense-count", `${fileName}:${id}: senses[${i}] has ${count} equivalents (expected 1-3)`);
-          }
-        });
-      }
-
-      // Examples
-      if (!Array.isArray(tr.ex)) {
-        fail("length-mismatch", `${fileName}:${id}: ex must be an array`);
-      } else {
-        if (tr.ex.length !== entry.ex.length) {
-          fail("length-mismatch", `${fileName}:${id}: ex length ${tr.ex.length} != ${entry.ex.length}`);
-        }
-        tr.ex.forEach((x, i) => {
-          if (typeof x !== "string" || !x.trim()) {
-            fail("empty-field", `${fileName}:${id}: ex[${i}] is empty`);
-            return;
-          }
-          if (HAN_RE.test(x)) {
-            fail("chinese-text", `${fileName}:${id}: ex[${i}] contains Chinese characters`);
-          }
-        });
-      }
-
-      // Collocations
-      if (!Array.isArray(tr.col)) {
-        fail("length-mismatch", `${fileName}:${id}: col must be an array`);
-      } else {
-        if (tr.col.length !== entry.col.length) {
-          fail("length-mismatch", `${fileName}:${id}: col length ${tr.col.length} != ${entry.col.length}`);
-        }
-        tr.col.forEach((c, i) => {
-          if (typeof c !== "string" || !c.trim()) {
-            fail("empty-field", `${fileName}:${id}: col[${i}] is empty`);
-            return;
-          }
-          if (HAN_RE.test(c)) {
-            fail("chinese-text", `${fileName}:${id}: col[${i}] contains Chinese characters`);
-          }
-          if (/[｜|]/.test(c)) {
-            fail("col-separator", `${fileName}:${id}: col[${i}] must contain only Indonesian meaning without separator`);
-          }
-        });
-      }
-
-      // Tip
-      const hasOrigTip = Boolean(entry.tip && entry.tip.trim());
-      if (hasOrigTip && (typeof tr.tip !== "string" || !tr.tip.trim())) {
-        fail("empty-field", `${fileName}:${id}: tip is empty`);
-      } else if (typeof tr.tip === "string" && HAN_RE.test(tr.tip)) {
-        fail("chinese-text", `${fileName}:${id}: tip contains Chinese characters`);
-      }
-
-      // Note
-      const hasOrigNote = Boolean(entry.note && entry.note.trim());
-      if (hasOrigNote && (typeof tr.note !== "string" || !tr.note.trim())) {
-        fail("empty-field", `${fileName}:${id}: note is required because original entry has a note`);
-      } else if (tr.note !== undefined) {
-        if (typeof tr.note !== "string" || !tr.note.trim()) {
-          fail("empty-field", `${fileName}:${id}: note is empty`);
-        } else if (HAN_RE.test(tr.note)) {
-          fail("chinese-text", `${fileName}:${id}: note contains Chinese characters`);
-        }
-      }
-
-      // Flag
-      if (tr.flag !== undefined) {
-        if (typeof tr.flag !== "string" || !tr.flag.trim()) {
-          fail("empty-field", `${fileName}:${id}: flag is empty`);
-        } else {
-          if (HAN_RE.test(tr.flag)) {
-            fail("chinese-text", `${fileName}:${id}: flag contains Chinese characters`);
-          }
-          flaggedWords.push({ id, flag: tr.flag });
-        }
+      const res = validateWordTranslation(entry, tr, {
+        checkFingerprint: true,
+        prefix: `${fileName}:${id}`,
+      });
+      for (const err of res.errors) errors.push(err);
+      if (res.flag !== null) {
+        flaggedWords.push({ id, flag: res.flag });
       }
     }
   }

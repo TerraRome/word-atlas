@@ -1,0 +1,65 @@
+{
+  "herculean": {
+    "src": "0f3210fc47ce",
+    "senses": [
+      "sangat berat; luar biasa berat"
+    ],
+    "ex": [
+      "Memindahkan sofa raksasa itu ke lantai atas benar-benar tugas yang sangat berat.",
+      "Memulihkan jaringan transportasi setelah banjir meluas memerlukan upaya yang sangat berat dari para insinyur, pemerintah daerah, dan relawan."
+    ],
+    "col": [
+      "tugas yang sangat berat",
+      "upaya yang sangat berat"
+    ],
+    "tip": "Berasal dari tokoh mitologi Hercules; kata ini juga sering ditulis dengan huruf kapital Herculean."
+  },
+  "delusive": {
+    "src": "7e547866a319",
+    "senses": [
+      "semu; menyesatkan; memperdaya"
+    ],
+    "ex": [
+      "Cermin itu menciptakan kesan semu seolah ruangan lebih luas.",
+      "Keuntungan ekonomi awal dapat menciptakan rasa aman yang semu jika pemerintah mengabaikan kelemahan mendasar dalam keuangan publik."
+    ],
+    "col": [
+      "harapan semu",
+      "tampilan yang menyesatkan",
+      "rasa aman yang semu"
+    ],
+    "tip": "Bernada formal dan jarang dipakai; dalam bahasa sehari-hari, misleading atau deceptive lebih umum digunakan."
+  },
+  "vindicate": {
+    "src": "0d29bf04cfdf",
+    "senses": [
+      "membuktikan tidak bersalah; membenarkan"
+    ],
+    "ex": [
+      "Rekaman kamera keamanan itu membuktikan petugas kebersihan yang dituduh mencuri tidak bersalah.",
+      "Penurunan signifikan angka kecelakaan lalu lintas tampaknya membenarkan keputusan dewan untuk menurunkan batas kecepatan."
+    ],
+    "col": [
+      "membenarkan suatu keputusan",
+      "membenarkan suatu pendekatan",
+      "merasa terbukti benar"
+    ],
+    "tip": "vindicate menekankan pembuktian kebenaran lewat bukti atau hasil nyata, bukan sekadar pembelaan lisan."
+  },
+  "alluvial": {
+    "src": "597aa7677dc6",
+    "senses": [
+      "aluvial"
+    ],
+    "ex": [
+      "Sayuran kami tumbuh dengan baik di tanah aluvial yang subur.",
+      "Dataran aluvial sering mendukung pertanian intensif karena sungai mengendapkan sedimen subur di seluruh wilayah dataran rendah tersebut."
+    ],
+    "col": [
+      "tanah aluvial",
+      "endapan aluvial",
+      "dataran aluvial"
+    ],
+    "tip": "Sering menerangkan kata seperti soil, plain, atau deposits untuk merujuk pada endapan yang terbentuk oleh aliran air."
+  }
+}

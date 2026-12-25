@@ -1,5 +1,26 @@
 export function fingerprint(entry: Record<string, unknown>): string;
 
+export interface WordValidationResult {
+  ok: boolean;
+  errors: string[];
+  flag: string | null;
+}
+
+export function validateWordTranslation(
+  entry: Record<string, unknown>,
+  tr: unknown,
+  options?: { checkFingerprint?: boolean; prefix?: string },
+): WordValidationResult;
+
+export interface OriginalDataset {
+  index: Record<string, unknown>;
+  chunkCount: number;
+  chunks: Record<string, unknown>[][];
+  byId: Map<string, { entry: Record<string, unknown>; chunk: number }>;
+}
+
+export function loadOriginalDataset(rootDir: string): OriginalDataset;
+
 export interface BuildResult {
   total: number;
   translated: number;

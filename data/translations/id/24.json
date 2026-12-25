@@ -1,0 +1,21 @@
+{
+  "trade": {
+    "src": "a21a42e62e8f",
+    "senses": [
+      "perdagangan; jual beli",
+      "berdagang; memperdagangkan; menukar",
+      "pekerjaan terampil; keahlian"
+    ],
+    "ex": [
+      "Saat makan siang, aku menukar apelku dengan buah pir.",
+      "Perdagangan internasional dapat menciptakan lapangan kerja, tetapi pemerintah harus memastikan para pekerja menerima upah yang adil dan perlindungan yang memadai."
+    ],
+    "col": [
+      "perdagangan internasional",
+      "perjanjian perdagangan",
+      "berdagang dengan",
+      "mempelajari suatu keahlian"
+    ],
+    "tip": "Pola trade A for B berarti 'menukar A dengan B', sedangkan by trade berarti 'berdasarkan profesi atau pekerjaan'."
+  }
+}

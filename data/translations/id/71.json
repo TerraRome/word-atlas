@@ -1,0 +1,100 @@
+{
+  "strew": {
+    "src": "cb9dbfc5f472",
+    "senses": [
+      "menaburkan; menyebarkan; menyerakkan"
+    ],
+    "ex": [
+      "Anak-anak menaburkan kelopak bunga di sepanjang jalan setapak taman.",
+      "Pengunjung yang menyerakkan sampah di pantai mengancam satwa laut dan meningkatkan biaya pemeliharaan pesisir."
+    ],
+    "col": [
+      "menaburkan bunga",
+      "dipenuhi sampah yang berserakan",
+      "puing yang berserakan di jalan"
+    ],
+    "tip": "Bentuk lampaunya strewed dan partisipel lampaunya umumnya strewn; sering digunakan dalam kalimat pasif."
+  },
+  "manifold": {
+    "src": "cdb3076ae86a",
+    "senses": [
+      "beragam; bermacam-macam",
+      "manifold; pipa bercabang"
+    ],
+    "ex": [
+      "Manfaat menanam sayuran sendiri sangat beragam.",
+      "Beragam tantangan pertumbuhan perkotaan memerlukan kerja sama antara pemerintah daerah, pelaku usaha, dan warga."
+    ],
+    "col": [
+      "manfaat yang beragam",
+      "tantangan yang beragam",
+      "manifold knalpot"
+    ],
+    "tip": "Sebagai kata sifat, manifold bernada formal dan sering menerangkan kata benda jamak seperti benefits atau problems."
+  },
+  "strife": {
+    "src": "75c5103c1f4f",
+    "senses": [
+      "pertikaian; konflik; perselisihan"
+    ],
+    "ex": [
+      "Pertengkaran soal uang menimbulkan perselisihan terus-menerus dalam keluarga itu.",
+      "Ketimpangan ekonomi dapat memicu konflik sosial ketika masyarakat merasa tersisih dari peluang untuk hidup lebih baik."
+    ],
+    "col": [
+      "konflik sosial",
+      "pertikaian sipil",
+      "perselisihan ketenagakerjaan"
+    ],
+    "tip": "strife adalah kata benda tak terhitung bernada formal yang maknanya lebih serius daripada sekadar perdebatan biasa."
+  },
+  "ulcer": {
+    "src": "ad788f0e6053",
+    "senses": [
+      "tukak; sariawan (di mulut); borok"
+    ],
+    "ex": [
+      "Sariawan ini membuatku tidak nyaman makan jeruk segar.",
+      "Diagnosis dini tukak lambung dapat membantu pasien menerima pengobatan yang tepat dan menghindari komplikasi."
+    ],
+    "col": [
+      "tukak lambung",
+      "sariawan",
+      "tukak peptik"
+    ],
+    "tip": "ulcer adalah kata benda dapat dihitung dan sering digabung dengan nama bagian tubuh, misalnya mouth ulcer untuk 'sariawan'."
+  },
+  "tetrad": {
+    "src": "20d3eabf3b6c",
+    "senses": [
+      "kelompok empat; gugus empat",
+      "tetrad (biologi)"
+    ],
+    "ex": [
+      "Di bawah mikroskop, kami melihat kelompok empat sel.",
+      "Selama meiosis, setiap tetrad memungkinkan pertukaran materi genetik antarkromosom berpasangan, yang berkontribusi pada keanekaragaman hayati."
+    ],
+    "col": [
+      "kelompok empat sel",
+      "pembentukan tetrad",
+      "analisis tetrad"
+    ],
+    "tip": "Istilah khusus; dalam biologi, tetrad terdiri atas empat kromatid."
+  },
+  "plaintive": {
+    "src": "49e50716e557",
+    "senses": [
+      "pilu; sayu; meratap"
+    ],
+    "ex": [
+      "Terdengar suara pilu dari anak kucing di luar pintu kami.",
+      "Musisi tersebut menggunakan melodi yang pilu untuk menyampaikan kesepian yang dialami orang-orang yang tinggal jauh dari rumah."
+    ],
+    "col": [
+      "tangisan pilu",
+      "suara sayu",
+      "melodi pilu"
+    ],
+    "tip": "Umumnya digunakan untuk menggambarkan kesedihan yang terdengar pada suara, nada bicara, atau melodi."
+  }
+}

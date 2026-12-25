@@ -1,0 +1,39 @@
+{
+  "quality": {
+    "src": "23f2c196b234",
+    "senses": [
+      "kualitas; mutu",
+      "sifat; ciri khas",
+      "berkualitas; bermutu"
+    ],
+    "ex": [
+      "Kualitas sepatu ini mengejutkanku kalau melihat harganya.",
+      "Pemerintah perlu meningkatkan kualitas transportasi umum sebelum mendorong masyarakat untuk berhenti mengemudi."
+    ],
+    "col": [
+      "kualitas tinggi",
+      "kualitas hidup",
+      "sifat kepemimpinan",
+      "pengendalian mutu"
+    ],
+    "tip": "quality umumnya tidak dapat dihitung saat berarti 'mutu', tetapi dapat dihitung saat berarti 'sifat' atau 'ciri khas'."
+  },
+  "jumper": {
+    "src": "5ca91445d520",
+    "senses": [
+      "sweter",
+      "pelompat",
+      "gaun tanpa lengan"
+    ],
+    "ex": [
+      "Aku mengemas sweter hangat untuk perjalanan berkemah.",
+      "Mengenakan sweter di dalam ruangan dapat mengurangi kebutuhan pemanas selama bulan-bulan yang lebih dingin."
+    ],
+    "col": [
+      "sweter wol",
+      "memakai sweter",
+      "pelompat tinggi"
+    ],
+    "tip": "Dalam bahasa Inggris UK, jumper berarti 'sweter'; bahasa Inggris US umumnya memakai sweater, sedangkan jumper merujuk pada gaun tanpa lengan."
+  }
+}

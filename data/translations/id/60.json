@@ -1,0 +1,37 @@
+{
+  "overlap": {
+    "src": "1ab3ab9f561d",
+    "senses": [
+      "tumpang tindih; bertumpuk sebagian",
+      "bagian yang tumpang tindih; kesamaan"
+    ],
+    "ex": [
+      "Tirai itu bertumpuk sebagian di tengah jendela.",
+      "Mata kuliah di universitas sering memiliki materi yang tumpang tindih sehingga mahasiswa dapat menelusuri keterkaitan antarbidang ilmu."
+    ],
+    "col": [
+      "tumpang tindih dengan",
+      "tumpang tindih yang besar",
+      "tanggung jawab yang tumpang tindih"
+    ],
+    "tip": "Tekanan suara kata kerjanya di suku kata akhir dan kata bendanya di awal; bentuk lampaunya overlapped."
+  },
+  "hawk": {
+    "src": "50e963bdadb7",
+    "senses": [
+      "elang",
+      "tokoh garis keras",
+      "menjajakan; mengasongkan"
+    ],
+    "ex": [
+      "Seekor elang berputar-putar perlahan di atas ladang terbuka.",
+      "Melindungi habitat hutan membantu menjaga populasi elang yang berperan penting dalam mengendalikan jumlah mamalia kecil."
+    ],
+    "col": [
+      "mengawasi seseorang dengan sangat ketat",
+      "tokoh garis keras kebijakan luar negeri",
+      "menjajakan barang"
+    ],
+    "tip": "Dalam politik, hawk berarti 'tokoh garis keras', berlawanan dengan dove yang pro-perdamaian."
+  }
+}
