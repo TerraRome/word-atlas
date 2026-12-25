@@ -2,20 +2,35 @@ export type Accent = "uk" | "us";
 
 /**
  * Compact row from atlas/index.json: [id, word, zh, ipa, cefr, topic, media,
- * more]. `zh` is the first sense (what the grid shows); `more` carries the
- * remaining senses, `pos zh` joined with `|`, so Chinese search can reach past
- * the headword's first meaning. Absent on single-sense rows and old datasets.
+ * more]. `zh` is the first sense in the active language (what the grid shows);
+ * `more` carries the remaining senses, `pos meaning` joined with `|`, so search
+ * can reach past the headword's first meaning. Absent on single-sense rows and
+ * old datasets.
  */
 export type IndexRow = [string, string, string, string, number, number, number, string?];
 
+export interface IndexFile {
+  id: string;
+  name: string;
+  count: number;
+  examples: number;
+  illustrated: number;
+  chunk: number;
+  topics: [string, string][];
+  cefr: string[];
+  words: IndexRow[];
+}
+
 export interface Sense {
   pos: string;
+  /** Meaning in the active language (English definition fallback when untranslated in id mode). */
   zh: string;
   en: string;
 }
 
 export interface Example {
   en: string;
+  /** Translation in the active language (empty string when untranslated in id mode). */
   zh: string;
 }
 
@@ -46,9 +61,12 @@ export const MEDIA = { img: 1, uk: 2, us: 4, ex: 8, ex2: 16 } as const;
 export interface WordRef {
   id: string;
   word: string;
+  /** First sense in the active language (`pos meaning`). */
   zh: string;
-  /** Remaining senses as `pos zh`, separated by `|`; absent when there is one. */
+  /** Remaining senses in the active language as `pos meaning`, separated by `|`; absent when there is one. */
   more?: string;
+  /** Whether this word has a translation in the active language (always true in zh mode). */
+  translated?: boolean;
   ipa: string;
   cefr: number;
   topic: number;
