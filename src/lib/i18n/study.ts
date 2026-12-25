@@ -55,7 +55,7 @@ export const study: Record<string, string> = {
   返回今日: "Kembali ke Hari ini",
   暂停并返回: "Jeda dan kembali",
   初次见面: "Kata baru",
-  认识了: "Sudah tahu",
+  认识了: "Oke, paham",
   继续: "Lanjut",
   "它是什么意思？": "Apa artinya?",
   "看图，补全这句话": "Lihat gambar, lengkapi kalimat ini",

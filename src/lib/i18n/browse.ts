@@ -15,8 +15,7 @@ export const browse: Record<string, string> = {
   收藏: "Tersimpan",
   错词本: "Kata yang salah",
   "图鉴 · {count} 词": "Atlas · {count} kata",
-  "每个词，": "Setiap kata,",
-  "都有一幅画。": "punya satu gambar.",
+  "每个词，都有一幅画。": "Setiap kata punya satu gambar.",
   "{examples} 条原创例句 · 英美发音 · 按难度和 {topics} 个雅思话题整理":
     "{examples} contoh kalimat orisinal · Audio UK/US · Disusun menurut tingkat & {topics} topik IELTS",
   搜索单词或中文释义: "Cari kata atau artinya",

@@ -70,7 +70,7 @@ export const intro: Record<string, string> = {
   // Splash (Splash.tsx)
   "欢迎打开雅思大门，点击进入": "Word Atlas · Kosakata IELTS lewat gambar, ketuk untuk masuk",
   欢迎打开雅思大门: "Kosakata IELTS lewat gambar",
-  "点击开启 · 按任意键": "Ketuk untuk mulai · Tekan tombol apa saja",
+  "点击开启 · 按任意键": "Ketuk atau tekan tombol apa saja",
   跳过: "Lewati",
 
   // Galaxy (Galaxy.tsx) — 未学/学习中/已掌握 dipakai ulang dari browse.ts
