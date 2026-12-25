@@ -2,18 +2,35 @@
   "motivate": {
     "src": "a0b9eff0a434",
     "senses": [
-      "memotivasi; menyemangati",
-      "mendorong; melatarbelakangi"
+      "memotivasi; mendorong",
+      "melatarbelakangi; menjadi alasan"
     ],
     "ex": [
       "Berlatih bersama teman memotivasiku untuk berolahraga secara rutin.",
-      "Guru dapat memotivasi siswa untuk mendalami mata pelajaran yang sulit dengan mengaitkan materi kelas dengan pengalaman sehari-hari."
+      "Guru dapat memotivasi siswa untuk mendalami mata pelajaran yang sulit dengan menghubungkan pelajaran di kelas dengan pengalaman sehari-hari."
     ],
     "col": [
       "memotivasi seseorang untuk melakukan sesuatu",
-      "sangat termotivasi",
+      "bermotivasi tinggi",
       "didorong oleh"
     ],
-    "tip": "Pola yang umum adalah motivate someone to do something; bentuk pasif be motivated by diikuti alasan atau dorongannya."
+    "tip": "Pola yang umum digunakan adalah motivate someone to do something. Bentuk pasif be motivated by diikuti alasan atau motif."
+  },
+  "irritation": {
+    "src": "690ef9c101b3",
+    "senses": [
+      "kejengkelan; rasa kesal",
+      "iritasi; peradangan ringan"
+    ],
+    "ex": [
+      "Dia menghela napas dengan kesal saat telepon berdering lagi.",
+      "Paparan produk pembersih rumah tangga dapat menyebabkan iritasi kulit, terutama pada orang dengan kulit sensitif."
+    ],
+    "col": [
+      "iritasi kulit",
+      "iritasi mata",
+      "sumber kejengkelan"
+    ],
+    "tip": "Dapat merujuk pada emosi ('rasa kesal') maupun kondisi fisik seperti iritasi pada kulit atau mata."
   }
 }

@@ -5,15 +5,15 @@
       "rumah sakit"
     ],
     "ex": [
-      "Ia bekerja sebagai perawat di rumah sakit setempat.",
+      "Dia bekerja sebagai perawat di rumah sakit setempat.",
       "Membangun rumah sakit baru di wilayah tersebut akan meningkatkan akses layanan spesialis bagi masyarakat pedesaan."
     ],
     "col": [
       "dirawat di rumah sakit",
-      "keluar dari rumah sakit",
+      "diperbolehkan pulang dari rumah sakit",
       "rumah sakit umum",
       "staf rumah sakit"
     ],
-    "tip": "Untuk 'dirawat di rumah sakit', bahasa Inggris Inggris memakai in hospital, sedangkan bahasa Inggris Amerika memakai in the hospital."
+    "tip": "Untuk menyatakan 'dirawat di rumah sakit', bahasa Inggris UK memakai in hospital, sedangkan US memakai in the hospital."
   }
 }

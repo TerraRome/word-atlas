@@ -1,0 +1,55 @@
+{
+  "coloured": {
+    "src": "73962a31ed8e",
+    "senses": [
+      "berwarna"
+    ],
+    "ex": [
+      "Sinar matahari menembus kaca berwarna hingga ke lantai.",
+      "Guru dapat menggunakan balok berwarna untuk membantu anak usia dini mengenali pola dan mengembangkan keterampilan matematika dasar."
+    ],
+    "col": [
+      "kaca berwarna",
+      "pensil warna",
+      "berwarna cerah"
+    ],
+    "tip": "Ejaan UK adalah coloured dan ejaan US adalah colored; hindari memakainya untuk menyebut kelompok ras.",
+    "note": "Penggunaan kata ini untuk menyebut orang kulit berwarna secara umum kini dianggap usang dan menyinggung, meski di beberapa wilayah masih memiliki makna identitas khusus."
+  },
+  "least": {
+    "src": "1c5fef6b518f",
+    "senses": [
+      "paling sedikit",
+      "paling kurang; paling tidak",
+      "jumlah paling sedikit; kadar terendah"
+    ],
+    "ex": [
+      "Sup ini membutuhkan garam paling sedikit di antara semuanya.",
+      "Transportasi umum sering kali menimbulkan polusi per penumpang paling sedikit dibandingkan dengan perjalanan menggunakan mobil pribadi."
+    ],
+    "col": [
+      "setidaknya",
+      "paling murah",
+      "terutama tidak"
+    ],
+    "tip": "least adalah bentuk superlatif dari little dan dipakai untuk kata benda tidak dapat dihitung; untuk kata benda dapat dihitung, gunakan fewest."
+  },
+  "argue": {
+    "src": "1ad1731a9b0a",
+    "senses": [
+      "bertengkar; berdebat",
+      "berpendapat; berargumen"
+    ],
+    "ex": [
+      "Anak-anak itu bertengkar soal giliran siapa yang bermain.",
+      "Beberapa peneliti berpendapat bahwa transportasi umum yang terjangkau sangat penting untuk mengurangi ketimpangan di kota-kota besar."
+    ],
+    "col": [
+      "berdebat dengan seseorang",
+      "memperdebatkan sesuatu",
+      "berpendapat bahwa",
+      "mendukung dengan argumen"
+    ],
+    "tip": "Pola argue that sangat umum dalam esai IELTS untuk menyatakan pendapat yang didukung alasan, bukan berarti 'bertengkar'."
+  }
+}
