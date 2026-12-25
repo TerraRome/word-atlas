@@ -219,7 +219,7 @@ export function EntryView({
             <li key={i}>
               <span className="pos">{s.pos}</span>
               <span className="zh">{s.zh}</span>
-              {s.en && (
+              {s.en && s.en !== s.zh && (
                 <span className="en" lang="en">
                   {s.en}
                 </span>
@@ -257,7 +257,7 @@ export function EntryView({
                       className="ex-speak"
                     />
                   </p>
-                  <p className="ex-zh">{x.zh}</p>
+                  {x.zh && <p className="ex-zh">{x.zh}</p>}
                 </li>
               ))}
             </ul>

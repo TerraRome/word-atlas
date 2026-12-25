@@ -297,7 +297,7 @@ function Quiz({ step, session, onRetry }: { step: Step & { kind: QuizKind }; ses
                 entry.senses[0].zh
               )}
             </p>
-            {sentence && pending && <p className="cloze-zh">{entry.ex[0].zh}</p>}
+            {sentence && pending && entry.ex[0].zh && <p className="cloze-zh">{entry.ex[0].zh}</p>}
           </div>
         )}
         {step.kind === "listen" && (
@@ -560,7 +560,7 @@ function Summary({ session }: { session: ActiveSession }) {
             <li key={w.id} className={session.graded[w.id] === Rating.Again ? "is-wrong" : ""}>
               <Illustration src={atlas.img(w, "thumb")} word={w.word} topic={w.topic} />
               <span lang="en">{w.word}</span>
-              <small>{w.zh}</small>
+              {w.zh && <small>{w.zh}</small>}
             </li>
           ))}
         </ul>

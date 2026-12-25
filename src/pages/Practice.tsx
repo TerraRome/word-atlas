@@ -330,7 +330,7 @@ function TypingRound({ mode, entries, onExit, onAgain }: { mode: Mode; entries: 
             </p>
           </div>
         )}
-        {mode !== "word" && (
+        {mode !== "word" && (mode === "dictation" || e.ex[0].zh) && (
           <p className="typing-zh">
             {mode === "dictation" && (
               <button

@@ -272,7 +272,7 @@ function WordLookupPopover({
           size="sm"
         />
       </div>
-      <p className="lookup-pop-zh">{refw.zh}</p>
+      {refw.zh && <p className="lookup-pop-zh">{refw.zh}</p>}
       <div className="lookup-pop-foot">
         <button
           type="button"
