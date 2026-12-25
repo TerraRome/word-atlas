@@ -1,7 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { Atlas, WordRef } from "../atlas/types";
-import { damerauLevenshtein, matchSense, searchAtlas, sensesOf } from "./search";
+import { setLang } from "./i18n";
+import { damerauLevenshtein, matchedGloss, matchSense, searchAtlas, sensesOf } from "./search";
 
 const ref = (id: string, word: string, zh: string, more?: string, order = 0): WordRef => ({
   id,
@@ -95,4 +96,140 @@ test("exact, prefix, and substring hits always outrank fuzzy matches without dup
   assert.ok(res.includes("from"));
   assert.ok(res.includes("firm"));
   assert.equal(new Set(res).size, res.length);
+});
+
+const idRef = (
+  id: string,
+  word: string,
+  zh: string,
+  more?: string,
+  order = 0,
+  translated = true,
+): WordRef => ({
+  id,
+  word,
+  zh,
+  more,
+  translated,
+  ipa: "",
+  cefr: 1,
+  topic: 0,
+  media: 0,
+  order,
+});
+
+test("Indonesian meaning search finds library, rumah sakit, handles case and extra spaces", () => {
+  const library = idRef("library", "library", "n. perpustakaan", "n. koleksi; pustaka (kumpulan buku atau berkas digital)", 0);
+  const hospital = idRef("hospital", "hospital", "n. rumah sakit", undefined, 1);
+  const idAtlas = { words: [library, hospital] } as unknown as Atlas;
+
+  assert.equal(searchAtlas(idAtlas, "perpustakaan")[0]?.id, "library");
+  assert.equal(searchAtlas(idAtlas, "PERPUSTAKAAN")[0]?.id, "library");
+  assert.equal(searchAtlas(idAtlas, "rumah sakit")[0]?.id, "hospital");
+  assert.equal(searchAtlas(idAtlas, "  Rumah   Sakit  ")[0]?.id, "hospital");
+});
+
+test("Latin search ranks headword exact > meaning exact > headword prefix > meaning whole-word > partial > typo", () => {
+  const air = idRef("air", "air", "n. udara", undefined, 0);
+  const water = idRef("water", "water", "n. air", undefined, 1);
+  const airport = idRef("airport", "airport", "n. bandara", undefined, 2);
+  const beverage = idRef("beverage", "beverage", "n. air minum", undefined, 3);
+  const chair = idRef("chair", "chair", "n. kursi", undefined, 4);
+  const airdrome = idRef("hangar", "hangar", "n. airlangga", undefined, 5);
+  const liquid = idRef("liquid", "liquid", "n. cairan", undefined, 6);
+  const rankAtlas = {
+    words: [liquid, airdrome, chair, beverage, airport, water, air],
+  } as unknown as Atlas;
+
+  const res = searchAtlas(rankAtlas, "air").map((w) => w.id);
+  assert.deepEqual(res.slice(0, 4), ["air", "water", "airport", "beverage"]);
+  // Partial matches come after whole-word meaning matches: infix headword & meaning word-prefix.
+  assert.ok(res.indexOf("chair") >= 4);
+  assert.ok(res.indexOf("hangar") >= 4);
+  // Substring inside a meaning word ("cairan") must not match.
+  assert.equal(res.includes("liquid"), false);
+});
+
+test("meaning exact ignores POS labels and text in parentheses, and prefers earlier senses then shorter text", () => {
+  const library = idRef(
+    "library",
+    "library",
+    "n. perpustakaan",
+    "n. koleksi; pustaka (kumpulan buku atau berkas digital)",
+    0,
+  );
+  const archive = idRef("archive", "archive", "n. pustaka", undefined, 1);
+  const longGloss = idRef("bookroom", "bookroom", "n. pustaka; ruang baca yang sangat luas", undefined, 2);
+  const idAtlas = { words: [library, longGloss, archive] } as unknown as Atlas;
+
+  // All three are meaning exact for "pustaka": sense 0 shorter (archive) > sense 0 longer (bookroom) > sense 1 (library).
+  assert.deepEqual(
+    searchAtlas(idAtlas, "pustaka").map((w) => w.id),
+    ["archive", "bookroom", "library"],
+  );
+});
+
+test("untranslated definitions are not matched by meaning, but headwords remain searchable", () => {
+  const air = idRef("air", "air", "n. udara", undefined, 0, true);
+  const water = idRef("water", "water", "n. air", undefined, 1, true);
+  const balloon = idRef("balloon", "balloon", "n. a bag filled with hot air", undefined, 2, false);
+  const idAtlas = { words: [air, water, balloon] } as unknown as Atlas;
+
+  assert.deepEqual(
+    searchAtlas(idAtlas, "air").map((w) => w.id),
+    ["air", "water"],
+  );
+  assert.deepEqual(
+    searchAtlas(idAtlas, "balloon").map((w) => w.id),
+    ["balloon"],
+  );
+});
+
+test("part-of-speech labels never match Latin queries", () => {
+  const library = idRef("library", "library", "n. perpustakaan", "v. menyimpan", 0);
+  const soft = idRef("soft", "soft", "adj. lembut", undefined, 1);
+  const idAtlas = { words: [library, soft] } as unknown as Atlas;
+
+  assert.deepEqual(searchAtlas(idAtlas, "n"), []);
+  assert.deepEqual(searchAtlas(idAtlas, "v"), []);
+  assert.deepEqual(searchAtlas(idAtlas, "adj"), []);
+});
+
+test("zh mode searches headwords only for Latin queries", () => {
+  const water = idRef("water", "water", "n. air", undefined, 0, true);
+  const ielts = idRef("test", "test", "n. IELTS 考试", undefined, 1, true);
+  const zhAtlas = { words: [water, ielts] } as unknown as Atlas;
+
+  setLang("zh");
+  try {
+    assert.deepEqual(searchAtlas(zhAtlas, "air"), []);
+    assert.deepEqual(searchAtlas(zhAtlas, "ielts"), []);
+    assert.deepEqual(
+      searchAtlas(zhAtlas, "water").map((w) => w.id),
+      ["water"],
+    );
+    assert.deepEqual(
+      searchAtlas(zhAtlas, "考试").map((w) => w.id),
+      ["test"],
+    );
+  } finally {
+    setLang("id");
+  }
+});
+
+test("matchedGloss returns the matched sense for meaning hits and the first sense for headword hits", () => {
+  const library = idRef(
+    "library",
+    "library",
+    "n. perpustakaan",
+    "n. koleksi; pustaka (kumpulan buku atau berkas digital)",
+    0,
+  );
+  const air = idRef("air", "air", "n. udara", "v. mengudarakan", 1);
+
+  assert.equal(matchedGloss(library, "pustaka"), "n. koleksi; pustaka (kumpulan buku atau berkas digital)");
+  assert.equal(matchedGloss(library, "lib"), "n. perpustakaan");
+  assert.equal(matchedGloss(library, ""), "n. perpustakaan");
+  assert.equal(matchedGloss(air, "air"), "n. udara");
+  assert.equal(matchedGloss(wind, "缠绕"), "v. 缠绕；卷绕");
 });
