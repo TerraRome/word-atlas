@@ -26,12 +26,13 @@ TOP = {
 }
 SCRIPTS = {
     "check-atlas.mjs", "check-i18n.mjs", "build-i18n-data.mjs", "check-translations.mjs",
-    "i18n-data-lib.mjs", "i18n-data-lib.d.mts", "render-cards.mjs", "record-demo.mjs",
+    "i18n-data-lib.mjs", "i18n-data-lib.d.mts", "translate-id.mjs", "review-page.mjs",
+    "render-cards.mjs", "record-demo.mjs",
     "package_public.py", "test_package_public.py",
 }
 E2E_SCRIPTS = {"smoke.spec.mjs"}
 ATLAS_SCRIPTS = {"common.py", "gen_text.py", "gen_images.py", "gen_brand.py", "gen_word_audio.py", "gen_sentence_audio.py", "gen_sfx.py", "gen_galaxy_audio.sh", "fix_blocked.py", "build_atlas.py", "build_sfx.py"}
-TEXT = {".ts", ".tsx", ".css", ".svg", ".md", ".json", ".mjs", ".js", ".py", ".html", ".csv", ".yml", ".yaml", ".cff", ".webmanifest", ""}
+TEXT = {".ts", ".tsx", ".css", ".svg", ".md", ".json", ".mjs", ".js", ".py", ".html", ".csv", ".yml", ".yaml", ".cff", ".webmanifest", ".txt", ""}
 PATTERNS = {
     "API credential pattern": re.compile(rb"\b(?:sk[_-][A-Za-z0-9_-]{20,}|gh[pousr]_[A-Za-z0-9]{25,}|github_pat_[A-Za-z0-9_]{30,}|AKIA[A-Z0-9]{16}|xi-[A-Za-z0-9]{20,})\b"),
     "private home path": re.compile(rb"(?:/Users/|/home/)[A-Za-z0-9_.-]+/|[A-Za-z]:\\Users\\"),
@@ -59,6 +60,8 @@ def allowed(rel: Path) -> bool:
         return (len(p) == 2 and rel.suffix == ".md") or (len(p) == 3 and p[1] == "assets" and rel.suffix in {".jpg", ".png", ".gif", ".webp", ".mp4"})
     if p[0] == "data":
         if len(p) == 2 and p[1] in {"word-atlas.json", "word-atlas.csv", "README.md"}:
+            return True
+        if len(p) == 3 and p[1] == "translations" and p[2] == "pilot-100.txt":
             return True
         if len(p) == 4 and p[1] == "translations" and p[2] == "id":
             return re.fullmatch(r"\d+\.json", p[3]) is not None
