@@ -1,4 +1,5 @@
 import { t } from "../lib/i18n";
+import { localizeTopics } from "../lib/i18n/topics";
 import type { Atlas, Entry, IndexRow, WordRef } from "./types";
 import { MEDIA } from "./types";
 
@@ -72,7 +73,7 @@ export async function loadOpenAtlas(): Promise<Atlas> {
     count: idx.count,
     examples: idx.examples,
     illustrated: idx.illustrated,
-    topics: idx.topics,
+    topics: localizeTopics(idx.topics),
     cefr: idx.cefr,
     words,
     byId,
