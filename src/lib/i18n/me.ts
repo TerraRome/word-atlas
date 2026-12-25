@@ -91,9 +91,9 @@ export const me: Record<string, string> = {
   "活跃 {n} 天": "Aktif {n} hari",
   "累计答题 {n} 次": "Total {n} jawaban",
   "最长连胜 {n} 天": "Rekor beruntun {n} hari",
-  "过去 91 天每日学习热力图": "Peta panas belajar harian 91 hari terakhir",
+  "过去 91 天每日学习热力图": "Grafik aktivitas belajar 91 hari terakhir",
   "悬停或点选格子查看当日详情 · 「长期记住」指记忆稳定度超过 21 天":
-    "Arahkan atau ketuk kotak untuk detail harian · \"Hafal mantap\" berarti stabilitas ingatan > 21 hari",
+    "Sorot atau ketuk kotak untuk detail harian · \"Hafal mantap\" berarti stabilitas ingatan > 21 hari",
   少: "Sedikit",
   多: "Banyak",
 };
