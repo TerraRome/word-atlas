@@ -2,8 +2,9 @@ import { Crosshair, Minus, Plus, RotateCcw, Share2 } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useAtlas } from "../atlas/context";
 import type { WordRef } from "../atlas/types";
+import { fmtNum, t } from "../lib/i18n";
 import { openWord } from "../lib/router";
-import { cue, playFile } from "../lib/sound";
+import { cue } from "../lib/sound";
 import { isMastered } from "../store/srs";
 import { store, useStore } from "../store/store";
 import { Illustration } from "../ui/Illustration";
@@ -142,7 +143,7 @@ export function Galaxy({
     eng.setStates(states);
   }, [layout, cards, highlightSet, ignite]);
 
-  // Session summary: stars light up one after another, then a soft voice line.
+  // Session summary: stars light up one after another.
   useEffect(() => {
     const eng = engine.current;
     if (!eng || !ignite || !highlightSet.size) return;
@@ -156,10 +157,8 @@ export function Galaxy({
         if (sfx && k < 12) void cue("ignite");
       }, 1400 + k * 180),
     );
-    const voice = window.setTimeout(() => sfx && void playFile("voice-galaxy-lit.mp3", 0.9), 1600 + ids.length * 180);
     return () => {
       timers.forEach(clearTimeout);
-      clearTimeout(voice);
     };
   }, [ignite, highlightSet, layout]);
 
@@ -171,19 +170,6 @@ export function Galaxy({
       if (store.get().settings.sfx) void cue("fly");
     }
   }, [focus, layout]);
-
-  // First visit to the full galaxy: one quiet sentence explaining what it is.
-  useEffect(() => {
-    if (mode !== "full") return;
-    try {
-      if (localStorage.getItem("word-atlas:galaxy-hello")) return;
-      localStorage.setItem("word-atlas:galaxy-hello", "1");
-    } catch {
-      return;
-    }
-    const t = window.setTimeout(() => store.get().settings.sfx && void playFile("voice-galaxy-hello.mp3", 0.9), 900);
-    return () => clearTimeout(t);
-  }, [mode]);
 
   /* ---------- interaction (full mode) ---------- */
   const drag = useRef<{ x: number; y: number; moved: number; pinch?: number } | null>(null);
@@ -311,7 +297,10 @@ export function Galaxy({
         }}
         onWheel={onWheel}
         role="img"
-        aria-label={`词汇星图：${layout.n} 颗星，已点亮 ${lit} 颗。可拖动旋转、滚动缩放，点击星星打开词条。`}
+        aria-label={t("词汇星图：{total} 颗星，已点亮 {lit} 颗。可拖动旋转、滚动缩放，点击星星打开词条。", {
+          total: fmtNum(layout.n),
+          lit: fmtNum(lit),
+        })}
         tabIndex={0}
         onKeyDown={(e) => {
           const eng = engine.current;
@@ -346,28 +335,28 @@ export function Galaxy({
       )}
       <div className="galaxy-hud">
         <p>
-          <b>{lit.toLocaleString()}</b> / {layout.n.toLocaleString()} 颗星已点亮
+          <b>{fmtNum(lit)}</b> {t("/ {total} 颗星已点亮", { total: fmtNum(layout.n) })}
         </p>
         <ul className="galaxy-legend" aria-hidden="true">
           <li>
             <i className="lg-dust" />
-            未学
+            {t("未学")}
           </li>
           <li>
             <i className="lg-learning" />
-            学习中
+            {t("学习中")}
           </li>
           <li>
             <i className="lg-mastered" />
-            已掌握
+            {t("已掌握")}
           </li>
         </ul>
       </div>
       <div className="galaxy-controls">
-        <button className="icon-btn" onClick={() => engine.current && (engine.current.cam.dist = clampDist(engine.current.cam.dist * 0.8))} aria-label="放大">
+        <button className="icon-btn" onClick={() => engine.current && (engine.current.cam.dist = clampDist(engine.current.cam.dist * 0.8))} aria-label={t("放大")}>
           <Plus size={18} />
         </button>
-        <button className="icon-btn" onClick={() => engine.current && (engine.current.cam.dist = clampDist(engine.current.cam.dist * 1.25))} aria-label="缩小">
+        <button className="icon-btn" onClick={() => engine.current && (engine.current.cam.dist = clampDist(engine.current.cam.dist * 1.25))} aria-label={t("缩小")}>
           <Minus size={18} />
         </button>
         <button
@@ -377,7 +366,7 @@ export function Galaxy({
             engine.current?.replayIntro();
             if (store.get().settings.sfx) void cue("fly");
           }}
-          aria-label="回到全景"
+          aria-label={t("回到全景")}
         >
           <RotateCcw size={17} />
         </button>
@@ -392,19 +381,19 @@ export function Galaxy({
               if (store.get().settings.sfx) void cue("fly");
             }
           }}
-          aria-label="飞到一颗已点亮的星"
+          aria-label={t("飞到一颗已点亮的星")}
         >
           <Crosshair size={17} />
         </button>
         <button
           className="icon-btn"
           onClick={() => canvas.current && shareGalaxy(canvas.current, lit, layout.n, () => engine.current?.renderNow())}
-          aria-label="分享我的星图"
+          aria-label={t("分享我的星图")}
         >
           <Share2 size={17} />
         </button>
       </div>
-      <p className="galaxy-hint">拖动旋转 · 滚动缩放 · 点击星星打开词条</p>
+      <p className="galaxy-hint">{t("拖动旋转 · 滚动缩放 · 点击星星打开词条")}</p>
     </div>
   );
 }

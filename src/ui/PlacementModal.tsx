@@ -3,6 +3,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useAtlas } from "../atlas/context";
 import { play } from "../lib/audio";
+import { fmtNum, t } from "../lib/i18n";
 import {
   CEFR_CODES,
   CEFR_NAMES,
@@ -123,7 +124,7 @@ export function PlacementModal({ open, onClose, onApplied }: PlacementModalProps
   const applyLevel = useCallback(() => {
     if (!result) return;
     store.settings({ startLevel: result.startLevel, onboarded: true });
-    toast(`起点等级已设为 ${result.startCode}（${result.startName}）`, "ok");
+    toast(t("起点等级已设为 {code}（{name}）", { code: result.startCode, name: result.startName }), "ok");
     if (sfx) void cue("correct");
     onApplied?.(result);
     onClose();
@@ -209,27 +210,27 @@ export function PlacementModal({ open, onClose, onApplied }: PlacementModalProps
         className="placement-dialog"
         role="dialog"
         aria-modal="true"
-        aria-label="2 分钟词汇量定级"
+        aria-label={t("2 分钟词汇量定级")}
         tabIndex={-1}
       >
         <span className="placement-grip" aria-hidden="true" />
 
         <header className="placement-top">
           <div className="placement-top-meta">
-            <span className="eyebrow">{done ? "定级完成" : "2 分钟词汇量定级"}</span>
+            <span className="eyebrow">{done ? t("定级完成") : t("2 分钟词汇量定级")}</span>
             {!done && total > 0 && (
               <span className="placement-step" aria-live="polite">
-                第 {index + 1} / {total} 词
+                {t("第 {current} / {total} 词", { current: index + 1, total })}
               </span>
             )}
           </div>
           <div className="placement-top-actions">
             {!done && index > 0 && (
-              <button type="button" className="placement-back" onClick={stepBack} aria-label="返回上一词">
-                <ArrowLeft size={14} /> 上一词
+              <button type="button" className="placement-back" onClick={stepBack} aria-label={t("返回上一词")}>
+                <ArrowLeft size={14} /> {t("上一词")}
               </button>
             )}
-            <button type="button" className="icon-btn" onClick={onClose} aria-label="关闭定级测试">
+            <button type="button" className="icon-btn" onClick={onClose} aria-label={t("关闭定级测试")}>
               <X size={19} />
             </button>
           </div>
@@ -256,7 +257,7 @@ export function PlacementModal({ open, onClose, onApplied }: PlacementModalProps
                   url={currentAudioUrl}
                   text={current.word}
                   accent={accent}
-                  label="发音"
+                  label={t("发音")}
                   size="sm"
                   kbd="R"
                 />
@@ -266,67 +267,67 @@ export function PlacementModal({ open, onClose, onApplied }: PlacementModalProps
                 {peeking ? (
                   <div className="placement-hint" role="status">
                     <strong>{current.zh}</strong>
-                    <small>诚实自检：请按看到释义前的真实印象选择</small>
+                    <small>{t("诚实自检：请按看到释义前的真实印象选择")}</small>
                   </div>
                 ) : (
                   <button type="button" className="placement-peek-btn" onClick={togglePeek}>
                     <Eye size={14} />
-                    <span>不确定？点此偷看释义</span>
+                    <span>{t("不确定？点此偷看释义")}</span>
                     <kbd>Space</kbd>
                   </button>
                 )}
               </div>
             </section>
 
-            <div className="placement-choices" role="group" aria-label="选择你对这个词的熟悉程度">
+            <div className="placement-choices" role="group" aria-label={t("选择你对这个词的熟悉程度")}>
               <button type="button" className="placement-choice is-know" onClick={() => answer("know")}>
                 <span className="placement-choice-kbd" aria-hidden="true">
                   1
                 </span>
-                <b>认识</b>
-                <small>一眼知道意思</small>
+                <b>{t("认识")}</b>
+                <small>{t("一眼知道意思")}</small>
               </button>
               <button type="button" className="placement-choice is-fuzzy" onClick={() => answer("fuzzy")}>
                 <span className="placement-choice-kbd" aria-hidden="true">
                   2
                 </span>
-                <b>有点印象</b>
-                <small>似曾相识</small>
+                <b>{t("有点印象")}</b>
+                <small>{t("似曾相识")}</small>
               </button>
               <button type="button" className="placement-choice is-unknown" onClick={() => answer("unknown")}>
                 <span className="placement-choice-kbd" aria-hidden="true">
                   3
                 </span>
-                <b>不认识</b>
-                <small>完全陌生</small>
+                <b>{t("不认识")}</b>
+                <small>{t("完全陌生")}</small>
               </button>
             </div>
 
-            <p className="placement-foot-tip">快捷键 1 / 2 / 3 快速作答 · R 听发音 · 随时可关闭</p>
+            <p className="placement-foot-tip">{t("快捷键 1 / 2 / 3 快速作答 · R 听发音 · 随时可关闭")}</p>
           </>
         ) : result ? (
           <div className="placement-result">
-            <section className="placement-hero" aria-label="词汇量估算结果">
-              <p className="placement-hero-eyebrow">估算英语词汇量</p>
+            <section className="placement-hero" aria-label={t("词汇量估算结果")}>
+              <p className="placement-hero-eyebrow">{t("估算英语词汇量")}</p>
               <p className="placement-hero-count">
-                ~{result.estimatedVocab.toLocaleString("en-US")}
-                <small>词</small>
+                ~{fmtNum(result.estimatedVocab)}
+                <small>{t("词")}</small>
               </p>
               <div className="placement-hero-badges">
                 <span className="placement-badge placement-badge-gold">
                   <Sparkles size={13} /> CEFR {result.cefrCode} · {result.cefrName}
                 </span>
                 <span className="placement-badge placement-badge-glass">
-                  雅思参考 {result.ieltsBand}
+                  {t("雅思参考 {band}", { band: result.ieltsBand })}
                 </span>
               </div>
               <p className="placement-hero-summary">{result.summary}</p>
             </section>
 
-            <section className="placement-bars" aria-label="CEFR 六阶掌握度">
+            <section className="placement-bars" aria-label={t("CEFR 六阶掌握度")}>
               <div className="placement-bars-head">
-                <h4>CEFR 六阶掌握度</h4>
-                <span>推荐学习起点：{result.startCode}（{result.startName}）</span>
+                <h4>{t("CEFR 六阶掌握度")}</h4>
+                <span>{t("推荐学习起点：{code}（{name}）", { code: result.startCode, name: result.startName })}</span>
               </div>
               <ol className="placement-bar-list">
                 {result.levels.map((lv) => {
@@ -337,7 +338,7 @@ export function PlacementModal({ open, onClose, onApplied }: PlacementModalProps
                       <span className="placement-bar-label">
                         <span className="placement-bar-code">{lv.code}</span>
                         <span className="placement-bar-name">{lv.name}</span>
-                        {isStart && <span className="placement-bar-flag">起点</span>}
+                        {isStart && <span className="placement-bar-flag">{t("起点")}</span>}
                       </span>
                       <span className="placement-bar-track" aria-hidden="true">
                         <span
@@ -354,7 +355,7 @@ export function PlacementModal({ open, onClose, onApplied }: PlacementModalProps
 
             <div className="placement-result-actions">
               <button type="button" className="btn btn-primary btn-xl" onClick={applyLevel}>
-                <Check size={19} /> 设为我的起点等级 ({result.startCode})
+                <Check size={19} /> {t("设为我的起点等级 ({code})", { code: result.startCode })}
               </button>
               <div className="placement-result-secondary">
                 <button
@@ -363,10 +364,10 @@ export function PlacementModal({ open, onClose, onApplied }: PlacementModalProps
                   onClick={handleShare}
                   disabled={sharing}
                 >
-                  <Share2 size={17} /> {sharing ? "正在生成..." : "生成定级分享卡"}
+                  <Share2 size={17} /> {sharing ? t("正在生成...") : t("生成定级分享卡")}
                 </button>
                 <button type="button" className="btn btn-ghost" onClick={restart}>
-                  <RotateCcw size={16} /> 再测一次
+                  <RotateCcw size={16} /> {t("再测一次")}
                 </button>
               </div>
             </div>
