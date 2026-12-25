@@ -2,6 +2,7 @@ import { CheckCircle2, CloudDownload, HardDrive, Trash2, X } from "lucide-react"
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useAtlas } from "../atlas/context";
 import type { Accent, WordRef } from "../atlas/types";
+import { fmtNum, locale, t } from "../lib/i18n";
 import { useStore } from "../store/store";
 import { toast } from "./Toast";
 
@@ -68,8 +69,10 @@ function formatSize(bytes: number): string {
   if (!Number.isFinite(bytes) || bytes <= 0) return "0 MB";
   const gb = 1024 ** 3;
   const mb = 1024 ** 2;
-  if (bytes >= gb) return `${(bytes / gb).toFixed(1)} GB`;
-  return `${(bytes / mb).toFixed(1)} MB`;
+  const fmt = (v: number) =>
+    v.toLocaleString(locale(), { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  if (bytes >= gb) return `${fmt(bytes / gb)} GB`;
+  return `${fmt(bytes / mb)} MB`;
 }
 
 export function OfflinePacks() {
@@ -151,7 +154,7 @@ export function OfflinePacks() {
     }
 
     if (!tasks.length) {
-      toast(`${group.level} 当前没有可缓存的离线资源。`, "warn");
+      toast(t("{level} 当前没有可缓存的离线资源。", { level: group.level }), "warn");
       return;
     }
 
@@ -230,16 +233,16 @@ export function OfflinePacks() {
     await refreshStorage();
 
     if (signal.aborted) {
-      toast(`已取消 ${group.level} 离线包缓存`);
+      toast(t("已取消 {level} 离线包缓存", { level: group.level }));
       return;
     }
 
     if (succeeded === 0) {
-      toast(`${group.level} 离线包缓存失败，请检查网络连接。`, "warn");
+      toast(t("{level} 离线包缓存失败，请检查网络连接。", { level: group.level }), "warn");
       return;
     }
 
-    const accentLabel = accent === "uk" ? "英式" : "美式";
+    const accentLabel = accent === "uk" ? t("英式") : t("美式");
     if (failed === 0 || succeeded / total >= 0.8) {
       const key = `${atlas.id}:${group.level}`;
       const next: Record<string, CachedPackInfo> = {
@@ -250,18 +253,33 @@ export function OfflinePacks() {
       setPacks(next);
       toast(
         failed === 0
-          ? `${group.level} 离线包已缓存（${accentLabel}，${succeeded} 项）`
-          : `${group.level} 离线包缓存完成（${succeeded}/${total} 项可用）`,
+          ? t("{level} 离线包已缓存（{accent}，{count} 项）", {
+              level: group.level,
+              accent: accentLabel,
+              count: fmtNum(succeeded),
+            })
+          : t("{level} 离线包缓存完成（{done}/{total} 项可用）", {
+              level: group.level,
+              done: fmtNum(succeeded),
+              total: fmtNum(total),
+            }),
         "ok",
       );
     } else {
-      toast(`${group.level} 部分资源未获取到（已缓存 ${succeeded}/${total} 项）`, "warn");
+      toast(
+        t("{level} 部分资源未获取到（已缓存 {done}/{total} 项）", {
+          level: group.level,
+          done: fmtNum(succeeded),
+          total: fmtNum(total),
+        }),
+        "warn",
+      );
     }
   };
 
   const clearMediaCache = async () => {
     if (active || clearing) return;
-    if (!confirm("确定清理全部离线媒体缓存（发音音频与插图）？不会影响学习进度和备份。")) return;
+    if (!confirm(t("确定清理全部离线媒体缓存（发音音频与插图）？不会影响学习进度和备份。"))) return;
     setClearing(true);
     try {
       if ("caches" in window) {
@@ -276,27 +294,34 @@ export function OfflinePacks() {
       writePacks(next);
       setPacks(next);
       await refreshStorage();
-      toast("已清理离线媒体缓存", "ok");
+      toast(t("已清理离线媒体缓存"), "ok");
     } catch {
-      toast("清理离线媒体缓存失败，请稍后重试。", "warn");
+      toast(t("清理离线媒体缓存失败，请稍后重试。"), "warn");
     } finally {
       if (mountedRef.current) setClearing(false);
     }
   };
 
-  const accentLabel = accent === "uk" ? "英式" : "美式";
+  const accentLabel = accent === "uk" ? t("英式") : t("美式");
 
   return (
     <div className="offline-packs">
       <div className="offline-head">
-        <h4 className="eyebrow">CEFR 离线词包</h4>
-        <span className="offline-storage" title="浏览器本地离线存储估算">
+        <h4 className="eyebrow">{t("CEFR 离线词包")}</h4>
+        <span className="offline-storage" title={t("浏览器本地离线存储估算")}>
           <HardDrive size={14} aria-hidden="true" />
-          {storage ? `已用 ${formatSize(storage.usage)} / 可用 ${formatSize(storage.quota)}` : "浏览器未提供容量估算"}
+          {storage
+            ? t("已用 {used} / 可用 {quota}", {
+                used: formatSize(storage.usage),
+                quota: formatSize(storage.quota),
+              })
+            : t("浏览器未提供容量估算")}
         </span>
       </div>
       <p className="muted">
-        按难度预先缓存词条数据与当前发音（{accentLabel}），断网或在飞行模式下也能正常学习和听音。
+        {t("按难度预先缓存词条数据与当前发音（{accent}），断网或在飞行模式下也能正常学习和听音。", {
+          accent: accentLabel,
+        })}
       </p>
 
       <div className="offline-grid">
@@ -306,6 +331,13 @@ export function OfflinePacks() {
           const isOtherBusy = Boolean(active && !isBusy);
           const pct = isBusy && active ? Math.min(100, Math.round((active.done / Math.max(1, active.total)) * 100)) : 0;
           const sameAccentCached = record && record.accent === accent;
+          const sizeLabel =
+            g.approxMb < 1
+              ? "< 1"
+              : g.approxMb.toLocaleString(locale(), {
+                  minimumFractionDigits: 1,
+                  maximumFractionDigits: 1,
+                });
 
           return (
             <div key={g.level} className={`offline-card ${record ? "is-cached" : ""} ${isBusy ? "is-busy" : ""}`}>
@@ -314,12 +346,12 @@ export function OfflinePacks() {
                 {record && (
                   <span className="offline-badge">
                     <CheckCircle2 size={12} aria-hidden="true" />
-                    已缓存 · {record.accent === "uk" ? "英" : "美"}
+                    {t("已缓存 · {accent}", { accent: record.accent === "uk" ? t("英") : t("美") })}
                   </span>
                 )}
               </div>
               <p className="offline-meta">
-                {g.words.length.toLocaleString()} 词 · 约 {g.approxMb < 1 ? "< 1" : g.approxMb.toFixed(1)} MB
+                {t("{count} 词 · 约 {size} MB", { count: fmtNum(g.words.length), size: sizeLabel })}
               </p>
 
               {isBusy && active ? (
@@ -330,16 +362,19 @@ export function OfflinePacks() {
                     aria-valuemin={0}
                     aria-valuemax={active.total}
                     aria-valuenow={active.done}
-                    aria-label={`${g.level} 离线包缓存进度`}
+                    aria-label={t("{level} 离线包缓存进度", { level: g.level })}
                   >
                     <span style={{ width: `${pct}%` }} />
                   </div>
                   <div className="offline-progress-row">
                     <span>
-                      已缓存 {active.done} / {active.total}
+                      {t("已缓存 {done} / {total}", {
+                        done: fmtNum(active.done),
+                        total: fmtNum(active.total),
+                      })}
                     </span>
                     <button type="button" className="btn btn-ghost offline-cancel-btn" onClick={cancelDownload}>
-                      <X size={13} aria-hidden="true" /> 取消
+                      <X size={13} aria-hidden="true" /> {t("取消")}
                     </button>
                   </div>
                 </div>
@@ -351,7 +386,11 @@ export function OfflinePacks() {
                   onClick={() => void downloadLevel(g)}
                 >
                   <CloudDownload size={15} aria-hidden="true" />
-                  {sameAccentCached ? "重新校验离线包" : record ? `缓存${accentLabel}离线包` : "缓存离线包"}
+                  {sameAccentCached
+                    ? t("重新校验离线包")
+                    : record
+                      ? t("缓存{accent}离线包", { accent: accentLabel })
+                      : t("缓存离线包")}
                 </button>
               )}
             </div>
@@ -360,14 +399,14 @@ export function OfflinePacks() {
       </div>
 
       <div className="offline-foot">
-        <p className="muted">若设备空间紧张，可随时清理音频与插图缓存。</p>
+        <p className="muted">{t("若设备空间紧张，可随时清理音频与插图缓存。")}</p>
         <button
           type="button"
           className="btn btn-ghost btn-danger"
           disabled={Boolean(active) || clearing}
           onClick={() => void clearMediaCache()}
         >
-          <Trash2 size={15} aria-hidden="true" /> 清理离线媒体缓存
+          <Trash2 size={15} aria-hidden="true" /> {t("清理离线媒体缓存")}
         </button>
       </div>
     </div>
