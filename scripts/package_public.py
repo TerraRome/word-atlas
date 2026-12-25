@@ -26,7 +26,7 @@ TOP = {
 }
 SCRIPTS = {
     "check-atlas.mjs", "check-i18n.mjs", "build-i18n-data.mjs", "check-translations.mjs",
-    "i18n-data-lib.mjs", "i18n-data-lib.d.ts", "render-cards.mjs", "record-demo.mjs",
+    "i18n-data-lib.mjs", "i18n-data-lib.d.mts", "render-cards.mjs", "record-demo.mjs",
     "package_public.py", "test_package_public.py",
 }
 E2E_SCRIPTS = {"smoke.spec.mjs"}
