@@ -1,29 +1,28 @@
 import { CheckCircle2, CloudDownload, HardDrive, Trash2, X } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useAtlas } from "../atlas/context";
-import type { Accent, WordRef } from "../atlas/types";
+import type { WordRef } from "../atlas/types";
 import { fmtNum, locale, t } from "../lib/i18n";
 import { useStore } from "../store/store";
+import {
+  buildPackTasks,
+  clearAtlasPacks,
+  DATA_CACHE,
+  estimatePackMb,
+  getCachedPack,
+  isJsonContentType,
+  isOfflineCacheKey,
+  MEDIA_CACHE,
+  packStorageKey,
+  type CachedPackInfo,
+} from "./offlinePackUtils";
 import { toast } from "./Toast";
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, "");
 const ATLAS_BASE = (import.meta.env.VITE_ATLAS_BASE_URL || `${BASE}/atlas`).replace(/\/$/, "");
 const CHUNK_SIZE = 100;
 const CONCURRENCY = 6;
-const DATA_CACHE = "atlas-v2-data";
-const MEDIA_CACHE = "atlas-v2-media";
 const PACKS_KEY = "word-atlas:offline-packs";
-
-/** Average entry chunk (~90 KB) and word pronunciation MP3 (~14 KB) for size estimation. */
-const EST_CHUNK_KB = 90;
-const EST_AUDIO_KB = 14;
-
-interface CachedPackInfo {
-  accent: Accent;
-  at: number;
-  cached: number;
-  total: number;
-}
 
 interface ActiveDownload {
   level: string;
@@ -78,6 +77,7 @@ function formatSize(bytes: number): string {
 export function OfflinePacks() {
   const atlas = useAtlas();
   const accent = useStore((s) => s.settings.accent);
+  const lang = useStore((s) => s.settings.lang);
   const [packs, setPacks] = useState<Record<string, CachedPackInfo>>(() => readPacks());
   const [active, setActive] = useState<ActiveDownload | null>(null);
   const [clearing, setClearing] = useState(false);
@@ -123,17 +123,16 @@ export function OfflinePacks() {
         if (atlas.audio(w, accent)) audioCount += 1;
       }
       const chunks = [...chunkSet].sort((a, b) => a - b);
-      const approxKb = chunks.length * EST_CHUNK_KB + audioCount * EST_AUDIO_KB;
       return {
         level,
         index,
         words,
         chunks,
         audioCount,
-        approxMb: Math.max(0.1, approxKb / 1024),
+        approxMb: estimatePackMb({ kind: atlas.kind, lang, chunkCount: chunks.length, audioCount }),
       };
     });
-  }, [atlas, accent]);
+  }, [atlas, accent, lang]);
 
   const cancelDownload = () => {
     abortRef.current?.abort();
@@ -141,17 +140,14 @@ export function OfflinePacks() {
 
   const downloadLevel = async (group: LevelGroup) => {
     if (active || clearing) return;
-    const tasks: { url: string; kind: "data" | "media" }[] = [];
-
-    if (atlas.kind === "open") {
-      for (const chunk of group.chunks) {
-        tasks.push({ url: `${ATLAS_BASE}/entries/${chunk}.json`, kind: "data" });
-      }
-    }
-    for (const w of group.words) {
-      const audioUrl = atlas.audio(w, accent);
-      if (audioUrl) tasks.push({ url: audioUrl, kind: "media" });
-    }
+    const tasks = buildPackTasks({
+      atlas,
+      chunks: group.chunks,
+      words: group.words,
+      accent,
+      lang,
+      atlasBase: ATLAS_BASE,
+    });
 
     if (!tasks.length) {
       toast(t("{level} 当前没有可缓存的离线资源。", { level: group.level }), "warn");
@@ -180,6 +176,7 @@ export function OfflinePacks() {
     let done = 0;
     let succeeded = 0;
     let failed = 0;
+    let dataFailed = 0;
     let lastUiTick = 0;
 
     const worker = async () => {
@@ -191,12 +188,13 @@ export function OfflinePacks() {
           const absUrl = new URL(task.url, window.location.href).href;
           const req = new Request(absUrl, { method: "GET" });
           const cache = task.kind === "data" ? dataCache : mediaCache;
-          const hit = cache ? await cache.match(req).catch(() => undefined) : undefined;
+          const hit = cache ? await cache.match(req, { ignoreVary: true }).catch(() => undefined) : undefined;
           if (hit) {
             succeeded += 1;
           } else {
             const res = await fetch(absUrl, { signal });
-            if (res.ok && res.status === 200) {
+            const validData = task.kind !== "data" || isJsonContentType(res.headers.get("content-type"));
+            if (res.ok && res.status === 200 && validData) {
               succeeded += 1;
               if (cache) {
                 try {
@@ -207,11 +205,13 @@ export function OfflinePacks() {
               }
             } else {
               failed += 1;
+              if (task.kind === "data") dataFailed += 1;
             }
           }
         } catch (err) {
           if (signal.aborted || (err instanceof DOMException && err.name === "AbortError")) break;
           failed += 1;
+          if (task.kind === "data") dataFailed += 1;
         }
         done += 1;
         const now = performance.now();
@@ -243,11 +243,11 @@ export function OfflinePacks() {
     }
 
     const accentLabel = accent === "uk" ? t("英式") : t("美式");
-    if (failed === 0 || succeeded / total >= 0.8) {
-      const key = `${atlas.id}:${group.level}`;
+    if (dataFailed === 0 && (failed === 0 || succeeded / total >= 0.8)) {
+      const key = packStorageKey(atlas.id, lang, group.level);
       const next: Record<string, CachedPackInfo> = {
         ...packs,
-        [key]: { accent, at: Date.now(), cached: succeeded, total },
+        [key]: { accent, lang, at: Date.now(), cached: succeeded, total },
       };
       writePacks(next);
       setPacks(next);
@@ -277,26 +277,23 @@ export function OfflinePacks() {
     }
   };
 
-  const clearMediaCache = async () => {
+  const clearOfflineCache = async () => {
     if (active || clearing) return;
-    if (!confirm(t("确定清理全部离线媒体缓存（发音音频与插图）？不会影响学习进度和备份。"))) return;
+    if (!confirm(t("确定清理全部离线缓存（词条数据、翻译与媒体）？不会影响学习进度和备份。"))) return;
     setClearing(true);
     try {
       if ("caches" in window) {
         const keys = await caches.keys();
-        const mediaKeys = keys.filter((k) => /^atlas-.*-media$/.test(k));
-        await Promise.all(mediaKeys.map((k) => caches.delete(k)));
+        const offlineKeys = keys.filter(isOfflineCacheKey);
+        await Promise.all(offlineKeys.map((k) => caches.delete(k)));
       }
-      const next: Record<string, CachedPackInfo> = {};
-      for (const [k, v] of Object.entries(packs)) {
-        if (!k.startsWith(`${atlas.id}:`)) next[k] = v;
-      }
+      const next = clearAtlasPacks(packs, atlas.id);
       writePacks(next);
       setPacks(next);
       await refreshStorage();
-      toast(t("已清理离线媒体缓存"), "ok");
+      toast(t("已清理离线缓存"), "ok");
     } catch {
-      toast(t("清理离线媒体缓存失败，请稍后重试。"), "warn");
+      toast(t("清理离线缓存失败，请稍后重试。"), "warn");
     } finally {
       if (mountedRef.current) setClearing(false);
     }
@@ -326,7 +323,7 @@ export function OfflinePacks() {
 
       <div className="offline-grid">
         {groups.map((g) => {
-          const record = packs[`${atlas.id}:${g.level}`];
+          const record = getCachedPack(packs, atlas.id, lang, g.level);
           const isBusy = active?.level === g.level;
           const isOtherBusy = Boolean(active && !isBusy);
           const pct = isBusy && active ? Math.min(100, Math.round((active.done / Math.max(1, active.total)) * 100)) : 0;
@@ -399,14 +396,14 @@ export function OfflinePacks() {
       </div>
 
       <div className="offline-foot">
-        <p className="muted">{t("若设备空间紧张，可随时清理音频与插图缓存。")}</p>
+        <p className="muted">{t("若设备空间紧张，可随时清理已下载的离线缓存。")}</p>
         <button
           type="button"
           className="btn btn-ghost btn-danger"
           disabled={Boolean(active) || clearing}
-          onClick={() => void clearMediaCache()}
+          onClick={() => void clearOfflineCache()}
         >
-          <Trash2 size={15} aria-hidden="true" /> {t("清理离线媒体缓存")}
+          <Trash2 size={15} aria-hidden="true" /> {t("清理离线缓存")}
         </button>
       </div>
     </div>

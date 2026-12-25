@@ -99,10 +99,10 @@ export const browse: Record<string, string> = {
   "{level} 离线包已缓存（{accent}，{count} 项）": "Paket offline {level} tersimpan ({accent}, {count} item)",
   "{level} 离线包缓存完成（{done}/{total} 项可用）": "Paket offline {level} selesai ({done}/{total} item tersedia)",
   "{level} 部分资源未获取到（已缓存 {done}/{total} 项）": "Sebagian data {level} gagal diunduh ({done}/{total} item tersimpan)",
-  "确定清理全部离线媒体缓存（发音音频与插图）？不会影响学习进度和备份。":
-    "Hapus semua cache media offline (audio dan ilustrasi)? Progres belajar dan cadangan tetap aman.",
-  已清理离线媒体缓存: "Cache media offline dihapus",
-  "清理离线媒体缓存失败，请稍后重试。": "Gagal menghapus cache media offline. Coba lagi nanti.",
+  "确定清理全部离线缓存（词条数据、翻译与媒体）？不会影响学习进度和备份。":
+    "Hapus semua cache offline (data kata, terjemahan, dan media)? Progres belajar dan cadangan tetap aman.",
+  已清理离线缓存: "Cache offline dihapus",
+  "清理离线缓存失败，请稍后重试。": "Gagal menghapus cache offline. Coba lagi nanti.",
   "CEFR 离线词包": "Paket offline CEFR",
   浏览器本地离线存储估算: "Perkiraan penyimpanan offline browser",
   "已用 {used} / 可用 {quota}": "Terpakai {used} / {quota}",
@@ -117,8 +117,9 @@ export const browse: Record<string, string> = {
   重新校验离线包: "Periksa ulang paket",
   "缓存{accent}离线包": "Unduh paket {accent}",
   缓存离线包: "Unduh paket offline",
-  "若设备空间紧张，可随时清理音频与插图缓存。": "Jika ruang perangkat penuh, hapus cache audio dan ilustrasi kapan saja.",
-  清理离线媒体缓存: "Hapus cache media offline",
+  "若设备空间紧张，可随时清理已下载的离线缓存。":
+    "Jika ruang perangkat penuh, hapus cache offline yang sudah diunduh kapan saja.",
+  清理离线缓存: "Hapus cache offline",
 
   // About (pages/About.tsx)
   "关于 Word Atlas": "Tentang Word Atlas",
