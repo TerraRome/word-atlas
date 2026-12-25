@@ -3,7 +3,7 @@ import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import type { WordRef } from "../atlas/types";
 import { useAtlas } from "../atlas/context";
 import { fmtNum, t } from "../lib/i18n";
-import { isChinese, matchSense, searchAtlas } from "../lib/search";
+import { matchedGloss, searchAtlas } from "../lib/search";
 import { openWord } from "../lib/router";
 import { Illustration } from "./Illustration";
 
@@ -14,10 +14,9 @@ export function Palette({ open, onClose }: { open: boolean; onClose: () => void 
   const [sel, setSel] = useState(0);
   const input = useRef<HTMLInputElement>(null);
   const results = useMemo(() => searchAtlas(atlas, deferredQ, 30), [atlas, deferredQ]);
-  // When a hit comes from a later sense (缠绕 on `wind`), show that sense, not
-  // the first one — otherwise the result looks unrelated to what was typed.
-  const term = deferredQ.trim();
-  const gloss = (w: WordRef) => (isChinese(term) ? (matchSense(w, term)?.sense ?? w.zh) : w.zh);
+  // When a hit comes from a later sense (e.g. 缠绕 on `wind` or pustaka on `library`),
+  // show that sense, not the first one — otherwise the result looks unrelated to what was typed.
+  const gloss = (w: WordRef) => matchedGloss(w, deferredQ);
   useEffect(() => {
     if (open) {
       setQ("");

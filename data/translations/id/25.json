@@ -1,0 +1,52 @@
+{
+  "gradually": {
+    "src": "d6b079a9fc15",
+    "senses": [
+      "secara bertahap; lambat laun; perlahan-lahan"
+    ],
+    "ex": [
+      "Langit perlahan-lahan menjadi lebih gelap saat kami berjalan pulang.",
+      "Kota-kota dapat mengurangi kemacetan lalu lintas secara bertahap dengan memperbaiki transportasi umum dan menyediakan jalur yang lebih aman bagi pesepeda."
+    ],
+    "col": [
+      "meningkat secara bertahap",
+      "membaik secara bertahap",
+      "menghilang perlahan-lahan"
+    ],
+    "tip": "Menekankan perubahan yang terjadi sedikit demi sedikit dari waktu ke waktu, bukan sekadar gerakan yang lambat."
+  },
+  "crying": {
+    "src": "1a15259d2796",
+    "senses": [
+      "tangisan; suara tangisan",
+      "sangat mendesak; sangat nyata"
+    ],
+    "ex": [
+      "Tangisan pelan terdengar dari kamar bayi setelah tengah malam.",
+      "Terdapat kebutuhan yang sangat mendesak akan layanan penitipan anak yang terjangkau di komunitas tempat kedua orang tua bekerja penuh waktu."
+    ],
+    "col": [
+      "berhenti menangis",
+      "kebutuhan yang sangat mendesak",
+      "hal yang sangat disayangkan"
+    ],
+    "tip": "Selain menjadi bentuk -ing dari cry, crying juga dipakai sebagai kata sifat dalam frasa tetap seperti a crying need ('kebutuhan yang sangat mendesak')."
+  },
+  "manila": {
+    "src": "b4e5957635cf",
+    "senses": [
+      "Manila (ibu kota Filipina)"
+    ],
+    "ex": [
+      "Penerbangan kami mendarat di Manila sesaat sebelum matahari terbenam.",
+      "Kota-kota pesisir seperti Manila membutuhkan infrastruktur yang tangguh untuk mengurangi risiko yang berkaitan dengan banjir."
+    ],
+    "col": [
+      "Teluk Manila",
+      "pusat kota Manila",
+      "penerbangan ke Manila"
+    ],
+    "tip": "Sebagai nama kota, Manila harus diawali huruf kapital; manila dengan huruf kecil biasanya merujuk pada bahan seperti kertas manila.",
+    "note": "Huruf awal ditulis kapital menjadi Manila sesuai maknanya sebagai nama kota."
+  }
+}

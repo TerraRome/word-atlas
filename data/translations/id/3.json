@@ -3,7 +3,7 @@
     "src": "4bde0b2ca49d",
     "senses": [
       "air",
-      "menyiram"
+      "menyiram; menyirami"
     ],
     "ex": [
       "Tolong siram tanaman sebelum kita berangkat hari ini.",
@@ -15,6 +15,6 @@
       "kekurangan air",
       "menyiram kebun"
     ],
-    "tip": "Sebagai kata benda, water biasanya tidak dapat dihitung: gunakan a glass of water, bukan a water."
+    "tip": "water sebagai benda biasanya tidak dapat dihitung, jadi gunakan satuan seperti a glass of water untuk 'segelas air'."
   }
 }

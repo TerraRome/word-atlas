@@ -3,19 +3,57 @@
     "src": "36724523c48d",
     "senses": [
       "udara",
-      "kesan; suasana; pembawaan",
-      "mengangin-anginkan; menyuarakan (pendapat di depan umum)"
+      "kesan; aura; suasana",
+      "mengangin-anginkan; menyuarakan (pendapat)"
     ],
     "ex": [
-      "Saya membuka jendela agar udara segar masuk.",
-      "Meningkatkan kualitas udara di perkotaan membutuhkan transportasi yang lebih bersih dan pengawasan yang lebih ketat terhadap emisi industri."
+      "Aku membuka jendela agar udara segar masuk.",
+      "Meningkatkan kualitas udara di perkotaan memerlukan transportasi yang lebih bersih dan pengendalian yang lebih ketat terhadap emisi industri."
     ],
     "col": [
       "udara segar",
       "polusi udara",
-      "pembawaan penuh percaya diri",
+      "kesan percaya diri",
       "menyuarakan kekhawatiran"
     ],
-    "tip": "Dalam arti udara, air tidak dapat dihitung; frasa an air of berarti 'kesan atau pembawaan tertentu'."
+    "tip": "air yang berarti 'udara' tidak dapat dihitung. Frasa an air of berarti 'kesan' atau 'aura' tertentu."
+  },
+  "under": {
+    "src": "bf1084353c15",
+    "senses": [
+      "di bawah",
+      "kurang dari; di bawah (batas atau usia)",
+      "dalam (keadaan atau kendali); berdasarkan"
+    ],
+    "ex": [
+      "Kucing itu meringkuk di bawah meja dapur.",
+      "Berdasarkan kebijakan baru tersebut, pemerintah daerah wajib menyediakan jalur sepeda yang lebih aman di dekat sekolah dan kawasan permukiman."
+    ],
+    "col": [
+      "dalam tekanan",
+      "terkendali",
+      "sedang dibangun",
+      "di bawah usia"
+    ],
+    "tip": "under tidak hanya menunjukkan letak fisik, tetapi juga jumlah, usia, atau keadaan, seperti under pressure ('dalam tekanan')."
+  },
+  "run": {
+    "src": "8b1f3379fd4d",
+    "senses": [
+      "berlari",
+      "mengelola; menjalankan",
+      "beroperasi; menjalankan (mesin atau program)"
+    ],
+    "ex": [
+      "Kami berlari melintasi taman sebelum sarapan hari ini.",
+      "Pemerintah daerah sering menjalankan program pelatihan untuk membantu warga yang menganggur mengembangkan keterampilan yang dibutuhkan pemberi kerja."
+    ],
+    "col": [
+      "menjalankan usaha",
+      "menjalankan program",
+      "berjalan lancar",
+      "berlari maraton"
+    ],
+    "tip": "Bentuk lampaunya ran, partisipel lampaunya run, dan bentuk -ing menggandakan huruf n menjadi running."
   }
 }

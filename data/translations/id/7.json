@@ -1,0 +1,38 @@
+{
+  "away": {
+    "src": "edbaee8432ca",
+    "senses": [
+      "jauh; menjauh; pergi",
+      "sedang pergi; tidak berada di tempat"
+    ],
+    "ex": [
+      "Burung kecil itu terbang menjauh saat aku membuka jendela.",
+      "Pindah menjauh dari kota yang padat dapat meningkatkan kesejahteraan, tetapi mungkin mengurangi akses terhadap lapangan kerja."
+    ],
+    "col": [
+      "pergi",
+      "jauh",
+      "sedang tidak di rumah",
+      "merapikan; menyimpan"
+    ],
+    "tip": "away adalah kata keterangan. Untuk menyatakan 'jauh dari' suatu tempat atau hal, gunakan pola away from."
+  },
+  "cloud": {
+    "src": "4182c958ef97",
+    "senses": [
+      "awan",
+      "kepulan (asap atau debu)",
+      "mengaburkan (pikiran atau penilaian)"
+    ],
+    "ex": [
+      "Awan gelap bergerak perlahan melintasi langit sore.",
+      "Emosi yang kuat dapat mengaburkan penilaian publik ketika masyarakat memperdebatkan manfaat dan risiko teknologi baru."
+    ],
+    "col": [
+      "awan gelap; mendung",
+      "kepulan debu",
+      "mengaburkan penilaian seseorang"
+    ],
+    "tip": "Sebagai kata kerja, cloud berarti 'mengaburkan' pikiran atau penilaian, seperti dalam frasa cloud your judgment."
+  }
+}

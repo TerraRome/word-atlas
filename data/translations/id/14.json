@@ -1,0 +1,54 @@
+{
+  "normal": {
+    "src": "2be7a0d348b0",
+    "senses": [
+      "normal; wajar; biasa",
+      "keadaan normal; tingkat normal"
+    ],
+    "ex": [
+      "Merasa gugup sebelum wawancara itu hal yang wajar.",
+      "Jam kerja fleksibel menjadi hal yang biasa dalam ketenagakerjaan di banyak sektor ekonomi."
+    ],
+    "col": [
+      "kehidupan normal",
+      "kembali normal",
+      "sangat normal",
+      "jam kerja normal"
+    ],
+    "tip": "normal menekankan kesesuaian dengan keadaan wajar, sedangkan ordinary menekankan sesuatu yang biasa dan tidak istimewa."
+  },
+  "reply": {
+    "src": "6e6e9c2cce8d",
+    "senses": [
+      "membalas; menjawab",
+      "balasan; jawaban"
+    ],
+    "ex": [
+      "Tolong balas sebelum Jumat supaya aku bisa memesan makan malam.",
+      "Pejabat daerah sebaiknya segera menjawab warga yang menyampaikan kekhawatiran mengenai layanan transportasi umum."
+    ],
+    "col": [
+      "membalas pesan",
+      "balasan yang cepat",
+      "sebagai balasan atas"
+    ],
+    "tip": "Saat menjadi kata kerja, reply harus diikuti preposisi to sebelum objek (reply to someone atau something), bukan langsung objek."
+  },
+  "tidy": {
+    "src": "bcc9cc1fe2af",
+    "senses": [
+      "rapi",
+      "merapikan; membereskan"
+    ],
+    "ex": [
+      "Mejanya tetap rapi, bahkan pada minggu-minggu tersibuk.",
+      "Menjaga ruang kerja bersama tetap rapi dapat membantu karyawan menemukan peralatan dengan cepat dan menciptakan lingkungan yang lebih nyaman."
+    ],
+    "col": [
+      "menjaga tetap rapi",
+      "merapikan",
+      "rapi dan teratur"
+    ],
+    "tip": "tidy menekankan penataan barang yang rapi, sedangkan clean menekankan keadaan bersih tanpa kotoran."
+  }
+}

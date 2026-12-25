@@ -1,19 +1,35 @@
 {
+  "palace": {
+    "src": "ceb92ffb10d3",
+    "senses": [
+      "istana"
+    ],
+    "ex": [
+      "Kami berjalan-jalan menyusuri taman istana sebelum makan siang.",
+      "Membuka istana bersejarah bagi pengunjung dapat menghasilkan pendapatan untuk pelestarian dan mendukung pariwisata lokal."
+    ],
+    "col": [
+      "istana kerajaan",
+      "istana kepresidenan",
+      "halaman istana"
+    ],
+    "tip": "palace digunakan sebagai kata benda, tetapi dapat diletakkan di depan kata benda lain sebagai penjelas, seperti palace gardens ('taman istana')."
+  },
   "mid-day": {
     "src": "2b92e72ed792",
     "senses": [
-      "tengah hari; siang bolong"
+      "tengah hari"
     ],
     "ex": [
-      "Kami berhenti untuk makan siang pada tengah hari di tepi sungai.",
-      "Pekerja luar ruangan sebaiknya memiliki tempat berteduh pada tengah hari, saat paparan sinar matahari langsung bisa sangat menyengat."
+      "Kami berhenti makan siang saat tengah hari di tepi sungai.",
+      "Pekerja luar ruangan sebaiknya memiliki akses ke tempat teduh pada tengah hari, ketika paparan sinar matahari langsung bisa sangat terik."
     ],
     "col": [
       "pada tengah hari",
       "menjelang tengah hari",
       "makan siang"
     ],
-    "tip": "Dalam bahasa Inggris modern biasanya ditulis midday tanpa tanda hubung; gunakan preposisi at midday.",
-    "note": "Varian ejaan dengan tanda hubung yang masih berterima; kini umumnya ditulis midday."
+    "tip": "Dalam bahasa Inggris modern, kata ini biasanya ditulis midday tanpa tanda hubung; gunakan preposisi at midday untuk 'pada tengah hari'.",
+    "note": "Varian ejaan dengan tanda hubung yang masih diterima; dalam penggunaan modern biasanya ditulis midday."
   }
 }

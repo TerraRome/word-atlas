@@ -1,13 +1,29 @@
 {
+  "hut": {
+    "src": "9618fef58917",
+    "senses": [
+      "gubuk; pondok"
+    ],
+    "ex": [
+      "Kami berteduh dari hujan di sebuah pondok kayu.",
+      "Pondok gunung menyediakan tempat berteduh yang penting bagi para pendaki, tetapi pembangunannya harus meminimalkan kerusakan pada ekosistem yang rapuh."
+    ],
+    "col": [
+      "pondok kayu",
+      "pondok gunung",
+      "gubuk beratap jerami"
+    ],
+    "tip": "hut merujuk pada bangunan kecil yang sederhana dan biasanya bukan rumah tinggal dengan fasilitas lengkap."
+  },
   "sour": {
     "src": "7ac6e74b03d6",
     "senses": [
       "asam; masam",
-      "basi (makanan atau susu)",
-      "memburuk; merusak (hubungan)"
+      "basi",
+      "memburuk; memperburuk"
     ],
     "ex": [
-      "Anggur ini terlalu asam untuk seleraku.",
+      "Anggur ini terlalu asam menurut seleraku.",
       "Perselisihan mengenai sumber daya bersama dapat memperburuk hubungan antarnegara tetangga dan menunda proyek lingkungan yang penting."
     ],
     "col": [
@@ -15,6 +31,6 @@
       "menjadi basi; memburuk",
       "memperburuk hubungan"
     ],
-    "tip": "Frasa go sour bisa merujuk pada makanan yang menjadi basi maupun hubungan atau rencana yang memburuk."
+    "tip": "Frasa go sour bisa berarti makanan menjadi 'basi' sekaligus hubungan atau keadaan yang 'memburuk'."
   }
 }

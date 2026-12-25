@@ -1,0 +1,34 @@
+{
+  "mixture": {
+    "src": "d3de551fc359",
+    "senses": [
+      "campuran; perpaduan"
+    ],
+    "ex": [
+      "Aduk campuran itu sampai halus dan lembut.",
+      "Kota yang berhasil menawarkan perpaduan antara perumahan yang terjangkau, transportasi yang andal, dan ruang publik yang mudah diakses."
+    ],
+    "col": [
+      "campuran dari",
+      "mengaduk campuran",
+      "perpaduan yang kaya"
+    ],
+    "tip": "Pola a mixture of dapat diikuti benda fisik seperti bahan makanan, maupun hal abstrak seperti perasaan atau gaya."
+  },
+  "flute": {
+    "src": "b0372a254680",
+    "senses": [
+      "seruling; flute"
+    ],
+    "ex": [
+      "Dia berlatih seruling di dekat jendela kamarnya setiap sore.",
+      "Belajar memainkan seruling dapat melatih konsentrasi dan mendorong anak-anak untuk berpartisipasi dalam ansambel musik."
+    ],
+    "col": [
+      "memainkan seruling",
+      "solo seruling",
+      "les seruling"
+    ],
+    "tip": "Pemain alat musik ini umumnya disebut flautist dalam bahasa Inggris UK dan flutist dalam bahasa Inggris US."
+  }
+}

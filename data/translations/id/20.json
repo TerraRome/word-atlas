@@ -1,0 +1,54 @@
+{
+  "benefit": {
+    "src": "fe06a6159384",
+    "senses": [
+      "manfaat; keuntungan",
+      "menguntungkan; memperoleh manfaat",
+      "tunjangan; bantuan sosial"
+    ],
+    "ex": [
+      "Salah satu manfaat bersepeda adalah sampai di rumah dengan perasaan segar.",
+      "Masyarakat pedesaan dapat memperoleh manfaat dari peningkatan akses internet melalui peluang pendidikan dan pekerjaan yang lebih besar."
+    ],
+    "col": [
+      "manfaat kesehatan",
+      "memperoleh manfaat dari",
+      "tunjangan pengangguran",
+      "keuntungan bersama"
+    ],
+    "tip": "benefit someone berarti 'menguntungkan seseorang', sedangkan benefit from something berarti 'memperoleh manfaat dari sesuatu'."
+  },
+  "scooter": {
+    "src": "874e4ee56682",
+    "senses": [
+      "skuter",
+      "sepeda motor skuter"
+    ],
+    "ex": [
+      "Anak itu mendorong skuternya menyusuri jalan setapak yang mulus.",
+      "Skema berbagi skuter listrik dapat mengurangi perjalanan mobil jarak pendek apabila kota menyediakan jalur yang aman dan area parkir yang sesuai."
+    ],
+    "col": [
+      "mengendarai skuter",
+      "skuter listrik",
+      "sepeda motor skuter"
+    ],
+    "tip": "scooter dapat merujuk pada skuter yang dinaiki sambil berdiri maupun sepeda motor kecil berdek rata."
+  },
+  "sensible": {
+    "src": "e8eb00dade11",
+    "senses": [
+      "bijaksana; masuk akal"
+    ],
+    "ex": [
+      "Membawa payung itu tindakan yang bijaksana di cuaca seperti ini.",
+      "Berinvestasi pada layanan kesehatan preventif merupakan cara yang bijaksana untuk mengurangi beban rumah sakit umum secara bertahap."
+    ],
+    "col": [
+      "keputusan yang bijaksana",
+      "pendekatan yang masuk akal",
+      "saran yang masuk akal"
+    ],
+    "tip": "sensible adalah teman palsu: artinya 'bijaksana' atau 'masuk akal', bukan 'sensitif' (untuk 'sensitif', gunakan sensitive)."
+  }
+}
