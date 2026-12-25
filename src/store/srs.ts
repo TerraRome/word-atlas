@@ -1,4 +1,5 @@
 import { createEmptyCard, fsrs, Rating, State, type Card, type Grade } from "ts-fsrs";
+import { fmtNum, locale, t } from "../lib/i18n";
 
 /** Serialized FSRS card. Dates are epoch milliseconds to keep backups small and JSON-safe. */
 export interface CardState {
@@ -85,13 +86,17 @@ export const isLearning = (c?: CardState) => !!c && !isMastered(c);
 
 export function formatInterval(ms: number) {
   const m = Math.round(ms / 60000);
-  if (m < 1) return "<1分";
-  if (m < 60) return `${m}分`;
+  if (m < 1) return t("<1分");
+  if (m < 60) return t("{n}分", { n: fmtNum(m) });
   const h = Math.round(m / 60);
-  if (h < 24) return `${h}小时`;
+  if (h < 24) return t("{n}小时", { n: fmtNum(h) });
   const d = Math.round(h / 24);
-  if (d < 31) return `${d}天`;
+  if (d < 31) return t("{n}天", { n: fmtNum(d) });
   const mo = Math.round(d / 30);
-  if (mo < 12) return `${mo}个月`;
-  return `${(d / 365).toFixed(1)}年`;
+  if (mo < 12) return t("{n}个月", { n: fmtNum(mo) });
+  const years = (d / 365).toLocaleString(locale(), {
+    minimumFractionDigits: 1,
+    maximumFractionDigits: 1,
+  });
+  return t("{n}年", { n: years });
 }

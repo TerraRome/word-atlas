@@ -1,4 +1,5 @@
 import { getLang, t } from "../lib/i18n";
+import { localizeTopics } from "../lib/i18n/topics";
 import { createLocalizedAtlas, indexByWord, type IdChunkFile, type IdIndexFile } from "./localize";
 import type { Atlas, Entry, IndexFile, WordRef } from "./types";
 import { MEDIA } from "./types";
@@ -21,7 +22,7 @@ export async function loadOpenAtlas(): Promise<Atlas> {
   const idx = (await res.json()) as IndexFile;
 
   return createLocalizedAtlas({
-    index: idx,
+    index: { ...idx, topics: localizeTopics(idx.topics) },
     lang,
     idIndex,
     loadRawChunk: (n) =>

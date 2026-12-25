@@ -3270,8 +3270,9 @@ code {
 }
 .keys > div {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
-  gap: 12px;
+  gap: 6px 12px;
   align-items: center;
 }
 .keys dt {
@@ -3285,6 +3286,7 @@ code {
   margin: 0;
   color: var(--ink-2);
   font-size: 14px;
+  text-align: right;
 }
 .about .panel p + p {
   margin-top: 10px;

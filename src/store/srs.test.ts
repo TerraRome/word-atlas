@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { isMastered, preview, Rating, review } from "./srs";
+import { setLang } from "../lib/i18n";
+import { formatInterval, isMastered, preview, Rating, review } from "./srs";
 
 const DAY = 86400000;
 
@@ -36,4 +37,26 @@ test("a lapse resets progress and counts the lapse", () => {
   assert.equal(c.lapses, 1);
   assert.ok(c.s < before);
   assert.equal(isMastered(c), false);
+});
+
+test("formatInterval formats durations in Indonesian and Chinese", () => {
+  setLang("id");
+  assert.equal(formatInterval(10_000), "<1 menit");
+  assert.equal(formatInterval(5 * 60_000), "5 menit");
+  assert.equal(formatInterval(3 * 3_600_000), "3 jam");
+  assert.equal(formatInterval(7 * DAY), "7 hari");
+  assert.equal(formatInterval(90 * DAY), "3 bulan");
+  assert.equal(formatInterval(548 * DAY), "1,5 tahun");
+
+  setLang("zh");
+  try {
+    assert.equal(formatInterval(10_000), "<1分");
+    assert.equal(formatInterval(5 * 60_000), "5分");
+    assert.equal(formatInterval(3 * 3_600_000), "3小时");
+    assert.equal(formatInterval(7 * DAY), "7天");
+    assert.equal(formatInterval(90 * DAY), "3个月");
+    assert.equal(formatInterval(548 * DAY), "1.5年");
+  } finally {
+    setLang("id");
+  }
 });
