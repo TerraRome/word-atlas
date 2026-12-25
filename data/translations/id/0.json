@@ -83,7 +83,7 @@
       "Bahkan perbaikan kecil pada transportasi umum dapat memudahkan perjalanan harian bagi orang dengan keterbatasan mobilitas."
     ],
     "col": [
-      "meskipun; seandainya pun",
+      "seandainya pun; sekalipun",
       "walaupun; meskipun",
       "bahkan lebih baik",
       "bilangan genap"
@@ -104,7 +104,7 @@
       "sekitar pukul delapan",
       "paling lambat pukul sepuluh"
     ],
-    "tip": "Hanya digunakan untuk jam tepat tanpa menit. Penulisannya memakai tanda petik tunggal o'clock, bukan tanda hubung.",
+    "tip": "Hanya digunakan untuk jam bulat tanpa menit. Ditulis o'clock dengan apostrof, bukan dengan tanda hubung.",
     "note": "Ejaan tidak baku o-clock telah diperbaiki menjadi o'clock."
   },
   "australian": {
