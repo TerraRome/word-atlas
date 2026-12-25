@@ -73,13 +73,10 @@ export const intro: Record<string, string> = {
   "点击开启 · 按任意键": "Ketuk untuk mulai · Tekan tombol apa saja",
   跳过: "Lewati",
 
-  // Galaxy (Galaxy.tsx)
+  // Galaxy (Galaxy.tsx) — 未学/学习中/已掌握 dipakai ulang dari browse.ts
   "词汇星图：{total} 颗星，已点亮 {lit} 颗。可拖动旋转、滚动缩放，点击星星打开词条。":
     "Peta bintang kosakata: {total} bintang, {lit} menyala. Geser untuk memutar, gulir untuk zoom, ketuk bintang untuk membuka entri kata.",
   "/ {total} 颗星已点亮": "/ {total} bintang menyala",
-  未学: "Belum dipelajari",
-  学习中: "Sedang dipelajari",
-  已掌握: "Hafal mantap",
   放大: "Perbesar",
   缩小: "Perkecil",
   回到全景: "Kembali ke tampilan penuh",
