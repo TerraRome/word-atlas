@@ -1,4 +1,5 @@
 import type { Atlas, WordRef } from "../atlas/types";
+import { getLang, type Lang, translate } from "../lib/i18n";
 import { isMastered } from "./srs";
 import type { Progress } from "./store";
 
@@ -14,7 +15,7 @@ export interface AnkiExport {
 }
 
 /** Export studied and bookmarked words as an Anki-ready UTF-8 CSV (with BOM for Excel compatibility). */
-export function exportAnkiCsv(atlas: Atlas, progress: Progress): AnkiExport {
+export function exportAnkiCsv(atlas: Atlas, progress: Progress, lang: Lang = getLang()): AnkiExport {
   const bookmarkSet = new Set(progress.bookmarks);
   const mistakeSet = new Set(progress.mistakes);
   const ids = new Set<string>([...Object.keys(progress.cards), ...progress.bookmarks]);
@@ -23,16 +24,21 @@ export function exportAnkiCsv(atlas: Atlas, progress: Progress): AnkiExport {
     .filter((r): r is WordRef => !!r)
     .sort((a, b) => a.order - b.order);
 
+  const sep = lang === "zh" ? "；" : "; ";
   const header = ["Word", "IPA", "Meaning", "CEFR", "Topic", "Status", "Tags"].join(",");
   const rows = refs.map((ref) => {
     const card = progress.cards[ref.id];
     const mastered = isMastered(card);
-    const meaning = [ref.zh, ...(ref.more ? ref.more.split("|") : [])].filter(Boolean).join("；");
+    const meaning = [ref.zh, ...(ref.more ? ref.more.split("|") : [])].filter(Boolean).join(sep);
     const cefr = atlas.cefr[ref.cefr] ?? "";
     const topicPair = atlas.topics[ref.topic];
     const topicKey = topicPair?.[0] ?? "";
     const topicName = topicPair?.[1] ?? "";
-    const status = card ? (mastered ? "已掌握" : "学习中") : "收藏";
+    const status = card
+      ? mastered
+        ? translate(lang, "已掌握")
+        : translate(lang, "学习中")
+      : translate(lang, "收藏");
     const tags = [
       "word-atlas",
       cefr,
