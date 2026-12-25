@@ -35,7 +35,7 @@ import {
 import { fmtNum, t } from "../lib/i18n";
 import { morphFrom } from "../lib/motion";
 import { go, openWord, type Route } from "../lib/router";
-import { isChinese, matchSense, searchAtlas } from "../lib/search";
+import { matchedGloss, searchAtlas } from "../lib/search";
 import { cue } from "../lib/sound";
 import { buildSession } from "../store/session";
 import { isMastered } from "../store/srs";
@@ -727,10 +727,9 @@ function useWidth(ref: React.RefObject<HTMLDivElement | null>) {
   return w;
 }
 
-/** The gloss under a headword: whichever sense the Chinese query hit, else the first. */
+/** The gloss under a headword: whichever sense the query hit, else the first. */
 function glossFor(w: WordRef, query: string) {
-  const term = query.trim();
-  return term && isChinese(term) ? (matchSense(w, term)?.sense ?? w.zh) : w.zh;
+  return matchedGloss(w, query);
 }
 
 function VirtualGrid({
