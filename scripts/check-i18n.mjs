@@ -7,6 +7,13 @@ const SRC_DIR = path.join(ROOT, "src");
 const I18N_DIR = path.join(SRC_DIR, "lib", "i18n");
 
 const HAN_RE = /[\u4e00-\u9fff]/;
+const PLACEHOLDER_RE = /\{(\w+)\}/g;
+
+function placeholdersOf(text) {
+  const set = new Set();
+  for (const m of text.matchAll(PLACEHOLDER_RE)) set.add(m[1]);
+  return [...set].sort().join(",");
+}
 
 /** Explicit allow-list for legitimate Chinese text outside t(). */
 const ALLOWED_LITERALS = new Set([
@@ -51,13 +58,20 @@ function parseFile(filePath) {
   return ts.createSourceFile(filePath, sourceText, ts.ScriptTarget.Latest, true, kind);
 }
 
-function loadDictionaryKeys() {
+function loadDictionaries() {
   const keys = new Set();
+  const seenIn = new Map();
+  const findings = [];
   const dictFiles = ["shared.ts", "me.ts", "study.ts", "browse.ts", "intro.ts"];
   for (const name of dictFiles) {
     const filePath = path.join(I18N_DIR, name);
     if (!fs.existsSync(filePath)) continue;
     const sf = parseFile(filePath);
+    const rel = path.relative(ROOT, filePath).replace(/\\/g, "/");
+    const loc = (node) => {
+      const { line, character } = sf.getLineAndCharacterOfPosition(node.getStart(sf));
+      return `${rel}:${line + 1}:${character + 1}`;
+    };
     const visit = (node) => {
       if (ts.isPropertyAssignment(node)) {
         let key = null;
@@ -66,16 +80,32 @@ function loadDictionaryKeys() {
         } else if (ts.isIdentifier(node.name)) {
           key = node.name.text;
         }
-        const valOk =
-          (ts.isStringLiteral(node.initializer) || ts.isNoSubstitutionTemplateLiteral(node.initializer)) &&
-          node.initializer.text.trim().length > 0;
-        if (key !== null && valOk) keys.add(key);
+        const val =
+          ts.isStringLiteral(node.initializer) || ts.isNoSubstitutionTemplateLiteral(node.initializer)
+            ? node.initializer.text
+            : null;
+        if (key !== null && val !== null && val.trim().length > 0) {
+          if (seenIn.has(key)) {
+            findings.push(`${loc(node)} [duplicate-key] "${key}" (already in ${seenIn.get(key)})`);
+          } else {
+            seenIn.set(key, name);
+          }
+          if (HAN_RE.test(val)) {
+            findings.push(`${loc(node.initializer)} [zh-in-translation] "${key}" -> "${val}"`);
+          }
+          const keyPh = placeholdersOf(key);
+          const valPh = placeholdersOf(val);
+          if (keyPh !== valPh) {
+            findings.push(`${loc(node.initializer)} [placeholder-mismatch] "${key}" ({${keyPh}}) vs "${val}" ({${valPh}})`);
+          }
+          keys.add(key);
+        }
       }
       ts.forEachChild(node, visit);
     };
     visit(sf);
   }
-  return keys;
+  return { keys, findings };
 }
 
 function walkSrcFiles(dir, out = []) {
@@ -165,8 +195,7 @@ function main() {
     files = walkSrcFiles(SRC_DIR);
   }
 
-  const dictKeys = loadDictionaryKeys();
-  const findings = [];
+  const { keys: dictKeys, findings } = loadDictionaries();
   for (const f of files) {
     if (!fs.existsSync(f)) continue;
     findings.push(...checkFile(f, dictKeys));
