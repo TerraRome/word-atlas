@@ -4,6 +4,7 @@ import { prefetch, useAtlas } from "../atlas/context";
 import type { Entry } from "../atlas/types";
 import { play, stopAudio } from "../lib/audio";
 import { diffSpelling } from "../lib/diff";
+import { fmtNum, t } from "../lib/i18n";
 import { cue } from "../lib/sound";
 import { hashSeed } from "../lib/text";
 import { accepts, acceptsSentence } from "../lib/spelling";
@@ -16,17 +17,21 @@ import "../styles/me-extras.css";
 type Mode = "word" | "sentence" | "dictation";
 type Source = "recent" | "mistakes" | "saved" | "path";
 
-const MODES: [Mode, string, string, typeof Type][] = [
-  ["word", "单词", "看图写出单词", Type],
-  ["sentence", "例句", "照着抄写，练出手感", Keyboard],
-  ["dictation", "听写", "只听声音，写下整句", Headphones],
-];
-const SOURCES: [Source, string][] = [
-  ["recent", "最近学过"],
-  ["mistakes", "错词本"],
-  ["saved", "收藏"],
-  ["path", "学习路线"],
-];
+function getModes(): [Mode, string, string, typeof Type][] {
+  return [
+    ["word", t("单词"), t("看图写出单词"), Type],
+    ["sentence", t("例句"), t("照着抄写，练出手感"), Keyboard],
+    ["dictation", t("听写"), t("只听声音，写下整句"), Headphones],
+  ];
+}
+function getSources(): [Source, string][] {
+  return [
+    ["recent", t("最近学过")],
+    ["mistakes", t("错词本")],
+    ["saved", t("收藏")],
+    ["path", t("学习路线")],
+  ];
+}
 
 export function Practice() {
   const atlas = useAtlas();
@@ -54,18 +59,20 @@ export function Practice() {
   if (round) return <TypingRound key={round.key} mode={mode} entries={round.entries} onExit={() => setRound(null)} onAgain={start} />;
 
   const best = progress.typing.filter((t) => t.mode === mode).reduce((m, t) => Math.max(m, t.wpm), 0);
+  const modes = getModes();
+  const sources = getSources();
   return (
     <div className="page practice">
       <header className="page-head">
-        <p className="eyebrow">练习 · Typing Studio</p>
-        <h1 className="display">让手，也记住它们。</h1>
-        <p className="lede">打字只练拼写和手感，不会改动记忆进度。</p>
+        <p className="eyebrow">{t("练习 · Typing Studio")}</p>
+        <h1 className="display">{t("让手，也记住它们。")}</h1>
+        <p className="lede">{t("打字只练拼写和手感，不会改动记忆进度。")}</p>
       </header>
       <div className="practice-grid">
         <section className="panel">
-          <h3 className="eyebrow">模式</h3>
+          <h3 className="eyebrow">{t("模式")}</h3>
           <div className="mode-cards">
-            {MODES.map(([k, name, desc, Icon]) => (
+            {modes.map(([k, name, desc, Icon]) => (
               <button key={k} className={`mode-card ${mode === k ? "is-on" : ""}`} onClick={() => setMode(k)} aria-pressed={mode === k}>
                 <Icon size={22} strokeWidth={1.7} />
                 <b>{name}</b>
@@ -73,9 +80,9 @@ export function Practice() {
               </button>
             ))}
           </div>
-          <h3 className="eyebrow">词来自</h3>
+          <h3 className="eyebrow">{t("词来自")}</h3>
           <div className="segmented segmented-wide">
-            {SOURCES.map(([k, label]) => (
+            {sources.map(([k, label]) => (
               <button key={k} className={source === k ? "is-on" : ""} onClick={() => setSource(k)} aria-pressed={source === k}>
                 {label}
               </button>
@@ -84,30 +91,30 @@ export function Practice() {
           <p className="muted">
             {pool.length
               ? source === "path"
-                ? "从学习路线的前 400 个词里随机抽 10 个。"
-                : `可练 ${pool.length} 个词，每轮随机 10 个。`
-              : "这里还没有词，先去学几个，或换个来源。"}
+                ? t("从学习路线的前 400 个词里随机抽 10 个。")
+                : t("可练 {n} 个词，每轮随机 10 个。", { n: fmtNum(pool.length) })
+              : t("这里还没有词，先去学几个，或换个来源。")}
           </p>
           <button className="btn btn-primary btn-xl" onClick={start} disabled={!pool.length}>
-            开始一轮
+            {t("开始一轮")}
           </button>
         </section>
         <section className="panel practice-side">
           <img src={`${import.meta.env.BASE_URL}brand/${mode === "dictation" ? "listen" : "typing"}.webp`} alt="" />
           <dl className="mini-stats">
             <div>
-              <dt>最佳速度</dt>
+              <dt>{t("最佳速度")}</dt>
               <dd>
-                {best}
+                {fmtNum(best)}
                 <small>WPM</small>
               </dd>
             </div>
             <div>
-              <dt>完成轮次</dt>
-              <dd>{progress.typing.length}</dd>
+              <dt>{t("完成轮次")}</dt>
+              <dd>{fmtNum(progress.typing.length)}</dd>
             </div>
           </dl>
-          <p className="muted">WPM 按标准每 5 个字符计 1 词，只统计正确输入。</p>
+          <p className="muted">{t("WPM 按标准每 5 个字符计 1 词，只统计正确输入。")}</p>
         </section>
       </div>
     </div>
@@ -201,11 +208,11 @@ function TypingRound({ mode, entries, onExit, onAgain }: { mode: Mode; entries: 
     // `liter` for `litre` is the right answer spelled the other way: the item is
     // correct even though the letters differ, so it earns its full length.
     const accepted = exact ? correctCharacterCount(final, target) : Array.from(clean(target)).length;
-    if (!exact) say(`${final.trim()} 与 ${target} 是同一个词，两种拼写都算对。`);
+    if (!exact) say(t("{typed} 与 {target} 是同一个词，两种拼写都算对。", { typed: final.trim(), target }));
     if (settings.sfx) void cue("correct");
-    const t = totalsRef.current;
+    const cur = totalsRef.current;
     const credit = exact ? 0 : Math.max(0, itemRef.current.typed - itemRef.current.correct);
-    const nt = { ...t, correct: t.correct + credit, accepted: t.accepted + accepted, ms: t.ms + ms };
+    const nt = { ...cur, correct: cur.correct + credit, accepted: cur.accepted + accepted, ms: cur.ms + ms };
     totalsRef.current = nt;
     setTotals(nt);
     advance();
@@ -287,20 +294,28 @@ function TypingRound({ mode, entries, onExit, onAgain }: { mode: Mode; entries: 
     return (
       <div className="page practice">
         <section className="panel typing-done">
-          <p className="eyebrow">本轮完成</p>
+          <p className="eyebrow">{t("本轮完成")}</p>
           <h1 className="display">
-            {m.wpm} <small>WPM</small>
+            {fmtNum(m.wpm)} <small>WPM</small>
           </h1>
           <p className="lede">
-            准确率 {m.accuracy}% · {entries.length} 项
-            {skipped.current > 0 ? ` · 跳过 ${skipped.current} 项` : ""}
+            {skipped.current > 0
+              ? t("准确率 {accuracy}% · {items} 项 · 跳过 {skipped} 项", {
+                  accuracy: fmtNum(m.accuracy),
+                  items: fmtNum(entries.length),
+                  skipped: fmtNum(skipped.current),
+                })
+              : t("准确率 {accuracy}% · {items} 项", {
+                  accuracy: fmtNum(m.accuracy),
+                  items: fmtNum(entries.length),
+                })}
           </p>
           <div className="summary-actions">
             <button className="btn btn-ghost" onClick={onExit}>
-              返回
+              {t("返回")}
             </button>
             <button className="btn btn-primary btn-xl" onClick={onAgain} autoFocus>
-              <RotateCcw size={18} /> 再来一轮
+              <RotateCcw size={18} /> {t("再来一轮")}
             </button>
           </div>
         </section>
@@ -311,14 +326,14 @@ function TypingRound({ mode, entries, onExit, onAgain }: { mode: Mode; entries: 
     <div className="page practice typing">
       <header className="typing-top">
         <button className="btn btn-ghost" onClick={onExit}>
-          结束
+          {t("结束")}
         </button>
         <AmbiencePicker />
         <div className="learn-progress">
           <span style={{ width: `${(i / entries.length) * 100}%` }} />
         </div>
         <span className="typing-meter">
-          <b>{m.wpm}</b> WPM · <b>{m.accuracy}%</b>
+          <b>{fmtNum(m.wpm)}</b> WPM · <b>{fmtNum(m.accuracy)}%</b>
         </span>
       </header>
       <section className="typing-stage" onClick={() => input.current?.focus()}>
@@ -341,7 +356,7 @@ function TypingRound({ mode, entries, onExit, onAgain }: { mode: Mode; entries: 
                   void play(atlas.audio(e, "ex"), e.ex[0].en, settings.accent);
                 }}
               >
-                再听一遍
+                {t("再听一遍")}
               </button>
             )}
             {e.ex[0].zh}
@@ -371,14 +386,14 @@ function TypingRound({ mode, entries, onExit, onAgain }: { mode: Mode; entries: 
           autoCorrect="off"
           autoComplete="off"
           spellCheck={false}
-          aria-label="在这里输入"
+          aria-label={t("在这里输入")}
         />
         {note && (
           <p className="muted typing-help" role="status">
             {note}
           </p>
         )}
-        <div className="typing-edit-bar" aria-label="快捷编辑">
+        <div className="typing-edit-bar" aria-label={t("快捷编辑")}>
           <button
             type="button"
             className="typing-edit-btn"
@@ -389,7 +404,7 @@ function TypingRound({ mode, entries, onExit, onAgain }: { mode: Mode; entries: 
               deleteLastWord();
             }}
           >
-            <Delete size={14} aria-hidden="true" /> 回删一词
+            <Delete size={14} aria-hidden="true" /> {t("回删一词")}
           </button>
           <button
             type="button"
@@ -401,16 +416,16 @@ function TypingRound({ mode, entries, onExit, onAgain }: { mode: Mode; entries: 
               clearTyped();
             }}
           >
-            <Eraser size={14} aria-hidden="true" /> 清空重打
+            <Eraser size={14} aria-hidden="true" /> {t("清空重打")}
           </button>
           <span className="typing-shortcuts">
-            <kbd>Ctrl+Backspace</kbd> 删词 · <kbd>Tab</kbd> 重听 · <kbd>Esc</kbd> 清空
+            <kbd>Ctrl+Backspace</kbd> {t("删词")} · <kbd>Tab</kbd> {t("重听")} · <kbd>Esc</kbd> {t("清空")}
           </span>
         </div>
         <p className="muted typing-help">
           {revealed ? (
             <>
-              答案已显示。
+              {t("答案已显示。")}{" "}
               <button
                 className="btn btn-ghost"
                 onMouseDown={(ev) => ev.preventDefault()}
@@ -419,12 +434,12 @@ function TypingRound({ mode, entries, onExit, onAgain }: { mode: Mode; entries: 
                   skipItem();
                 }}
               >
-                下一题
+                {t("下一题")}
               </button>
             </>
           ) : (
             <>
-              {mode === "dictation" ? "听不清可以点「再听一遍」。" : "直接开始输入，全部正确后自动进入下一项。"}
+              {mode === "dictation" ? t("听不清可以点「再听一遍」。") : t("直接开始输入，全部正确后自动进入下一项。")}{" "}
               <button
                 className="link"
                 onMouseDown={(ev) => ev.preventDefault()}
@@ -433,11 +448,11 @@ function TypingRound({ mode, entries, onExit, onAgain }: { mode: Mode; entries: 
                   reveal();
                 }}
               >
-                看答案
+                {t("看答案")}
               </button>
             </>
-          )}
-          第 {i + 1}/{entries.length} 项
+          )}{" "}
+          {t("第 {current}/{total} 项", { current: fmtNum(i + 1), total: fmtNum(entries.length) })}
         </p>
       </section>
     </div>
@@ -447,9 +462,9 @@ function TypingRound({ mode, entries, onExit, onAgain }: { mode: Mode; entries: 
 function PracticeSpellDiff({ typed, expected }: { typed: string; expected: string }) {
   const diff = useMemo(() => diffSpelling(typed, expected), [typed, expected]);
   return (
-    <div className="spell-diff spell-diff-practice" aria-label="拼写对比">
+    <div className="spell-diff spell-diff-practice" aria-label={t("拼写对比")}>
       <div className="spell-diff-row">
-        <span className="spell-diff-label">你的拼写</span>
+        <span className="spell-diff-label">{t("你的拼写")}</span>
         <span className="spell-diff-word" lang="en">
           {diff.typed.map((tok, i) => (
             <span key={i} className={`diff-ch diff-${tok.kind}`}>
@@ -459,7 +474,7 @@ function PracticeSpellDiff({ typed, expected }: { typed: string; expected: strin
         </span>
       </div>
       <div className="spell-diff-row">
-        <span className="spell-diff-label">正确拼写</span>
+        <span className="spell-diff-label">{t("正确拼写")}</span>
         <span className="spell-diff-word" lang="en">
           {diff.expected.map((tok, i) => (
             <span key={i} className={`diff-ch diff-${tok.kind}`}>
