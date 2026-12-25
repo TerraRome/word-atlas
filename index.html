@@ -29,6 +29,14 @@
         } catch (e) {}
         if (t !== "system") document.documentElement.setAttribute("data-theme", t);
         document.documentElement.lang = l;
+        if (l === "id") {
+          var p = document.createElement("link");
+          p.rel = "preload";
+          p.as = "fetch";
+          p.crossOrigin = "anonymous";
+          p.href = "%BASE_URL%atlas/i18n/id/index.json";
+          document.head.appendChild(p);
+        }
       })();
     </script>
   </head>
