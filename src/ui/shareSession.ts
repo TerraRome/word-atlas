@@ -1,4 +1,5 @@
 import type { Atlas } from "../atlas/types";
+import { fmtNum, locale, t } from "../lib/i18n";
 import { sessionStats } from "../store/session";
 import { Rating } from "../store/srs";
 import type { ActiveSession } from "../store/store";
@@ -71,17 +72,19 @@ export async function shareSession(atlas: Atlas, s: ActiveSession) {
     const st = sessionStats(s);
     const top = pad + 3 * cell + 2 * gapPx + 96;
     const d = new Date();
+    const dateLabel = new Intl.DateTimeFormat(locale(), { month: "short", day: "numeric" }).format(d);
     ctx.fillStyle = "#8A8C96";
     ctx.font = `500 28px ${SANS}`;
     ctx.fillText(
-      `${d.getMonth() + 1}月${d.getDate()}日 · 今天点亮了 ${total} 颗星`,
+      t("{date} · 今天点亮了 {n} 颗星", { date: dateLabel, n: fmtNum(total) }),
       pad,
       top - 24,
+      W - pad * 2,
     );
     ctx.fillStyle = "#1E2640";
     ctx.font = `600 64px ${SERIF}`;
     ctx.fillText(
-      `学了 ${total} 个词，首次正确 ${st.accuracy}%`,
+      t("学了 {n} 个词，首次正确 {pct}%", { n: fmtNum(total), pct: st.accuracy }),
       pad,
       top + 52,
       W - pad * 2,
@@ -92,18 +95,23 @@ export async function shareSession(atlas: Atlas, s: ActiveSession) {
     ctx.font = `400 30px ${SANS}`;
     ctx.fillStyle = "#5A6075";
     ctx.fillText(
-      `新词 ${s.newIds.length} · 复习 ${s.reviewIds.length} · 需要再见面 ${wrong}`,
+      t("新词 {n} · 复习 {r} · 需要再见面 {w}", {
+        n: fmtNum(s.newIds.length),
+        r: fmtNum(s.reviewIds.length),
+        w: fmtNum(wrong),
+      }),
       pad,
       top + 112,
+      W - pad * 2,
     );
     ctx.fillStyle = "rgba(30,38,64,.14)";
     ctx.fillRect(pad, H - 116, W - pad * 2, 2);
     ctx.fillStyle = "#1E2640";
     ctx.font = `600 34px ${SERIF}`;
-    ctx.fillText("词光 · Word Atlas", pad, H - 58);
+    ctx.fillText("Word Atlas", pad, H - 58);
     ctx.font = `400 26px ${SANS}`;
     ctx.fillStyle = "#8A8C96";
-    const tag = "一词一画，点亮雅思";
+    const tag = t("一词一画，点亮雅思");
     ctx.fillText(tag, W - pad - ctx.measureText(tag).width, H - 60);
     const blob = await new Promise<Blob | null>((r) =>
       c.toBlob(r, "image/png"),
@@ -112,9 +120,9 @@ export async function shareSession(atlas: Atlas, s: ActiveSession) {
     await shareOrDownloadPng(
       blob,
       `word-atlas-${d.toISOString().slice(0, 10)}.png`,
-      "成绩卡已保存",
+      t("成绩卡已保存"),
     );
   } catch {
-    toast("成绩卡生成失败", "warn");
+    toast(t("成绩卡生成失败"), "warn");
   }
 }

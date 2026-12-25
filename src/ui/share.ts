@@ -1,4 +1,5 @@
 import type { Atlas, Entry } from "../atlas/types";
+import { getLang, t } from "../lib/i18n";
 import { toast } from "./Toast";
 
 const SERIF =
@@ -16,18 +17,64 @@ function loadImage(src: string) {
   });
 }
 
-function wrap(ctx: CanvasRenderingContext2D, text: string, maxWidth: number) {
-  const tokens = /[一-鿿]/.test(text) ? Array.from(text) : text.split(/(\s+)/);
+const HAN_RE = /[\u4e00-\u9fff]/;
+
+function wrapByChar(
+  ctx: Pick<CanvasRenderingContext2D, "measureText">,
+  text: string,
+  maxWidth: number,
+): string[] {
   const lines: string[] = [];
   let line = "";
-  for (const t of tokens) {
-    const next = line + t;
-    if (ctx.measureText(next).width > maxWidth && line.trim()) {
-      lines.push(line.trim());
-      line = t.trimStart();
-    } else line = next;
+  for (const ch of Array.from(text)) {
+    const next = line + ch;
+    if (ctx.measureText(next).width > maxWidth && line) {
+      lines.push(line);
+      line = ch;
+    } else {
+      line = next;
+    }
   }
-  if (line.trim()) lines.push(line.trim());
+  if (line) lines.push(line);
+  return lines;
+}
+
+/**
+ * Wrap text to fit `maxWidth` on a 2D canvas:
+ * - by character when the text contains Chinese characters
+ * - by word otherwise, breaking any single overlong word by character
+ */
+export function wrapCanvasText(
+  ctx: Pick<CanvasRenderingContext2D, "measureText">,
+  text: string,
+  maxWidth: number,
+): string[] {
+  const trimmed = text.trim();
+  if (!trimmed) return [];
+  if (HAN_RE.test(trimmed)) return wrapByChar(ctx, trimmed, maxWidth);
+
+  const words = trimmed.split(/\s+/);
+  const lines: string[] = [];
+  let line = "";
+  for (const word of words) {
+    const next = line ? `${line} ${word}` : word;
+    if (ctx.measureText(next).width <= maxWidth) {
+      line = next;
+      continue;
+    }
+    if (line) {
+      lines.push(line);
+      line = "";
+    }
+    if (ctx.measureText(word).width <= maxWidth) {
+      line = word;
+    } else {
+      const chunks = wrapByChar(ctx, word, maxWidth);
+      lines.push(...chunks.slice(0, -1));
+      line = chunks[chunks.length - 1] ?? "";
+    }
+  }
+  if (line) lines.push(line);
   return lines;
 }
 
@@ -99,7 +146,7 @@ export async function renderWordCard(atlas: Atlas, e: Entry) {
   ctx.font = `400 34px ${SANS}`;
   ctx.fillStyle = "#6B6F80";
   ctx.fillText(
-    [e.uk && `英 ${e.uk}`, e.us && e.us !== e.uk && `美 ${e.us}`]
+    [e.uk && t("英 {ipa}", { ipa: e.uk }), e.us && e.us !== e.uk && t("美 {ipa}", { ipa: e.us })]
       .filter(Boolean)
       .join("    "),
     pad,
@@ -116,11 +163,12 @@ export async function renderWordCard(atlas: Atlas, e: Entry) {
   const posW = ctx.measureText(s0.pos + "  ").width;
   ctx.fillStyle = "#1E2640";
   ctx.font = `600 40px ${SANS}`;
+  const sep = getLang() === "zh" ? "；" : "; ";
   ctx.fillText(
     e.senses
       .slice(0, 2)
       .map((s) => s.zh)
-      .join("；"),
+      .join(sep),
     pad + posW,
     y,
     Math.max(120, art - posW),
@@ -129,13 +177,13 @@ export async function renderWordCard(atlas: Atlas, e: Entry) {
   if (e.ex[0]) {
     ctx.font = `italic 400 36px ${SERIF}`;
     ctx.fillStyle = "#3C4560";
-    for (const line of wrap(ctx, `“${e.ex[0].en}”`, art).slice(0, 3)) {
+    for (const line of wrapCanvasText(ctx, `“${e.ex[0].en}”`, art).slice(0, 3)) {
       ctx.fillText(line, pad, y);
       y += 50;
     }
     ctx.font = `400 30px ${SANS}`;
     ctx.fillStyle = "#7A7C88";
-    for (const line of wrap(ctx, e.ex[0].zh, art).slice(0, 2)) {
+    for (const line of wrapCanvasText(ctx, e.ex[0].zh, art).slice(0, 2)) {
       ctx.fillText(line, pad, y + 6);
       y += 44;
     }
@@ -144,10 +192,10 @@ export async function renderWordCard(atlas: Atlas, e: Entry) {
   ctx.fillRect(pad, H - 120, art, 2);
   ctx.fillStyle = "#1E2640";
   ctx.font = `600 34px ${SERIF}`;
-  ctx.fillText("词光 · Word Atlas", pad, H - 62);
+  ctx.fillText("Word Atlas", pad, H - 62);
   ctx.font = `400 26px ${SANS}`;
   ctx.fillStyle = "#7A7C88";
-  const tag = "一词一画，点亮雅思";
+  const tag = t("一词一画，点亮雅思");
   ctx.fillText(tag, W - pad - ctx.measureText(tag).width, H - 64);
   return c;
 }
@@ -206,10 +254,10 @@ export async function shareWord(atlas: Atlas, e: Entry) {
     await shareOrDownloadPng(
       blob,
       `word-atlas-${e.id}.png`,
-      "分享卡片已保存",
+      t("分享卡片已保存"),
       e.w,
     );
   } catch {
-    toast("卡片生成失败，请稍后再试", "warn");
+    toast(t("卡片生成失败，请稍后再试"), "warn");
   }
 }
