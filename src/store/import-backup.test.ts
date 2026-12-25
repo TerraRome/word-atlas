@@ -30,3 +30,22 @@ test("a backup whose inner progress.version is unsupported is rejected, not sile
   assert.equal(res.ok, false, "an unreadable backup must not report success");
   assert.deepEqual(Object.keys(store.get().progress.cards), ["keep"], "existing progress must survive a rejected import");
 });
+
+test("imports an old backup without lang and defaults lang to id while preserving cards and other settings", () => {
+  store.useDataset("word-atlas-open");
+  const backup = JSON.stringify({
+    app: "word-atlas",
+    version: 2,
+    progress: { version: 2, datasetId: "word-atlas-open", cards: { restored: card }, bookmarks: ["restored"] },
+    settings: { dailyNew: 20, accent: "us", theme: "light" },
+  });
+  const res = importBackup(backup);
+
+  assert.deepEqual(res, { ok: true, cards: 1 });
+  assert.deepEqual(Object.keys(store.get().progress.cards), ["restored"]);
+  assert.deepEqual(store.get().progress.bookmarks, ["restored"]);
+  assert.equal(store.get().settings.lang, "id");
+  assert.equal(store.get().settings.dailyNew, 20);
+  assert.equal(store.get().settings.accent, "us");
+  assert.equal(store.get().settings.theme, "light");
+});

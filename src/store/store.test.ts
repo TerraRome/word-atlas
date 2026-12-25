@@ -52,6 +52,22 @@ test("defaultSettings disables ambience by default to avoid eager first-click au
   assert.equal(sanitizeSettings({}).ambience, "off");
 });
 
+test("sanitizeSettings defaults lang to id, accepts zh, and falls back on unknown values while keeping other settings", () => {
+  assert.equal(defaultSettings.lang, "id");
+  assert.equal(sanitizeSettings({}).lang, "id");
+
+  const oldUser = sanitizeSettings({ dailyNew: 25, theme: "light", accent: "us" });
+  assert.equal(oldUser.lang, "id");
+  assert.equal(oldUser.dailyNew, 25);
+  assert.equal(oldUser.theme, "light");
+  assert.equal(oldUser.accent, "us");
+
+  assert.equal(sanitizeSettings({ lang: "zh" }).lang, "zh");
+  assert.equal(sanitizeSettings({ lang: "id" }).lang, "id");
+  assert.equal(sanitizeSettings({ lang: "en" }).lang, "id");
+  assert.equal(sanitizeSettings({ lang: 123 }).lang, "id");
+});
+
 test("sanitizeProgress validates revlog entries, caps at 5000, and omits when empty", () => {
   const empty = sanitizeProgress({ version: 2, revlog: [] }, "x");
   assert.equal("revlog" in empty, false, "empty revlog should be omitted");

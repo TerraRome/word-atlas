@@ -32,3 +32,14 @@ test("a save that failed (quota) is retried on the next flush instead of being d
   assert.equal(map.has(key), true, "the change is persisted on the next flush");
   assert.ok((map.get(key) ?? "").includes("star"), "the retried write contains the bookmark");
 });
+
+test("awaiting flush persists lang setting and progress before reload", async () => {
+  store.useDataset("word-atlas-open");
+  store.progress((p) => ({ ...p, bookmarks: ["keep-me"] }));
+  store.settings({ lang: "zh" });
+
+  const ok = await flush();
+  assert.equal(ok, true);
+  assert.equal(JSON.parse(map.get("word-atlas:settings") ?? "{}").lang, "zh");
+  assert.ok((map.get("word-atlas:v2:word-atlas-open") ?? "").includes("keep-me"));
+});

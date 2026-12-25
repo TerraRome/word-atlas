@@ -59,6 +59,8 @@ export interface Progress {
   revlog?: RevLogEntry[];
 }
 
+export type Lang = "id" | "zh";
+
 export interface Settings {
   accent: Accent;
   autoplay: boolean;
@@ -73,6 +75,7 @@ export interface Settings {
   ambience: "off" | "stars" | "rain" | "sea" | "forest" | "fire" | "voyage" | "cafe";
   ambienceVolume: number;
   splash: boolean;
+  lang: Lang;
 }
 
 export const defaultSettings: Settings = {
@@ -89,6 +92,7 @@ export const defaultSettings: Settings = {
   ambience: "off",
   ambienceVolume: 0.45,
   splash: true,
+  lang: "id",
 };
 
 export const emptyProgress = (datasetId: string): Progress => ({
@@ -196,6 +200,7 @@ export function sanitizeSettings(v: unknown): Settings {
   if (["off", "stars", "rain", "sea", "forest", "fire", "voyage", "cafe"].includes(v.ambience as string)) s.ambience = v.ambience as Settings["ambience"];
   if (num(v.ambienceVolume, 0, 1)) s.ambienceVolume = v.ambienceVolume as number;
   if (typeof v.splash === "boolean") s.splash = v.splash;
+  if (v.lang === "id" || v.lang === "zh") s.lang = v.lang;
   return s;
 }
 
@@ -269,9 +274,9 @@ function scheduleSave() {
   saveTimer = window.setTimeout(flush, 250);
 }
 
-export function flush() {
+export function flush(): Promise<boolean> {
   if (typeof window !== "undefined") window.clearTimeout(saveTimer);
-  if (!dirty) return;
+  if (!dirty) return Promise.resolve(!state.saveError);
   const needsProgress = loadedId === state.progress.datasetId;
   const pKey = progressKey(state.progress.datasetId);
   const progressSnapshot = state.progress;
@@ -280,14 +285,15 @@ export function flush() {
   const settingsLsOk = write(SETTINGS_KEY, settingsSnapshot);
   const hasIdb = idbAvailable();
 
+  let idbPromise: Promise<boolean> | null = null;
   if (hasIdb && (needsProgress || !settingsLsOk)) {
     const gen = writeGen;
     const pWrite = needsProgress ? idbPut(pKey, progressSnapshot) : Promise.resolve(true);
     const sWrite = settingsLsOk ? Promise.resolve(true) : idbPut(SETTINGS_KEY, settingsSnapshot);
-    void Promise.all([pWrite, sWrite]).then(([pOk, sOk]) => {
-      if (gen !== writeGen) return;
+    idbPromise = Promise.all([pWrite, sWrite]).then(([pOk, sOk]) => {
+      const idbOk = (progressLsOk || pOk) && (settingsLsOk || sOk);
+      if (gen !== writeGen) return idbOk;
       if (!progressLsOk || !settingsLsOk) {
-        const idbOk = (progressLsOk || pOk) && (settingsLsOk || sOk);
         if (idbOk) {
           dirty = false;
           if (state.saveError) {
@@ -302,6 +308,7 @@ export function flush() {
           }
         }
       }
+      return idbOk;
     });
   }
 
@@ -316,6 +323,7 @@ export function flush() {
     state = { ...state, saveError: !ok };
     emit();
   }
+  return idbPromise ?? Promise.resolve(lsOk);
 }
 
 /** Another tab saved: adopt its data instead of keeping a stale copy. */
