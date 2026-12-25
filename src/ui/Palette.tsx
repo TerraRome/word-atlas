@@ -2,6 +2,7 @@ import { CornerDownLeft, Search } from "lucide-react";
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import type { WordRef } from "../atlas/types";
 import { useAtlas } from "../atlas/context";
+import { t } from "../lib/i18n";
 import { isChinese, matchSense, searchAtlas } from "../lib/search";
 import { openWord } from "../lib/router";
 import { Illustration } from "./Illustration";
@@ -32,13 +33,13 @@ export function Palette({ open, onClose }: { open: boolean; onClose: () => void 
   };
   return (
     <div className="palette-root" onMouseDown={(e) => e.target === e.currentTarget && onClose()}>
-      <div className="palette" role="dialog" aria-modal="true" aria-label="搜索单词">
+      <div className="palette" role="dialog" aria-modal="true" aria-label={t("搜索单词")}>
         <label className="palette-input">
           <Search size={20} />
           <input
             ref={input}
             value={q}
-            placeholder="搜索英文或中文，例如 serendipity / 环境"
+            placeholder={t("搜索英文或中文，例如 serendipity / 环境")}
             onChange={(e) => setQ(e.target.value)}
             onKeyDown={(e) => {
               if (e.key === "Escape") onClose();
@@ -78,11 +79,11 @@ export function Palette({ open, onClose }: { open: boolean; onClose: () => void 
               {i === sel && <CornerDownLeft size={15} className="palette-enter" />}
             </li>
           ))}
-          {deferredQ && !results.length && <li className="palette-empty">没有找到「{deferredQ}」</li>}
+          {deferredQ && !results.length && <li className="palette-empty">{t("没有找到「{q}」", { q: deferredQ })}</li>}
           {!q && (
             <li className="palette-hint">
-              {atlas.count.toLocaleString()} 个词条 · 支持英文前缀与全部中文义项搜索 · <kbd>↑</kbd>
-              <kbd>↓</kbd> 选择 <kbd>↵</kbd> 打开
+              {t("{count} 个词条 · 支持英文前缀与全部中文义项搜索", { count: atlas.count.toLocaleString() })} · <kbd>↑</kbd>
+              <kbd>↓</kbd> {t("选择")} <kbd>↵</kbd> {t("打开")}
             </li>
           )}
         </ul>

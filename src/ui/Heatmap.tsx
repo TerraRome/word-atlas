@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { t } from "../lib/i18n";
 import { dayKey, type DayStat } from "../store/store";
 
 interface DayCell {
@@ -21,7 +22,33 @@ interface SpacerCell {
 type GridSlot = DayCell | SpacerCell;
 
 const TOTAL_DAYS = 91; // 13 weeks × 7 days
-const WEEKDAY_LABELS = ["", "一", "", "三", "", "五", ""];
+const WEEKDAY_LABELS = ["", t("一"), "", t("三"), "", t("五"), ""];
+const MONTH_LABELS = [
+  t("1月"),
+  t("2月"),
+  t("3月"),
+  t("4月"),
+  t("5月"),
+  t("6月"),
+  t("7月"),
+  t("8月"),
+  t("9月"),
+  t("10月"),
+  t("11月"),
+  t("12月"),
+];
+
+function renderStrong(template: string, value: string) {
+  const idx = template.indexOf("{n}");
+  if (idx === -1) return template;
+  return (
+    <>
+      {template.slice(0, idx)}
+      <strong>{value}</strong>
+      {template.slice(idx + 3)}
+    </>
+  );
+}
 
 function intensityLevel(reviews: number): 0 | 1 | 2 | 3 | 4 {
   if (reviews <= 0) return 0;
@@ -97,10 +124,10 @@ export function Heatmap({ days }: { days: Record<string, DayStat> }) {
       totalReviews += r;
 
       if (i === 0) {
-        monthLabels[col] = `${d.getMonth() + 1}月`;
+        monthLabels[col] = MONTH_LABELS[d.getMonth()];
       } else if (d.getDate() === 1) {
         if (col === 1 && monthLabels[0]) monthLabels[0] = "";
-        monthLabels[col] = `${d.getMonth() + 1}月`;
+        monthLabels[col] = MONTH_LABELS[d.getMonth()];
       }
 
       const cell: DayCell = {
@@ -112,7 +139,7 @@ export function Heatmap({ days }: { days: Record<string, DayStat> }) {
         mins,
         level: intensityLevel(r),
         isToday: key === todayStr,
-        label: `${key}：答题 ${r} 次 · 新词 ${n} 个 · ${mins} 分钟`,
+        label: t("{date}：答题 {r} 次 · 新词 {n} 个 · {mins} 分钟", { date: key, r, n, mins }),
       };
       slots.push(cell);
       byKey.set(key, cell);
@@ -138,17 +165,11 @@ export function Heatmap({ days }: { days: Record<string, DayStat> }) {
   return (
     <div className="starlight-heatmap" onMouseLeave={() => setActiveKey(null)}>
       <div className="hm-head">
-        <h3 className="eyebrow">90 天星光学习日历</h3>
-        <ul className="hm-kpis" aria-label="近 90 天学习统计">
-          <li>
-            活跃 <strong>{model.activeDays}</strong> 天
-          </li>
-          <li>
-            累计答题 <strong>{model.totalReviews.toLocaleString()}</strong> 次
-          </li>
-          <li>
-            最长连胜 <strong>{model.longestStreak}</strong> 天
-          </li>
+        <h3 className="eyebrow">{t("90 天星光学习日历")}</h3>
+        <ul className="hm-kpis" aria-label={t("近 90 天学习统计")}>
+          <li>{renderStrong(t("活跃 {n} 天"), String(model.activeDays))}</li>
+          <li>{renderStrong(t("累计答题 {n} 次"), model.totalReviews.toLocaleString())}</li>
+          <li>{renderStrong(t("最长连胜 {n} 天"), String(model.longestStreak))}</li>
         </ul>
       </div>
 
@@ -166,7 +187,7 @@ export function Heatmap({ days }: { days: Record<string, DayStat> }) {
             ))}
           </div>
 
-          <div className="hm-grid" role="group" aria-label="过去 91 天每日学习热力图">
+          <div className="hm-grid" role="group" aria-label={t("过去 91 天每日学习热力图")}>
             {model.slots.map((slot) => {
               if (slot.kind === "spacer") {
                 return <span key={slot.key} className="hm-spacer" aria-hidden="true" />;
@@ -200,16 +221,16 @@ export function Heatmap({ days }: { days: Record<string, DayStat> }) {
 
       <div className="hm-foot">
         <output className={`hm-readout ${activeCell ? "" : "is-idle"}`} aria-live="polite">
-          {activeCell ? activeCell.label : "悬停或点选格子查看当日详情 · 「长期记住」指记忆稳定度超过 21 天"}
+          {activeCell ? activeCell.label : t("悬停或点选格子查看当日详情 · 「长期记住」指记忆稳定度超过 21 天")}
         </output>
         <div className="hm-legend" aria-hidden="true">
-          <span>少</span>
+          <span>{t("少")}</span>
           <span className="hm-legend-dot hm-l0" />
           <span className="hm-legend-dot hm-l1" />
           <span className="hm-legend-dot hm-l2" />
           <span className="hm-legend-dot hm-l3" />
           <span className="hm-legend-dot hm-l4" />
-          <span>多</span>
+          <span>{t("多")}</span>
         </div>
       </div>
     </div>

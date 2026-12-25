@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from "react";
 import type { Accent } from "../atlas/types";
+import { t } from "../lib/i18n";
 import { idbAvailable, idbGet, idbPut } from "./idb";
 import type { CardState, Grade } from "./srs";
 
@@ -452,14 +453,14 @@ export function importBackup(text: string): { ok: true; cards: number } | { ok: 
   try {
     data = JSON.parse(text);
   } catch {
-    return { ok: false, error: "文件不是有效的 JSON。" };
+    return { ok: false, error: t("文件不是有效的 JSON。") };
   }
   if (!isObj(data) || data.app !== "word-atlas" || data.version !== 2 || !isObj(data.progress))
-    return { ok: false, error: "这不是词光的学习备份。" };
+    return { ok: false, error: t("这不是词光的学习备份。") };
   const id = state.progress.datasetId;
-  if (data.progress.datasetId !== id) return { ok: false, error: "备份来自另一个词库，请先切换到对应词库。" };
+  if (data.progress.datasetId !== id) return { ok: false, error: t("备份来自另一个词库，请先切换到对应词库。") };
   // Reject an unsupported inner version instead of letting sanitizeProgress empty it and overwrite real cards.
-  if (data.progress.version !== 2) return { ok: false, error: "备份的数据版本不受支持，未做改动。" };
+  if (data.progress.version !== 2) return { ok: false, error: t("备份的数据版本不受支持，未做改动。") };
   const progress = sanitizeProgress({ ...data.progress, session: null }, id);
   state = { ...state, progress, settings: { ...sanitizeSettings(data.settings), onboarded: true } };
   emit();
