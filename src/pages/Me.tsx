@@ -1,7 +1,7 @@
 import { Download, FileSpreadsheet, RotateCcw, Upload } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useAtlas } from "../atlas/context";
-import { t } from "../lib/i18n";
+import { fmtNum, readStoredLang, t } from "../lib/i18n";
 import { exportAnkiCsv } from "../store/anki";
 import { applySpellSetting } from "../store/session";
 import { isMastered } from "../store/srs";
@@ -45,11 +45,13 @@ export function Me({ privateAvailable }: { privateAvailable: boolean }) {
 
   const set = (patch: Partial<Settings>) => store.settings(patch);
   const changeLang = async (next: Lang) => {
-    if (next === settings.lang || switchingLang) return;
+    const prev = settings.lang;
+    if (next === prev || switchingLang) return;
     setSwitchingLang(true);
     store.settings({ lang: next });
     const ok = await flush();
-    if (!ok) {
+    if (!ok || readStoredLang() !== next) {
+      store.settings({ lang: prev });
       setSwitchingLang(false);
       toast(t("保存语言设置失败，请检查浏览器存储空间。"), "warn");
       return;
@@ -73,14 +75,14 @@ export function Me({ privateAvailable }: { privateAvailable: boolean }) {
     a.download = `word-atlas-anki-${dayKey()}.csv`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-    toast(t("已导出 {n} 个词（Anki CSV）", { n: count }), "ok");
+    toast(t("已导出 {n} 个词（Anki CSV）", { n: fmtNum(count) }), "ok");
   };
   const restore = async (f: File) => {
     if (f.size > 30 * 1024 * 1024) return toast(t("文件太大，不像是学习备份。"), "warn");
     const existing = Object.keys(store.get().progress.cards).length;
-    if (existing && !confirm(t("导入备份会覆盖当前 {n} 个词的学习记录，确定继续？", { n: existing }))) return;
+    if (existing && !confirm(t("导入备份会覆盖当前 {n} 个词的学习记录，确定继续？", { n: fmtNum(existing) }))) return;
     const r = importBackup(await f.text());
-    toast(r.ok ? t("已恢复 {n} 个词的记忆", { n: r.cards }) : r.error, r.ok ? "ok" : "warn");
+    toast(r.ok ? t("已恢复 {n} 个词的记忆", { n: fmtNum(r.cards) }) : r.error, r.ok ? "ok" : "warn");
   };
   const maxF = Math.max(1, ...stats.forecast);
 
@@ -95,17 +97,17 @@ export function Me({ privateAvailable }: { privateAvailable: boolean }) {
         <div>
           <dt>{t("连续学习")}</dt>
           <dd>
-            {streakOf(progress.days)}
+            {fmtNum(streakOf(progress.days))}
             <small>{t("天")}</small>
           </dd>
         </div>
         <div>
           <dt>{t("已点亮")}</dt>
-          <dd>{stats.learned.toLocaleString()}</dd>
+          <dd>{fmtNum(stats.learned)}</dd>
         </div>
         <div>
           <dt>{t("长期记住")}</dt>
-          <dd>{stats.mastered.toLocaleString()}</dd>
+          <dd>{fmtNum(stats.mastered)}</dd>
         </div>
         <div>
           <dt>{t("首次正确率")}</dt>
@@ -117,7 +119,7 @@ export function Me({ privateAvailable }: { privateAvailable: boolean }) {
         <div>
           <dt>{t("学习时长")}</dt>
           <dd>
-            {stats.minutes}
+            {fmtNum(stats.minutes)}
             <small>{t("分钟")}</small>
           </dd>
         </div>
@@ -134,7 +136,7 @@ export function Me({ privateAvailable }: { privateAvailable: boolean }) {
             {stats.forecast.map((n, i) => (
               <li key={i}>
                 <span style={{ height: `${(n / maxF) * 100}%` }} />
-                <b>{n}</b>
+                <b>{fmtNum(n)}</b>
                 <small>{i === 0 ? t("今天") : i === 1 ? t("明天") : `+${i}`}</small>
               </li>
             ))}
@@ -305,13 +307,13 @@ export function Me({ privateAvailable }: { privateAvailable: boolean }) {
           </div>
           {(progress.known?.length ?? 0) > 0 && (
             <div className="known-row">
-              <span>{renderBoldCount(t("手动标熟：{n} 词"), progress.known!.length)}</span>
+              <span>{renderBoldCount(t("手动标熟：{n} 词"), fmtNum(progress.known!.length))}</span>
               <button
                 type="button"
                 className="btn btn-ghost known-row-btn"
                 onClick={() => {
                   const count = progress.known?.length ?? 0;
-                  if (confirm(t("确定将这 {n} 个手动标熟的词全部恢复为待学？", { n: count }))) {
+                  if (confirm(t("确定将这 {n} 个手动标熟的词全部恢复为待学？", { n: fmtNum(count) }))) {
                     clearKnown();
                     toast(t("已全部恢复为待学"), "ok");
                   }
@@ -328,7 +330,7 @@ export function Me({ privateAvailable }: { privateAvailable: boolean }) {
   );
 }
 
-function renderBoldCount(template: string, count: number) {
+function renderBoldCount(template: string, count: string) {
   const idx = template.indexOf("{n}");
   if (idx === -1) return template;
   return (

@@ -5,8 +5,8 @@ export const shared: Record<string, string> = {
   练习: "Latihan",
   我的: "Saya",
   重新加载: "Muat ulang",
-  "词光 Word Atlas 首页": "Beranda Word Atlas",
-  "词光 Word Atlas · 一词一画，点亮雅思": "Word Atlas · Kosakata IELTS lewat gambar",
+  "Word Atlas 首页": "Beranda Word Atlas",
+  "Word Atlas · 一词一画，点亮雅思": "Word Atlas · Kosakata IELTS lewat gambar",
   主导航: "Navigasi utama",
   搜索单词: "Cari kata",
   切换到浅色: "Beralih ke mode terang",
@@ -63,7 +63,7 @@ export const shared: Record<string, string> = {
 
   // Backup import errors (store/store.ts)
   "文件不是有效的 JSON。": "File bukan JSON yang valid.",
-  "这不是词光的学习备份。": "Ini bukan file cadangan Word Atlas.",
+  "这不是 Word Atlas 的学习备份。": "Ini bukan file cadangan Word Atlas.",
   "备份来自另一个词库，请先切换到对应词库。": "Cadangan berasal dari katalog lain, pindah ke katalog itu dulu.",
   "备份的数据版本不受支持，未做改动。": "Versi data cadangan tidak didukung, tidak ada yang diubah.",
 };

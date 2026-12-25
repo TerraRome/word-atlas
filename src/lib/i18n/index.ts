@@ -18,16 +18,20 @@ export const DICT_ID: Record<string, string> = {
   ...intro,
 };
 
-function readInitialLang(): Lang {
-  if (typeof window === "undefined") return "id";
+export function readStoredLang(): Lang | null {
+  if (typeof window === "undefined") return null;
   try {
     const raw = window.localStorage?.getItem(SETTINGS_KEY);
-    if (!raw) return "id";
+    if (!raw) return null;
     const parsed = JSON.parse(raw) as { lang?: unknown } | null;
-    return parsed?.lang === "zh" ? "zh" : "id";
+    return parsed?.lang === "zh" || parsed?.lang === "id" ? parsed.lang : null;
   } catch {
-    return "id";
+    return null;
   }
+}
+
+function readInitialLang(): Lang {
+  return readStoredLang() ?? "id";
 }
 
 let activeLang: Lang = readInitialLang();
@@ -38,6 +42,14 @@ export function getLang(): Lang {
 
 export function setLang(lang: Lang): void {
   activeLang = lang;
+}
+
+export function locale(): "id-ID" | "zh-CN" {
+  return activeLang === "zh" ? "zh-CN" : "id-ID";
+}
+
+export function fmtNum(n: number): string {
+  return n.toLocaleString(locale());
 }
 
 function interpolate(template: string, params?: Params): string {

@@ -2,7 +2,7 @@ import { CornerDownLeft, Search } from "lucide-react";
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import type { WordRef } from "../atlas/types";
 import { useAtlas } from "../atlas/context";
-import { t } from "../lib/i18n";
+import { fmtNum, t } from "../lib/i18n";
 import { isChinese, matchSense, searchAtlas } from "../lib/search";
 import { openWord } from "../lib/router";
 import { Illustration } from "./Illustration";
@@ -82,7 +82,7 @@ export function Palette({ open, onClose }: { open: boolean; onClose: () => void 
           {deferredQ && !results.length && <li className="palette-empty">{t("没有找到「{q}」", { q: deferredQ })}</li>}
           {!q && (
             <li className="palette-hint">
-              {t("{count} 个词条 · 支持英文前缀与全部中文义项搜索", { count: atlas.count.toLocaleString() })} · <kbd>↑</kbd>
+              {t("{count} 个词条 · 支持英文前缀与全部中文义项搜索", { count: fmtNum(atlas.count) })} · <kbd>↑</kbd>
               <kbd>↓</kbd> {t("选择")} <kbd>↵</kbd> {t("打开")}
             </li>
           )}

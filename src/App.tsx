@@ -4,7 +4,7 @@ import { AtlasContext, useAtlas, useEntry } from "./atlas/context";
 import { loadOpenAtlas, loadPrivateAtlas } from "./atlas/data";
 import type { Atlas } from "./atlas/types";
 import { REPO_URL } from "./config";
-import { getLang, t } from "./lib/i18n";
+import { fmtNum, getLang, t } from "./lib/i18n";
 import { closeWord, currentLocation, go, openWord, useLocation, type Route } from "./lib/router";
 import { Today } from "./pages/Today";
 import { cue } from "./lib/sound";
@@ -54,7 +54,7 @@ export default function App() {
 
   useEffect(() => {
     document.documentElement.lang = getLang() === "zh" ? "zh-CN" : "id";
-    document.title = t("词光 Word Atlas · 一词一画，点亮雅思");
+    document.title = t("Word Atlas · 一词一画，点亮雅思");
   }, []);
 
   useEffect(() => {
@@ -133,7 +133,7 @@ function Shell({ privateAvailable }: { privateAvailable: boolean }) {
     <div className={`app ${focus ? "is-focus" : ""}`}>
       {!focus && (
         <header className="topbar">
-          <a className="topbar-logo" href="#/" aria-label={t("词光 Word Atlas 首页")}>
+          <a className="topbar-logo" href="#/" aria-label={t("Word Atlas 首页")}>
             <Logo />
           </a>
           <nav className="topnav" aria-label={t("主导航")}>
@@ -179,7 +179,7 @@ function Shell({ privateAvailable }: { privateAvailable: boolean }) {
 
       {!focus && (
         <footer className="footer">
-          <Logo compact />
+          <Logo />
           <p>
             {t("一词一画，点亮雅思")} · {t("免费开源")} ·{" "}
             <a href={REPO_URL} target="_blank" rel="noreferrer">
@@ -260,7 +260,7 @@ function WordSheet({ id }: { id: string | null }) {
             <ChevronLeft size={20} />
           </button>
           <span>
-            {(ref.order + 1).toLocaleString()} / {atlas.count.toLocaleString()}
+            {fmtNum(ref.order + 1)} / {fmtNum(atlas.count)}
           </span>
           <button className="icon-btn" onClick={() => neighbor(1)} disabled={ref.order >= atlas.count - 1} aria-label={t("下一个")}>
             <ChevronRight size={20} />

@@ -13,8 +13,7 @@ export function Mark({ size = 28 }: { size?: number }) {
   );
 }
 
-export function Logo({ compact = false }: { compact?: boolean }) {
-  void compact;
+export function Logo() {
   return (
     <span className="logo">
       <Mark />

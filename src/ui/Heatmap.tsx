@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { t } from "../lib/i18n";
+import { fmtNum, t } from "../lib/i18n";
 import { dayKey, type DayStat } from "../store/store";
 
 interface DayCell {
@@ -139,7 +139,7 @@ export function Heatmap({ days }: { days: Record<string, DayStat> }) {
         mins,
         level: intensityLevel(r),
         isToday: key === todayStr,
-        label: t("{date}：答题 {r} 次 · 新词 {n} 个 · {mins} 分钟", { date: key, r, n, mins }),
+        label: t("{date}：答题 {r} 次 · 新词 {n} 个 · {mins} 分钟", { date: key, r: fmtNum(r), n: fmtNum(n), mins: fmtNum(mins) }),
       };
       slots.push(cell);
       byKey.set(key, cell);
@@ -167,9 +167,9 @@ export function Heatmap({ days }: { days: Record<string, DayStat> }) {
       <div className="hm-head">
         <h3 className="eyebrow">{t("90 天星光学习日历")}</h3>
         <ul className="hm-kpis" aria-label={t("近 90 天学习统计")}>
-          <li>{renderStrong(t("活跃 {n} 天"), String(model.activeDays))}</li>
-          <li>{renderStrong(t("累计答题 {n} 次"), model.totalReviews.toLocaleString())}</li>
-          <li>{renderStrong(t("最长连胜 {n} 天"), String(model.longestStreak))}</li>
+          <li>{renderStrong(t("活跃 {n} 天"), fmtNum(model.activeDays))}</li>
+          <li>{renderStrong(t("累计答题 {n} 次"), fmtNum(model.totalReviews))}</li>
+          <li>{renderStrong(t("最长连胜 {n} 天"), fmtNum(model.longestStreak))}</li>
         </ul>
       </div>
 
