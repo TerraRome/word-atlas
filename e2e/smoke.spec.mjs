@@ -181,7 +181,7 @@ async function main() {
     browser = await launchBrowser();
     console.log(`Running E2E smoke tests against ${BASE_URL} (Chromium ${browser.version()})`);
 
-    // Desktop context for journeys 1-5 (reducedMotion keeps Splash/CSS/ViewTransitions deterministic in CI).
+    // Desktop context for journeys 1-6 (reducedMotion keeps Splash/CSS/ViewTransitions deterministic in CI).
     const desktop = await browser.newContext({
       viewport: { width: 1280, height: 800 },
       reducedMotion: "reduce",
@@ -196,7 +196,7 @@ async function main() {
       const greeting = page.locator("header.greet h1.display");
       await greeting.waitFor({ state: "visible", timeout: 10_000 });
       const greetText = (await greeting.textContent())?.trim() || "";
-      assert.match(greetText, /探索者/, `Expected greeting to include 探索者, got: ${greetText}`);
+      assert.match(greetText, /penjelajah/i, `Expected greeting to include penjelajah, got: ${greetText}`);
 
       const journey = page.locator("section.journey");
       await journey.waitFor({ state: "visible", timeout: 10_000 });
@@ -205,15 +205,15 @@ async function main() {
       assert.ok(((await cta.textContent()) || "").trim().length > 0, "Expected non-empty journey CTA");
     });
 
-    await runJourney("2. Atlas Search & multi-sense lookup ('缠绕' -> 'wind' sheet)", async () => {
+    await runJourney("2. Atlas Search & multi-sense lookup ('melilitkan' -> 'wind' sheet)", async () => {
       await page.goto(`${BASE_URL}/#/atlas`, { waitUntil: "domcontentloaded" });
       await page.locator(".page.atlas").waitFor({ state: "visible", timeout: 10_000 });
 
-      const searchInput = page.locator('.page.atlas input[placeholder*="搜索"]');
+      const searchInput = page.locator('.page.atlas input[placeholder*="Cari"]');
       await searchInput.waitFor({ state: "visible", timeout: 5_000 });
-      await searchInput.fill("缠绕");
+      await searchInput.fill("melilitkan");
 
-      // PR #41: secondary Chinese sense "缠绕" must match headword "wind".
+      // Secondary Indonesian sense "melilitkan" must match headword "wind".
       const windTile = page
         .locator(".vgrid button.tile")
         .filter({ has: page.locator(".tile-word", { hasText: /^wind$/ }) })
@@ -232,7 +232,7 @@ async function main() {
       const senseCount = await senses.count();
       assert.ok(senseCount >= 2, `Expected multiple senses for 'wind', got ${senseCount}`);
       const sensesText = (await sheet.locator("ol.senses").textContent()) || "";
-      assert.match(sensesText, /缠绕/, `Expected 'wind' senses to contain '缠绕', got: ${sensesText}`);
+      assert.match(sensesText, /melilitkan/i, `Expected 'wind' senses to contain 'melilitkan', got: ${sensesText}`);
 
       await sheet.locator("button.sheet-close").click();
       await sheet.waitFor({ state: "detached", timeout: 5_000 });
@@ -256,7 +256,7 @@ async function main() {
       }
 
       // Pause and return to Today cleanly.
-      await page.locator('.learn-top button[aria-label="暂停并返回"]').click();
+      await page.locator('.learn-top button[aria-label="Jeda dan kembali"]').click();
       await page.locator(".page.today").waitFor({ state: "visible", timeout: 10_000 });
     });
 
@@ -267,9 +267,9 @@ async function main() {
       const modeCount = await page.locator(".mode-cards .mode-card").count();
       assert.equal(modeCount, 3, `Expected 3 practice mode cards, got ${modeCount}`);
 
-      const startRound = page.locator(".page.practice button.btn-primary", { hasText: "开始一轮" });
+      const startRound = page.locator(".page.practice button.btn-primary", { hasText: "Mulai ronde" });
       await startRound.waitFor({ state: "visible", timeout: 5_000 });
-      assert.ok(await startRound.isEnabled(), "Expected '开始一轮' button to be enabled");
+      assert.ok(await startRound.isEnabled(), "Expected 'Mulai ronde' button to be enabled");
       await startRound.click();
 
       await page.locator(".page.practice.typing .typing-stage").waitFor({ state: "visible", timeout: 10_000 });
@@ -295,12 +295,89 @@ async function main() {
       assert.ok(segmentedButtons >= 10, `Expected settings segmented controls, got ${segmentedButtons}`);
     });
 
+    await runJourney("6. Language switch (ID -> ZH -> reload -> ID) preserves progress & active session", async () => {
+      // Ensure both graded card progress and an active session exist before switching.
+      await page.goto(`${BASE_URL}/#/learn`, { waitUntil: "domcontentloaded" });
+      await page.locator(".learn .learn-stage").waitFor({ state: "visible", timeout: 10_000 });
+
+      for (let i = 0; i < 8; i++) {
+        const stepView = page.locator(".learn-stage .intro, .learn-stage .quiz").first();
+        await stepView.waitFor({ state: "visible", timeout: 10_000 });
+        if (await page.locator(".learn-stage .quiz").isVisible()) break;
+        await page.locator(".learn-stage .intro button.btn-primary").click();
+      }
+
+      const firstOption = page.locator(".learn-stage .quiz button.option").first();
+      await firstOption.waitFor({ state: "visible", timeout: 10_000 });
+      await firstOption.click();
+
+      const nextBtn = page.locator(".learn-stage .quiz .feedback button.btn-xl");
+      await nextBtn.waitFor({ state: "visible", timeout: 5_000 });
+      await nextBtn.click();
+
+      await page.locator('.learn-top button[aria-label="Jeda dan kembali"]').click();
+      await page.locator(".page.today").waitFor({ state: "visible", timeout: 10_000 });
+
+      // Go to Saya page and snapshot stored progress once flushed to localStorage.
+      await page.goto(`${BASE_URL}/#/me`, { waitUntil: "domcontentloaded" });
+      await page.locator(".page.me").waitFor({ state: "visible", timeout: 10_000 });
+
+      await page.waitForFunction(() => {
+        const raw = localStorage.getItem("word-atlas:v2:word-atlas-open");
+        if (!raw) return false;
+        const p = JSON.parse(raw);
+        return p && p.session && Object.keys(p.cards || {}).length >= 1;
+      }, undefined, { timeout: 10_000 });
+
+      const progressBefore = await page.evaluate(() => JSON.parse(localStorage.getItem("word-atlas:v2:word-atlas-open") || "null"));
+      assert.ok(progressBefore && Object.keys(progressBefore.cards).length >= 1, "Expected >= 1 graded card before language switch");
+      assert.ok(progressBefore.session && progressBefore.session.steps.length > 0, "Expected active session before language switch");
+
+      const heading = page.locator(".page.me header.page-head h1.display");
+      assert.equal((await heading.textContent())?.trim(), "Langit bintangmu", "Expected Indonesian heading on Saya page");
+
+      // Switch to 中文 (triggers page reload).
+      const zhBtn = page.locator('section.panel.settings button[lang="zh-CN"]');
+      await zhBtn.waitFor({ state: "visible", timeout: 5_000 });
+      await Promise.all([page.waitForNavigation({ waitUntil: "domcontentloaded", timeout: 15_000 }), zhBtn.click()]);
+
+      await heading.waitFor({ state: "visible", timeout: 10_000 });
+      assert.equal((await heading.textContent())?.trim(), "你的星空", "Expected Chinese heading after switching to 中文");
+      assert.equal((await page.locator(".page.me header.page-head .eyebrow").textContent())?.trim(), "我的");
+      assert.equal(await page.locator('section.panel.settings button[lang="zh-CN"]').getAttribute("aria-pressed"), "true");
+      const zhNavText = (await page.locator("header.topbar nav").textContent()) || "";
+      assert.match(zhNavText, /今日/, `Expected Chinese nav text, got: ${zhNavText}`);
+      assert.match(zhNavText, /图鉴/, `Expected Chinese nav text, got: ${zhNavText}`);
+
+      // Reload and verify Chinese persists.
+      await page.reload({ waitUntil: "domcontentloaded" });
+      await heading.waitFor({ state: "visible", timeout: 10_000 });
+      assert.equal((await heading.textContent())?.trim(), "你的星空", "Expected Chinese heading to persist after reload");
+      assert.equal(await page.locator('section.panel.settings button[lang="zh-CN"]').getAttribute("aria-pressed"), "true");
+
+      // Switch back to Bahasa Indonesia (triggers page reload).
+      const idBtn = page.locator('section.panel.settings button[lang="id"]');
+      await idBtn.waitFor({ state: "visible", timeout: 5_000 });
+      await Promise.all([page.waitForNavigation({ waitUntil: "domcontentloaded", timeout: 15_000 }), idBtn.click()]);
+
+      await heading.waitFor({ state: "visible", timeout: 10_000 });
+      assert.equal((await heading.textContent())?.trim(), "Langit bintangmu", "Expected Indonesian heading after switching back");
+      assert.equal(await page.locator('section.panel.settings button[lang="id"]').getAttribute("aria-pressed"), "true");
+      const idNavText = (await page.locator("header.topbar nav").textContent()) || "";
+      assert.match(idNavText, /Hari ini/, `Expected Indonesian nav text, got: ${idNavText}`);
+      assert.match(idNavText, /Atlas/, `Expected Indonesian nav text, got: ${idNavText}`);
+
+      // Verify stored progress (cards, session, days, etc.) is identical.
+      const progressAfter = await page.evaluate(() => JSON.parse(localStorage.getItem("word-atlas:v2:word-atlas-open") || "null"));
+      assert.deepEqual(progressAfter, progressBefore, "Expected stored progress and session to be identical after ID -> ZH -> ID switch");
+    });
+
     assert.deepEqual(desktopErrors.pageErrors, [], `Desktop uncaught pageerrors: ${desktopErrors.pageErrors.join("; ")}`);
     assert.deepEqual(desktopErrors.consoleErrors, [], `Desktop unexpected console errors: ${desktopErrors.consoleErrors.join("; ")}`);
     assert.deepEqual(desktopErrors.criticalHttpErrors, [], `Desktop critical HTTP errors: ${desktopErrors.criticalHttpErrors.join("; ")}`);
     await desktop.close();
 
-    // Mobile context (375x812) for journey 6.
+    // Mobile context (375x812) for journey 7.
     const mobile = await browser.newContext({
       viewport: { width: 375, height: 812 },
       reducedMotion: "reduce",
@@ -308,7 +385,7 @@ async function main() {
     const mPage = await mobile.newPage();
     const mobileErrors = attachErrorCollectors(mPage);
 
-    await runJourney("6. Mobile viewport (375x812) renders Today & Atlas without horizontal overflow", async () => {
+    await runJourney("7. Mobile viewport (375x812) renders Today & Atlas without horizontal overflow", async () => {
       await mPage.goto(`${BASE_URL}/#/`, { waitUntil: "domcontentloaded" });
       await dismissSplashAndOnboarding(mPage);
       await mPage.locator(".page.today section.journey").waitFor({ state: "visible", timeout: 10_000 });
@@ -341,7 +418,7 @@ async function main() {
     assert.deepEqual(mobileErrors.criticalHttpErrors, [], `Mobile critical HTTP errors: ${mobileErrors.criticalHttpErrors.join("; ")}`);
     await mobile.close();
 
-    console.log("All 6 E2E smoke journeys passed with 0 pageerrors and 0 unexpected console errors.");
+    console.log("All 7 E2E smoke journeys passed with 0 pageerrors and 0 unexpected console errors.");
   } catch (err) {
     const serverErr = getStderr().trim();
     if (serverErr) {

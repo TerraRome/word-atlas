@@ -11,7 +11,7 @@ export const intro: Record<string, string> = {
   "日常基础词已有一定积累，稳固高频表达后就能顺畅读懂常见话题。":
     "Kata dasar harian sudah cukup kuat. Perkuat kosakata sering pakai agar bacaan umum makin lancar.",
   "已跨过基础门槛，正迈向雅思核心词汇区间，坚持积累很快就能突破瓶颈。":
-    "Fondasimu sudah lewat tahap dasar dan masuk area inti IELTS. Konsisten sebentar lagi akan naik kelas.",
+    "Fondasimu sudah lewat tahap dasar dan masuk kosakata inti IELTS. Terus konsisten, sebentar lagi kamu naik tingkat.",
   "具备扎实的中高阶词汇储备，攻克学术高频与同义替换就能冲刺高分。":
     "Kosakata menengah-lanjutmu sudah solid. Dalami kata akademik dan sinonim untuk mengejar skor tinggi.",
   "拥有优秀的高阶英语词汇视野，精炼 C1–C2 学术精词即可向顶尖表现迈进。":
@@ -60,7 +60,7 @@ export const intro: Record<string, string> = {
   词: "kata",
   "雅思参考 {band}": "Kisaran IELTS {band}",
   "CEFR 六阶掌握度": "Penguasaan 6 tingkat CEFR",
-  "推荐学习起点：{code}（{name}）": "Mulai disarankan: {code} ({name})",
+  "推荐学习起点：{code}（{name}）": "Saran tingkat awal: {code} ({name})",
   起点: "Mulai",
   "设为我的起点等级 ({code})": "Atur sebagai tingkat awal ({code})",
   "正在生成...": "Membuat kartu...",
@@ -70,7 +70,7 @@ export const intro: Record<string, string> = {
   // Splash (Splash.tsx)
   "欢迎打开雅思大门，点击进入": "Word Atlas · Kosakata IELTS lewat gambar, ketuk untuk masuk",
   欢迎打开雅思大门: "Kosakata IELTS lewat gambar",
-  "点击开启 · 按任意键": "Ketuk untuk mulai · Tekan tombol apa saja",
+  "点击开启 · 按任意键": "Ketuk atau tekan tombol apa saja",
   跳过: "Lewati",
 
   // Galaxy (Galaxy.tsx) — 未学/学习中/已掌握 dipakai ulang dari browse.ts
@@ -107,7 +107,7 @@ export const intro: Record<string, string> = {
 
   "{date} · 今天点亮了 {n} 颗星": "{date} · {n} bintang menyala hari ini",
   "学了 {n} 个词，首次正确 {pct}%": "Belajar {n} kata, akurasi pertama {pct}%",
-  "新词 {n} · 复习 {r} · 需要再见面 {w}": "Kata baru {n} · Ulangan {r} · Perlu diulang lagi {w}",
+  "新词 {n} · 复习 {r} · 需要再见面 {w}": "Kata baru {n} · Ulangan {r} · Perlu diulang {w}",
   成绩卡已保存: "Kartu hasil tersimpan",
   成绩卡生成失败: "Gagal membuat kartu hasil",
 };

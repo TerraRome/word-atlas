@@ -26,7 +26,7 @@ export const shared: Record<string, string> = {
 
   // Ambience (Ambience.tsx & sound.ts)
   星空音乐: "Musik berbintang",
-  雨天图书馆: "Perpustakaan hujan",
+  雨天图书馆: "Hujan di perpustakaan",
   清晨海岸: "Pantai pagi",
   林间早晨: "Pagi di hutan",
   夜晚壁炉: "Perapian malam",
@@ -41,7 +41,7 @@ export const shared: Record<string, string> = {
   // Palette (Palette.tsx)
   "搜索英文或中文，例如 serendipity / 环境": "Cari kata Inggris atau artinya, mis. serendipity",
   "没有找到「{q}」": "Tidak ditemukan \"{q}\"",
-  "{count} 个词条 · 支持英文前缀与全部中文义项搜索": "{count} kata · Cari awalan Inggris atau arti",
+  "{count} 个词条 · 支持英文前缀与全部中文义项搜索": "{count} entri kata · Cari kata Inggris atau artinya",
   选择: "pilih",
   打开: "buka",
 

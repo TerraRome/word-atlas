@@ -15,8 +15,7 @@ export const browse: Record<string, string> = {
   收藏: "Tersimpan",
   错词本: "Kata yang salah",
   "图鉴 · {count} 词": "Atlas · {count} kata",
-  "每个词，": "Setiap kata,",
-  "都有一幅画。": "punya satu gambar.",
+  "每个词，都有一幅画。": "Setiap kata punya satu gambar.",
   "{examples} 条原创例句 · 英美发音 · 按难度和 {topics} 个雅思话题整理":
     "{examples} contoh kalimat orisinal · Audio UK/US · Disusun menurut tingkat & {topics} topik IELTS",
   搜索单词或中文释义: "Cari kata atau artinya",
@@ -42,7 +41,7 @@ export const browse: Record<string, string> = {
   "错词突击复习 ({count} 词)": "Ulangi cepat ({count} kata)",
   星图搜索匹配: "Hasil pencarian peta bintang",
   "匹配 {count} 词": "Cocok {count} kata",
-  无匹配星标: "Tidak ada bintang cocok",
+  无匹配星标: "Tidak ada bintang yang cocok",
   "显示前 5 项": "Menampilkan 5 teratas",
   点击飞往星标: "Klik untuk menuju bintang",
   "换个关键词试试看。": "Coba kata kunci lain.",
@@ -50,7 +49,7 @@ export const browse: Record<string, string> = {
   "在星图中聚焦 {word}": "Fokus ke {word} di peta bintang",
   查看词卡: "Lihat kartu",
   "错词本还是空的，做题答错的词会自动收录在这里。":
-    "Belum ada kata yang salah. Kata yang salah dijawab saat latihan otomatis masuk ke sini.",
+    "Belum ada kata yang salah. Kata yang kamu jawab salah otomatis masuk ke sini.",
   "还没有收藏词汇，打开任意词卡点击右上角书签即可收藏。":
     "Belum ada kata tersimpan. Buka kartu kata mana saja lalu ketuk ikon simpan di kanan atas.",
   "这片星域还没有词。换个筛选条件试试。": "Belum ada kata di sini. Coba ubah filter pencarianmu.",

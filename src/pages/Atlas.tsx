@@ -291,11 +291,7 @@ export function AtlasPage({
       <header className="atlas-head">
         <div>
           <p className="eyebrow">{t("图鉴 · {count} 词", { count: fmtNum(atlas.count) })}</p>
-          <h1 className="display">
-            {t("每个词，")}
-            <br className="br-sm" />
-            {t("都有一幅画。")}
-          </h1>
+          <h1 className="display">{t("每个词，都有一幅画。")}</h1>
           <p className="lede">
             {t("{examples} 条原创例句 · 英美发音 · 按难度和 {topics} 个雅思话题整理", {
               examples: fmtNum(atlas.examples),
