@@ -105,6 +105,21 @@ class PackagePublicTests(unittest.TestCase):
         self.assertFalse((out / "stale.txt").exists())
         self.assertEqual((out / ".git" / "keep.txt").read_text(), "git data")
 
+    def test_exports_indonesian_translation_folders(self):
+        (self.project / "data" / "translations" / "id").mkdir(parents=True)
+        (self.project / "data" / "translations" / "id" / "0.json").write_text("{}")
+        (self.project / "public" / "atlas" / "i18n" / "id" / "entries").mkdir(parents=True)
+        (self.project / "public" / "atlas" / "i18n" / "id" / "index.json").write_text("{}")
+        (self.project / "public" / "atlas" / "i18n" / "id" / "entries" / "0.json").write_text("{}")
+        out = self.base / "exports" / "i18n"
+        result = self.export(out)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        manifest = json.loads((out / "PUBLIC_MANIFEST.json").read_text())
+        paths = {item["path"] for item in manifest["items"]}
+        self.assertIn("data/translations/id/0.json", paths)
+        self.assertIn("public/atlas/i18n/id/index.json", paths)
+        self.assertIn("public/atlas/i18n/id/entries/0.json", paths)
+
 
 if __name__ == "__main__":
     unittest.main()
