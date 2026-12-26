@@ -21,6 +21,10 @@ export interface OriginalDataset {
 
 export function loadOriginalDataset(rootDir: string): OriginalDataset;
 
+export function loadTranslations(rootDir: string): Map<string, Record<string, unknown>>;
+
+export function readIdsFile(filePath: string, rootDir: string): string[];
+
 export interface BuildResult {
   total: number;
   translated: number;

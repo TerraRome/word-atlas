@@ -10,6 +10,7 @@ import { buildSession, masteredCount, todayPlan } from "../store/session";
 import { isMastered } from "../store/srs";
 import { dayKey, store, useStore } from "../store/store";
 import { Highlight, Pronounce } from "../ui/EntryView";
+import { boldCount } from "../ui/format";
 import { Illustration } from "../ui/Illustration";
 import { Ring } from "../ui/Ring";
 
@@ -17,17 +18,6 @@ const Galaxy = lazy(() => import("../galaxy/Galaxy").then((m) => ({ default: m.G
 const PlacementModal = lazy(() => import("../ui/PlacementModal").then((m) => ({ default: m.PlacementModal })));
 
 const BRAND = `${import.meta.env.BASE_URL}brand`;
-
-function boldNum(template: string, n: number) {
-  const [before, after = ""] = template.split("\0");
-  return (
-    <>
-      {before}
-      <b>{fmtNum(n)}</b>
-      {after}
-    </>
-  );
-}
 
 export function streakOf(days: Record<string, { r: number }>) {
   let n = 0;
@@ -124,16 +114,16 @@ export function Today({ paused = false }: { paused?: boolean }) {
           {active ? (
             <>
               <p className="eyebrow eyebrow-light">{t("旅程进行中")}</p>
-              <h2>{boldNum(t("还剩 {n} 步", { n: "\0" }), active.steps.length - active.index)}</h2>
+              <h2>{boldCount(t("还剩 {n} 步"), active.steps.length - active.index)}</h2>
               <p className="journey-lede">{t("进度已保存，随时接着走。")}</p>
             </>
           ) : total > 0 ? (
             <>
               <p className="eyebrow eyebrow-light">{t("今日旅程")}</p>
               <h2>
-                {plan.due.length > 0 && boldNum(t("复习 {n}", { n: "\0" }), plan.due.length)}
+                {plan.due.length > 0 && boldCount(t("复习 {n}"), plan.due.length)}
                 {plan.due.length > 0 && plan.fresh.length > 0 && <i> · </i>}
-                {plan.fresh.length > 0 && boldNum(t("新词 {n}", { n: "\0" }), plan.fresh.length)}
+                {plan.fresh.length > 0 && boldCount(t("新词 {n}"), plan.fresh.length)}
               </h2>
               <p className="journey-lede">{t("约 {n} 分钟。先温故，再知新。", { n: fmtNum(plan.minutes) })}</p>
             </>
@@ -261,7 +251,7 @@ function GalaxyPanel({ learned, total, paused }: { learned: number; total: numbe
       )}
       <div className="galaxy-panel-copy">
         <p className="eyebrow eyebrow-light">{t("你的词汇星图")}</p>
-        <h3>{boldNum(t("已点亮 {n} 颗星", { n: "\0" }), learned)}</h3>
+        <h3>{boldCount(t("已点亮 {n} 颗星"), learned)}</h3>
         <p>
           {learned
             ? t("还有 {n} 颗在等你。金色是今天新点亮的。", { n: fmtNum(total - learned) })

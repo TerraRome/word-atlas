@@ -8,15 +8,12 @@
  */
 import type { Atlas, WordRef } from "../atlas/types";
 import { getLang } from "./i18n";
+import { stripPos } from "./pos";
 
 const HAN = /[\u4e00-\u9fff]/;
 
 /** True when the query should be matched against Chinese glosses. */
 export const isChinese = (q: string) => HAN.test(q);
-
-/** Known part-of-speech prefixes stripped before matching glosses. */
-const POS_PREFIX =
-  /^(?:n|v|vt|vi|adj|adv|prep|conj|pron|det|int|interj|num|phr|aux|modal|art|abbr|excl)\.(?:\s+|$)/i;
 
 const PARENS = /\([^)]*\)|（[^）]*）/g;
 
@@ -28,9 +25,6 @@ export function sensesOf(w: WordRef): string[] {
   const list = w.more ? [w.zh, ...w.more.split("|")] : [w.zh];
   return list.filter(Boolean);
 }
-
-/** `n. 风` → `风`, so an exact meaning still counts as exact. */
-const bare = (sense: string) => sense.replace(POS_PREFIX, "");
 
 const isWordChar = (code: number) =>
   (code >= 97 && code <= 122) ||
@@ -56,7 +50,7 @@ function prepareSenses(w: WordRef): PreparedSense[] | null {
   const list = sensesOf(w);
   const out: PreparedSense[] = [];
   for (const raw of list) {
-    const text = normalizeSpaces(bare(raw).toLowerCase());
+    const text = normalizeSpaces(stripPos(raw).toLowerCase());
     if (!text) continue;
     const equivalents = text
       .replace(PARENS, "")
@@ -141,7 +135,7 @@ export function matchSense(w: WordRef, raw: string): { sense: string; score: num
   if (isChinese(q)) {
     let best: { sense: string; score: number } | null = null;
     sensesOf(w).forEach((sense, i) => {
-      const zh = bare(sense);
+      const zh = stripPos(sense);
       const at = zh.indexOf(q);
       if (at < 0) return;
       let score = zh === q ? 900 : at === 0 ? 700 : 450 - Math.min(100, at);

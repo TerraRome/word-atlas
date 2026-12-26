@@ -3,7 +3,7 @@ import { test } from "node:test";
 import type { Atlas, WordRef } from "../atlas/types";
 import { answer, applySpellSetting, buildSession, distractors, dueIds, nextNew, sanitizeSession, todayPlan } from "./session";
 import { Rating, type CardState, type Grade } from "./srs";
-import { defaultSettings, emptyProgress, REVLOG_MAX, store, type ActiveSession, type Progress } from "./store";
+import { defaultSettings, emptyProgress, REVLOG_MAX, store, type ActiveSession, type Progress, type Step } from "./store";
 
 let n = 0;
 const w = (word: string, zh: string, media = 0, extra?: Partial<Pick<WordRef, "more" | "translated" | "cefr">>): WordRef => ({
@@ -467,22 +467,94 @@ test("buildSession and applySpellSetting fall back from meaning to picture/liste
   }
 });
 
-test("saved session from before this change still opens through sanitizeSession", () => {
-  const a = w("apple", "n. apel", 0, { translated: true });
-  const b = w("banana", "n. pisang", 0, { translated: true });
-  const c = w("cherry", "n. ceri", 0, { translated: false });
-  const d = w("date", "n. kurma", 0, { translated: false });
-  const atlas = atlasOf([a, b, c, d]);
-  const legacy: ActiveSession = {
+test("sanitizeSession rebuilds unanswered meaning steps with mixed translated, empty, or duplicate meanings and keeps valid sessions identical", () => {
+  const tr1 = w("apple", "n. apel", 0, { translated: true });
+  const tr2 = w("banana", "n. pisang", 0, { translated: true });
+  const tr3 = w("mango", "n. mangga", 0, { translated: true });
+  const tr4 = w("orange", "n. jeruk", 0, { translated: true });
+  const trDup = w("pomelo", "n. jeruk", 0, { translated: true });
+  const trEmpty = w("ghost", "   ", 0, { translated: true });
+  const en1 = w("cherry", "n. a small round red fruit", 0, { translated: false });
+  const en2 = w("date", "n. a sweet brown fruit", 0, { translated: false });
+  const atlas = atlasOf([tr1, tr2, tr3, tr4, trDup, trEmpty, en1, en2]);
+
+  // 1. Valid session returns the exact same object reference
+  const valid: ActiveSession = {
+    id: "s-valid",
+    started: 1000,
+    index: 0,
+    graded: {},
+    newIds: [tr1.id],
+    reviewIds: [],
+    steps: [{ id: tr1.id, kind: "meaning", options: [tr1.id, tr2.id, tr3.id, tr4.id] }],
+  };
+  assert.equal(sanitizeSession(atlas, valid), valid, "valid session must return the same object");
+
+  // 2. Mixed translated, empty meaning, and shared meaning on unanswered steps are rebuilt;
+  //    answered step (< index) and active pending step (=== index) stay untouched.
+  const mixedSess: ActiveSession = {
+    id: "s-lang-switch",
+    started: 2000,
+    index: 1,
+    graded: { [tr1.id]: Rating.Good },
+    newIds: [tr1.id, tr2.id, tr3.id, tr4.id],
+    reviewIds: [],
+    pending: { correct: true, value: tr2.id },
+    steps: [
+      { id: tr1.id, kind: "meaning", options: [tr1.id, tr2.id, en1.id, en2.id] }, // answered (i=0 < index): untouched
+      { id: tr2.id, kind: "meaning", options: [tr2.id, trEmpty.id, en1.id, tr3.id] }, // pending (i=1 === index): untouched
+      { id: tr3.id, kind: "meaning", options: [tr3.id, tr1.id, en1.id, en2.id] }, // unanswered mixed translated -> rebuilt
+      { id: tr4.id, kind: "meaning", retry: true, options: [tr4.id, tr1.id, tr2.id, trEmpty.id] }, // unanswered empty -> rebuilt, retry kept
+      { id: tr1.id, kind: "meaning", options: [tr1.id, tr4.id, trDup.id, tr2.id] }, // unanswered duplicate meaning (jeruk) -> rebuilt
+    ],
+  };
+
+  const clean = sanitizeSession(atlas, mixedSess);
+  assert.ok(clean);
+  assert.equal(clean.index, 1);
+  assert.deepEqual(clean.graded, mixedSess.graded);
+  assert.deepEqual(clean.pending, mixedSess.pending);
+  assert.deepEqual(
+    clean.steps.map((s) => s.id),
+    mixedSess.steps.map((s) => s.id),
+    "step order and word IDs must stay unchanged",
+  );
+  // Answered and pending steps stay untouched
+  assert.deepEqual(clean.steps[0], mixedSess.steps[0]);
+  assert.deepEqual(clean.steps[1], mixedSess.steps[1]);
+
+  // Rebuilt unanswered steps must have valid uniform translated non-empty distinct meanings
+  for (const idx of [2, 3, 4]) {
+    const st: Step = clean.steps[idx];
+    if (st.kind !== "meaning") assert.fail(`step ${idx} should rebuild as valid meaning quiz`);
+    assert.equal(st.options?.length, 4);
+    assert.ok(st.options?.includes(st.id));
+    for (const optId of st.options ?? []) {
+      const ref = atlas.byId.get(optId)!;
+      assert.equal(ref.translated, true, `step ${idx} option ${optId} must match translated state`);
+      assert.ok(ref.zh.trim().length > 0, `step ${idx} option ${optId} must not be empty`);
+    }
+    assert.ok(
+      !(st.options?.includes(tr4.id) && st.options?.includes(trDup.id)),
+      `step ${idx} must not include both words meaning jeruk`,
+    );
+  }
+  assert.equal(clean.steps[3].kind !== "intro" && clean.steps[3].retry, true, "retry flag must be preserved");
+  assert.equal(clean.steps[2].kind !== "intro" && clean.steps[2].retry, undefined);
+
+  // 3. When pool cannot supply 3 valid meaning distractors, unanswered meaning step falls back cleanly
+  const tinyAtlas = atlasOf([tr1, tr2, en1, en2]);
+  const fallbackSess: ActiveSession = {
     id: "s-legacy",
     started: 1000,
     index: 0,
     graded: {},
-    newIds: [a.id],
+    newIds: [tr1.id],
     reviewIds: [],
-    steps: [{ id: a.id, kind: "meaning", options: [a.id, b.id, c.id, d.id] }],
+    steps: [{ id: tr1.id, kind: "meaning", options: [tr1.id, tr2.id, en1.id, en2.id] }],
   };
-  const clean = sanitizeSession(atlas, legacy);
-  assert.deepEqual(clean, legacy);
+  const rebuilt = sanitizeSession(tinyAtlas, fallbackSess);
+  assert.ok(rebuilt);
+  assert.notEqual(rebuilt.steps[0].kind, "meaning", "falls back when fewer than 3 same-language distractors exist");
 });
 

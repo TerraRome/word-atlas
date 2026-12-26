@@ -1,5 +1,6 @@
 import type { Atlas, WordRef } from "../atlas/types";
 import { MEDIA } from "../atlas/types";
+import { posOf, stripPos } from "../lib/pos";
 import { hashSeed, normalize, shuffle } from "../lib/text";
 import { isMastered, review, Rating, type Grade } from "./srs";
 import { bumpDay, dayKey, REVLOG_MAX, store, type ActiveSession, type Progress, type QuizKind, type Settings, type Step } from "./store";
@@ -53,17 +54,7 @@ function quizKind(ref: WordRef, p: Progress, s: Settings, salt: number): QuizKin
   return roll < 50 ? "listen" : hasImg ? "picture" : "meaning";
 }
 
-const POS_RE = /^(adj|adv|conj|det|int|n|num|phr|prep|pron|v)\.\s+/i;
 const HAN_RE = /[\u3400-\u9fff]/;
-
-function posOf(gloss: string): string {
-  const m = gloss.trim().match(POS_RE);
-  return m ? m[1].toLowerCase() : "";
-}
-
-function stripPos(sense: string): string {
-  return sense.trim().replace(POS_RE, "");
-}
 
 const SENSE_CACHE = new WeakMap<WordRef, Set<string>>();
 
@@ -203,6 +194,24 @@ export function buildSession(
   return { id: `s${seed}`, started: seed, steps, index: 0, graded: {}, newIds, reviewIds };
 }
 
+function quizStep(id: string, q: { kind: QuizKind; options?: string[] }, retry?: boolean): Step {
+  return retry ? { id, ...q, retry: true } : { id, ...q };
+}
+
+function validMeaningOptions(atlas: Atlas, ref: WordRef, options?: string[]): boolean {
+  if (!options || options.length !== 4 || !options.includes(ref.id) || !ref.zh.trim()) return false;
+  const refTranslated = isTranslated(ref);
+  const seenSenses: Set<string>[] = [];
+  for (const id of options) {
+    const w = atlas.byId.get(id);
+    if (!w || isTranslated(w) !== refTranslated || !w.zh.trim()) return false;
+    const ws = senses(w);
+    if (ws.size === 0 || seenSenses.some((prev) => sharesAny(prev, ws))) return false;
+    seenSenses.push(ws);
+  }
+  return true;
+}
+
 /**
  * When spelling quizzes are disabled, rewrite remaining un-answered "spell" steps
  * in an active session into non-spell quizzes so the toggle takes effect live.
@@ -220,20 +229,31 @@ export function applySpellSetting(atlas: Atlas, p: Progress, s: Settings): Progr
     const seed = sess.started + i + 7919;
     const preferred = quizKind(ref, p, { ...s, spell: false }, seed);
     const q = makeQuiz(atlas, ref, preferred, seed);
-    return step.retry ? { id: step.id, ...q, retry: true } : { id: step.id, ...q };
+    return quizStep(step.id, q, step.retry);
   });
   return changed ? { ...p, session: { ...sess, steps } } : p;
 }
 
 /**
  * Drop steps referencing words removed from the atlas and keep session indices valid.
+ * Rebuilds unanswered meaning steps whose options became invalid (e.g. after a language switch).
  * Returns null when no valid steps remain.
  */
 export function sanitizeSession(atlas: Atlas, sess: ActiveSession): ActiveSession | null {
   if (!sess.steps.length) return null;
   const origIndex = Math.max(0, Math.min(sess.index, sess.steps.length));
+  const unansweredFrom = sess.pending ? origIndex + 1 : origIndex;
+  const needsRebuild = (step: Step, i: number) => {
+    if (step.kind === "intro") return false;
+    if (step.options?.some((id) => !atlas.byId.has(id))) return true;
+    if (i >= unansweredFrom && step.kind === "meaning") {
+      const ref = atlas.byId.get(step.id);
+      if (ref && !validMeaningOptions(atlas, ref, step.options)) return true;
+    }
+    return false;
+  };
   const hasInvalidStep = sess.steps.some((step) => !atlas.byId.has(step.id));
-  const hasInvalidOption = sess.steps.some((step) => step.kind !== "intro" && step.options?.some((id) => !atlas.byId.has(id)));
+  const hasInvalidOption = sess.steps.some(needsRebuild);
   if (!hasInvalidStep && !hasInvalidOption) {
     return origIndex === sess.index ? sess : { ...sess, index: origIndex };
   }
@@ -246,9 +266,9 @@ export function sanitizeSession(atlas: Atlas, sess: ActiveSession): ActiveSessio
     const ref = atlas.byId.get(step.id);
     if (!ref) continue;
     if (i < origIndex) index++;
-    if (step.kind !== "intro" && step.options && step.options.some((id) => !atlas.byId.has(id))) {
+    if (step.kind !== "intro" && needsRebuild(step, i)) {
       const q = makeQuiz(atlas, ref, step.kind, sess.started + i);
-      steps.push(step.retry ? { id: step.id, ...q, retry: true } : { id: step.id, ...q });
+      steps.push(quizStep(step.id, q, step.retry));
     } else {
       steps.push(step);
     }

@@ -56,6 +56,34 @@ function loadTranslationSources(rootDir) {
   return files;
 }
 
+/** Loads all existing Indonesian word translations from `data/translations/id/N.json` into a Map by word id. */
+export function loadTranslations(rootDir) {
+  const dir = path.join(rootDir, "data/translations/id");
+  const map = new Map();
+  if (!fs.existsSync(dir)) return map;
+  for (const name of fs.readdirSync(dir)) {
+    if (!/^\d+\.json$/.test(name)) continue;
+    const data = readJson(path.join(dir, name));
+    for (const [id, tr] of Object.entries(data)) {
+      map.set(id, tr);
+    }
+  }
+  return map;
+}
+
+/** Reads a newline-delimited list of word ids, ignoring blank lines and `#` comments. */
+export function readIdsFile(filePath, rootDir) {
+  const resolved = path.isAbsolute(filePath) ? filePath : path.resolve(rootDir, filePath);
+  const raw = fs.readFileSync(resolved, "utf8");
+  const ids = [];
+  for (const line of raw.split(/\r?\n/)) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith("#")) continue;
+    ids.push(trimmed);
+  }
+  return ids;
+}
+
 /**
  * Computes the deterministic generated files for `public/atlas/i18n/id/`
  * from the original dataset and `data/translations/id/`.

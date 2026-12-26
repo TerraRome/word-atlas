@@ -16,6 +16,8 @@ import { fileURLToPath } from "node:url";
 import {
   fingerprint,
   loadOriginalDataset,
+  loadTranslations,
+  readIdsFile,
   validateWordTranslation,
 } from "./i18n-data-lib.mjs";
 
@@ -93,32 +95,6 @@ function parseArgs(argv) {
     throw new Error("--next must be a positive integer");
   }
   return opts;
-}
-
-function readIdsFile(filePath, rootDir) {
-  const resolved = path.isAbsolute(filePath) ? filePath : path.resolve(rootDir, filePath);
-  const raw = fs.readFileSync(resolved, "utf8");
-  const ids = [];
-  for (const line of raw.split(/\r?\n/)) {
-    const trimmed = line.trim();
-    if (!trimmed || trimmed.startsWith("#")) continue;
-    ids.push(trimmed);
-  }
-  return ids;
-}
-
-function loadExistingTranslations(rootDir) {
-  const dir = path.join(rootDir, "data/translations/id");
-  const map = new Map();
-  if (!fs.existsSync(dir)) return map;
-  for (const name of fs.readdirSync(dir)) {
-    if (!/^\d+\.json$/.test(name)) continue;
-    const data = JSON.parse(fs.readFileSync(path.join(dir, name), "utf8"));
-    for (const [id, tr] of Object.entries(data)) {
-      map.set(id, tr);
-    }
-  }
-  return map;
 }
 
 function isValidCurrentTranslation(entry, tr) {
@@ -488,7 +464,7 @@ function chunkArray(items, size) {
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
   const dataset = loadOriginalDataset(opts.rootDir);
-  const existing = loadExistingTranslations(opts.rootDir);
+  const existing = loadTranslations(opts.rootDir);
   const styleGuidePath = path.join(opts.rootDir, "docs/translation-id.md");
   const styleGuide = fs.readFileSync(styleGuidePath, "utf8");
   const logPath = path.join(opts.rootDir, "output/translate-id.jsonl");
@@ -655,7 +631,7 @@ async function main() {
   await Promise.all(Array.from({ length: workerCount }, () => worker()));
 
   // Recompute total translated words in dataset for projection
-  const afterExisting = loadExistingTranslations(opts.rootDir);
+  const afterExisting = loadTranslations(opts.rootDir);
   let totalValidNow = 0;
   for (const chunk of dataset.chunks) {
     for (const entry of chunk) {

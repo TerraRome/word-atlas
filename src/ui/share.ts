@@ -95,6 +95,100 @@ function roundRect(
   ctx.closePath();
 }
 
+function clampLines(
+  ctx: Pick<CanvasRenderingContext2D, "measureText">,
+  lines: string[],
+  maxLines: number,
+  maxWidth: number,
+): string[] {
+  if (lines.length <= maxLines) return lines;
+  const out = lines.slice(0, maxLines);
+  let last = out[maxLines - 1];
+  while (last.length > 1 && ctx.measureText(`${last}…`).width > maxWidth) {
+    last = last.slice(0, -1).trimEnd();
+  }
+  out[maxLines - 1] = `${last}…`;
+  return out;
+}
+
+export interface WordCardLayout {
+  pos: string;
+  posX: number;
+  posY: number;
+  meaningX: number;
+  meaningLines: string[];
+  meaningLineHeight: number;
+  exEnY: number;
+  exEnLines: string[];
+  exEnLineHeight: number;
+  exZhY: number;
+  exZhLines: string[];
+  exZhLineHeight: number;
+}
+
+export function layoutWordCardText(
+  ctx: Pick<CanvasRenderingContext2D, "font" | "measureText">,
+  e: Pick<Entry, "senses" | "ex">,
+  lang: "id" | "zh",
+  opts: { pad: number; art: number; startY: number; footerY: number },
+): WordCardLayout {
+  const { pad, art, startY, footerY } = opts;
+  const pos = e.senses[0]?.pos ?? "";
+  ctx.font = `italic 400 38px ${SERIF}`;
+  const posW = pos ? ctx.measureText(`${pos}  `).width : 0;
+
+  ctx.font = `600 40px ${SANS}`;
+  const sep = lang === "zh" ? "；" : "; ";
+  const meaningText = e.senses
+    .slice(0, 2)
+    .map((s) => s.zh)
+    .filter(Boolean)
+    .join(sep);
+  const maxMeaningW = Math.max(120, art - posW);
+  const meaningLineHeight = 50;
+  const meaningLines = clampLines(ctx, wrapCanvasText(ctx, meaningText, maxMeaningW), 2, maxMeaningW);
+
+  const exEnY = meaningLines.length > 1 ? startY + meaningLineHeight + 62 : startY + 76;
+  const exEnLineHeight = 50;
+  const exZhLineHeight = 44;
+  let exEnLines: string[] = [];
+  let exZhLines: string[] = [];
+
+  if (e.ex[0]) {
+    ctx.font = `italic 400 36px ${SERIF}`;
+    exEnLines = wrapCanvasText(ctx, `“${e.ex[0].en}”`, art).slice(0, 3);
+    ctx.font = `400 30px ${SANS}`;
+    exZhLines = e.ex[0].zh ? wrapCanvasText(ctx, e.ex[0].zh, art).slice(0, 2) : [];
+
+    const maxExY = footerY - 18;
+    const lastBaseline = () =>
+      exZhLines.length > 0
+        ? exEnY + exEnLines.length * exEnLineHeight + 6 + (exZhLines.length - 1) * exZhLineHeight
+        : exEnY + Math.max(0, exEnLines.length - 1) * exEnLineHeight;
+    while (lastBaseline() > maxExY) {
+      if (exZhLines.length > 1) exZhLines = exZhLines.slice(0, -1);
+      else if (exEnLines.length > 1) exEnLines = exEnLines.slice(0, -1);
+      else if (exZhLines.length > 0) exZhLines = [];
+      else break;
+    }
+  }
+
+  return {
+    pos,
+    posX: pad,
+    posY: startY,
+    meaningX: pad + posW,
+    meaningLines,
+    meaningLineHeight,
+    exEnY,
+    exEnLines,
+    exEnLineHeight,
+    exZhY: exEnY + exEnLines.length * exEnLineHeight + 6,
+    exZhLines,
+    exZhLineHeight,
+  };
+}
+
 export async function renderWordCard(atlas: Atlas, e: Entry) {
   const W = 1080;
   const H = 1440;
@@ -154,39 +248,30 @@ export async function renderWordCard(atlas: Atlas, e: Entry) {
     art,
   );
   y += 72;
-  ctx.font = `600 40px ${SANS}`;
+  const layout = layoutWordCardText(ctx, e, getLang(), { pad, art, startY: y, footerY: H - 120 });
+  if (layout.pos) {
+    ctx.fillStyle = "#C4573A";
+    ctx.font = `italic 400 38px ${SERIF}`;
+    ctx.fillText(layout.pos, layout.posX, layout.posY);
+  }
   ctx.fillStyle = "#1E2640";
-  const s0 = e.senses[0];
-  ctx.fillStyle = "#C4573A";
-  ctx.font = `italic 400 38px ${SERIF}`;
-  ctx.fillText(s0.pos, pad, y);
-  const posW = ctx.measureText(s0.pos + "  ").width;
-  ctx.fillStyle = "#1E2640";
   ctx.font = `600 40px ${SANS}`;
-  const sep = getLang() === "zh" ? "；" : "; ";
-  ctx.fillText(
-    e.senses
-      .slice(0, 2)
-      .map((s) => s.zh)
-      .join(sep),
-    pad + posW,
-    y,
-    Math.max(120, art - posW),
-  );
-  y += 76;
-  if (e.ex[0]) {
+  layout.meaningLines.forEach((line, i) => {
+    ctx.fillText(line, layout.meaningX, layout.posY + i * layout.meaningLineHeight);
+  });
+  if (layout.exEnLines.length) {
     ctx.font = `italic 400 36px ${SERIF}`;
     ctx.fillStyle = "#3C4560";
-    for (const line of wrapCanvasText(ctx, `“${e.ex[0].en}”`, art).slice(0, 3)) {
-      ctx.fillText(line, pad, y);
-      y += 50;
-    }
+    layout.exEnLines.forEach((line, i) => {
+      ctx.fillText(line, pad, layout.exEnY + i * layout.exEnLineHeight);
+    });
+  }
+  if (layout.exZhLines.length) {
     ctx.font = `400 30px ${SANS}`;
     ctx.fillStyle = "#7A7C88";
-    for (const line of wrapCanvasText(ctx, e.ex[0].zh, art).slice(0, 2)) {
-      ctx.fillText(line, pad, y + 6);
-      y += 44;
-    }
+    layout.exZhLines.forEach((line, i) => {
+      ctx.fillText(line, pad, layout.exZhY + i * layout.exZhLineHeight);
+    });
   }
   ctx.fillStyle = "rgba(30,38,64,.14)";
   ctx.fillRect(pad, H - 120, art, 2);
