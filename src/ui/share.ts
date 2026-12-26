@@ -158,7 +158,7 @@ export function layoutWordCardText(
     ctx.font = `italic 400 36px ${SERIF}`;
     exEnLines = wrapCanvasText(ctx, `“${e.ex[0].en}”`, art).slice(0, 3);
     ctx.font = `400 30px ${SANS}`;
-    exZhLines = e.ex[0].zh ? wrapCanvasText(ctx, e.ex[0].zh, art).slice(0, 2) : [];
+    exZhLines = e.ex[0].zh ? clampLines(ctx, wrapCanvasText(ctx, e.ex[0].zh, art), 2, art) : [];
 
     const maxExY = footerY - 18;
     const lastBaseline = () =>
@@ -166,7 +166,7 @@ export function layoutWordCardText(
         ? exEnY + exEnLines.length * exEnLineHeight + 6 + (exZhLines.length - 1) * exZhLineHeight
         : exEnY + Math.max(0, exEnLines.length - 1) * exEnLineHeight;
     while (lastBaseline() > maxExY) {
-      if (exZhLines.length > 1) exZhLines = exZhLines.slice(0, -1);
+      if (exZhLines.length > 1) exZhLines = clampLines(ctx, exZhLines, 1, art);
       else if (exEnLines.length > 1) exEnLines = exEnLines.slice(0, -1);
       else if (exZhLines.length > 0) exZhLines = [];
       else break;
