@@ -8,7 +8,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { loadOriginalDataset } from "./i18n-data-lib.mjs";
+import { loadOriginalDataset, loadTranslations, readIdsFile } from "./i18n-data-lib.mjs";
 
 const DEFAULT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -79,32 +79,6 @@ function escapeHtml(str) {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#39;");
-}
-
-function readIds(opts) {
-  if (opts.ids) return opts.ids;
-  const resolved = path.isAbsolute(opts.idsFile)
-    ? opts.idsFile
-    : path.resolve(opts.rootDir, opts.idsFile);
-  return fs
-    .readFileSync(resolved, "utf8")
-    .split(/\r?\n/)
-    .map((l) => l.trim())
-    .filter((l) => l && !l.startsWith("#"));
-}
-
-function loadTranslations(rootDir) {
-  const dir = path.join(rootDir, "data/translations/id");
-  const map = new Map();
-  if (!fs.existsSync(dir)) return map;
-  for (const name of fs.readdirSync(dir)) {
-    if (!/^\d+\.json$/.test(name)) continue;
-    const data = JSON.parse(fs.readFileSync(path.join(dir, name), "utf8"));
-    for (const [id, tr] of Object.entries(data)) {
-      map.set(id, tr);
-    }
-  }
-  return map;
 }
 
 function englishCol(rawCol) {
@@ -517,7 +491,7 @@ function main() {
   const opts = parseArgs(process.argv.slice(2));
   const { byId } = loadOriginalDataset(opts.rootDir);
   const translations = loadTranslations(opts.rootDir);
-  const ids = readIds(opts);
+  const ids = opts.ids ?? readIdsFile(opts.idsFile, opts.rootDir);
   const mediaRoot = opts.mediaRoot ?? path.join(opts.rootDir, "public/atlas");
 
   const cards = [];
