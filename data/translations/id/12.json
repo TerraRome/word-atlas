@@ -1,0 +1,427 @@
+{
+  "midnight": {
+    "src": "28b1b22d594e",
+    "senses": [
+      "tengah malam"
+    ],
+    "ex": [
+      "Kami tetap terjaga sampai tengah malam sambil menonton salju turun.",
+      "Memperpanjang layanan transportasi umum hingga lewat tengah malam akan menguntungkan pekerja sif yang saat ini bergantung pada perjalanan taksi yang mahal."
+    ],
+    "col": [
+      "pada tengah malam",
+      "sampai tengah malam",
+      "sekitar tengah malam",
+      "camilan tengah malam"
+    ],
+    "tip": "Gunakan preposisi at untuk menyatakan waktu tengah malam: at midnight, bukan in midnight."
+  },
+  "bar": {
+    "src": "04fa41ab79f6",
+    "senses": [
+      "bar; kedai minuman",
+      "batang; bilah; palang",
+      "melarang; menghalangi"
+    ],
+    "ex": [
+      "Kami memesan jus jeruk segar di bar hotel.",
+      "Pusat olahraga sebaiknya tidak melarang warga menggunakan fasilitas dasar hanya karena mereka tidak mampu membayar biaya keanggotaan."
+    ],
+    "col": [
+      "bar hotel",
+      "sebatang cokelat",
+      "batang logam",
+      "melarang seseorang melakukan sesuatu"
+    ],
+    "tip": "Jika berarti 'melarang', gunakan pola bar someone from doing something. Bentuk lampaunya adalah barred."
+  },
+  "choice": {
+    "src": "a5407b6b9d27",
+    "senses": [
+      "pilihan; hak memilih",
+      "opsi; ragam pilihan",
+      "bermutu tinggi; unggulan"
+    ],
+    "ex": [
+      "Kamu punya pilihan antara sup dan salad.",
+      "Transportasi umum yang andal memberi komuter lebih banyak pilihan dan mengurangi ketergantungan mereka pada mobil pribadi."
+    ],
+    "col": [
+      "membuat pilihan",
+      "tidak punya pilihan",
+      "beragam pilihan",
+      "kebebasan memilih"
+    ],
+    "tip": "choice adalah kata benda, sedangkan kata kerjanya adalah choose. Untuk 'memilih melakukan sesuatu', gunakan choose to do."
+  },
+  "return": {
+    "src": "036d5bbb6e44",
+    "senses": [
+      "kembali; mengembalikan",
+      "kepulangan; kembalinya",
+      "imbal hasil; keuntungan; balasan"
+    ],
+    "ex": [
+      "Tolong kembalikan buku-buku perpustakaan ini sebelum kamu pergi.",
+      "Investasi pada pendidikan anak usia dini dapat menghasilkan imbal hasil ekonomi yang besar dengan meningkatkan peluang kerja di masa depan."
+    ],
+    "col": [
+      "pulang ke rumah",
+      "kembali bekerja",
+      "sebagai imbalan atas",
+      "imbal hasil investasi"
+    ],
+    "tip": "return sudah mengandung arti 'kembali', sehingga tidak perlu diikuti kata back."
+  },
+  "properly": {
+    "src": "f64d1811842c",
+    "senses": [
+      "dengan benar; dengan semestinya",
+      "sepenuhnya; dengan memadai"
+    ],
+    "ex": [
+      "Pintu dapur tidak mau menutup dengan benar saat musim dingin.",
+      "Program daur ulang publik lebih efektif ketika warga memahami cara memilah sampah rumah tangga dengan benar."
+    ],
+    "col": [
+      "berfungsi dengan baik",
+      "bersikap pantas",
+      "terlatih dengan baik",
+      "dilengkapi dengan memadai"
+    ],
+    "tip": "Gunakan properly untuk menerangkan kata kerja, sedangkan proper untuk menerangkan kata benda."
+  },
+  "northwest": {
+    "src": "06fb99ff0fd4",
+    "senses": [
+      "barat laut",
+      "bagian barat laut; dari barat laut",
+      "ke arah barat laut; di barat laut"
+    ],
+    "ex": [
+      "Kabin kami berada di bagian barat laut pulau itu.",
+      "Investasi pada jaringan kereta api dapat meningkatkan akses pekerjaan bagi masyarakat di bagian barat laut negara tersebut."
+    ],
+    "col": [
+      "di bagian barat laut",
+      "menuju ke barat laut",
+      "angin barat laut"
+    ],
+    "tip": "Frasa a northwest wind berarti angin yang bertiup dari arah barat laut, sedangkan head northwest berarti 'menuju ke barat laut'."
+  },
+  "runner": {
+    "src": "001f257820b0",
+    "senses": [
+      "pelari"
+    ],
+    "ex": [
+      "Seorang pelari bersepatu cerah melewati kami di tepi danau.",
+      "Taman kota menyediakan ruang olahraga yang lebih aman bagi para pelari, jauh dari lalu lintas padat dan jalan utama yang tercemar."
+    ],
+    "col": [
+      "pelari jarak jauh",
+      "pelari maraton",
+      "pelari yang antusias"
+    ],
+    "tip": "Huruf n digandakan saat run ditambah akhiran -er menjadi runner. Bentuk runner-up berarti 'juara kedua'."
+  },
+  "pork": {
+    "src": "2cc185b0bd1f",
+    "senses": [
+      "daging babi"
+    ],
+    "ex": [
+      "Kami memasak daging babi itu pelan-pelan dengan apel dan bawang bombai.",
+      "Pelabelan makanan yang jelas membantu konsumen mengenali produk yang mengandung daging babi dan menentukan pilihan sesuai kebutuhan pola makan mereka."
+    ],
+    "col": [
+      "daging babi panggang",
+      "potongan daging babi",
+      "daging babi cincang",
+      "daging perut babi"
+    ],
+    "tip": "pork adalah kata benda tak terhitung untuk dagingnya, sedangkan pig mengacu pada hewannya."
+  },
+  "drama": {
+    "src": "f3047d724a39",
+    "senses": [
+      "drama; seni drama",
+      "peristiwa dramatis; kegemparan"
+    ],
+    "ex": [
+      "Kelompok drama kami berlatih di aula setiap hari Kamis.",
+      "Pengajaran drama di sekolah dapat menumbuhkan rasa percaya diri siswa dan mendorong mereka mempertimbangkan berbagai sudut pandang."
+    ],
+    "col": [
+      "klub drama",
+      "drama televisi",
+      "mempelajari drama",
+      "drama sejarah"
+    ],
+    "tip": "Sebagai seni pertunjukan, drama tak terhitung; jika merujuk pada satu karya atau tayangan, gunakan bentuk terhitung seperti a drama."
+  },
+  "surprise": {
+    "src": "4df07170b1bc",
+    "senses": [
+      "kejutan; rasa terkejut",
+      "mengejutkan"
+    ],
+    "ex": [
+      "Menemukan kue ulang tahun di dapur benar-benar kejutan yang menyenangkan.",
+      "Hasil survei tersebut mungkin mengejutkan para pembuat kebijakan yang mengira kaum muda lebih menyukai pembelajaran daring."
+    ],
+    "col": [
+      "kejutan yang menyenangkan",
+      "yang mengejutkan seseorang",
+      "mengejutkan seseorang secara tiba-tiba",
+      "kunjungan mendadak"
+    ],
+    "tip": "Gunakan surprised untuk orang yang merasa terkejut, dan surprising untuk hal yang mengejutkan."
+  },
+  "case": {
+    "src": "3329cb43b2f4",
+    "senses": [
+      "kasus; keadaan; contoh",
+      "kotak; wadah; sarung (pelindung)",
+      "perkara; argumen"
+    ],
+    "ex": [
+      "Bawa payung untuk berjaga-jaga kalau nanti hujan.",
+      "Dalam banyak kasus, investasi pada layanan kesehatan preventif lebih hemat biaya dibandingkan mengobati penyakit setelah muncul."
+    ],
+    "col": [
+      "dalam beberapa kasus",
+      "dalam keadaan darurat",
+      "argumen kuat untuk",
+      "sarung pelindung ponsel"
+    ],
+    "tip": "in case diikuti klausa (subjek dan kata kerja), sedangkan in case of diikuti kata benda."
+  },
+  "spider": {
+    "src": "df456716373a",
+    "senses": [
+      "laba-laba"
+    ],
+    "ex": [
+      "Seekor laba-laba kecil membuat jaring di samping jendela kami.",
+      "Meskipun banyak orang takut pada laba-laba, makhluk ini membantu mengendalikan populasi serangga di kebun dan lingkungan pertanian."
+    ],
+    "col": [
+      "jaring laba-laba",
+      "gigitan laba-laba"
+    ],
+    "tip": "Secara biologi, spider berkaki delapan dan termasuk araknida, bukan insect ('serangga') yang berkaki enam."
+  },
+  "pepper": {
+    "src": "70fbadf5233f",
+    "senses": [
+      "lada; merica",
+      "paprika; cabai",
+      "memenuhi; membumbui (dengan banyak hal)"
+    ],
+    "ex": [
+      "Bisa tolong ambilkan lada untuk supku?",
+      "Petani dapat menanam paprika di rumah kaca untuk menjaga pasokan pangan yang stabil sepanjang tahun."
+    ],
+    "col": [
+      "lada hitam",
+      "paprika merah; cabai merah",
+      "memenuhi sesuatu dengan banyak contoh"
+    ],
+    "tip": "Sebagai bumbu 'lada', pepper tak terhitung. Untuk sayur 'paprika' atau 'cabai', pepper dapat dihitung seperti a pepper."
+  },
+  "allow": {
+    "src": "cf4c074404e5",
+    "senses": [
+      "mengizinkan; memperbolehkan",
+      "memungkinkan",
+      "menyediakan; meluangkan"
+    ],
+    "ex": [
+      "Perpustakaan mengizinkan pengunjung meminjam lima buku sekaligus.",
+      "Pengaturan kerja yang fleksibel memungkinkan karyawan menyeimbangkan tanggung jawab pekerjaan dan komitmen keluarga dengan lebih efektif."
+    ],
+    "col": [
+      "mengizinkan seseorang melakukan sesuatu",
+      "menyediakan waktu yang cukup",
+      "memperhitungkan kemungkinan keterlambatan"
+    ],
+    "tip": "Gunakan pola allow someone to do something jika ada objek; tanpa objek, gunakan allow doing seperti smoking is not allowed."
+  },
+  "camping": {
+    "src": "2deea89c2485",
+    "senses": [
+      "berkemah; perkemahan"
+    ],
+    "ex": [
+      "Kami mau pergi berkemah di tepi sungai akhir pekan ini.",
+      "Berkemah dapat menumbuhkan apresiasi yang lebih besar terhadap alam, asalkan pengunjung tidak mengganggu satwa liar dan membawa pulang sampah mereka."
+    ],
+    "col": [
+      "pergi berkemah",
+      "perlengkapan berkemah",
+      "perjalanan berkemah"
+    ],
+    "tip": "Sebagai kata benda kegiatan, camping tak terhitung; untuk menyatakan 'pergi berkemah', gunakan go camping."
+  },
+  "ant": {
+    "src": "f454b5ae7ffb",
+    "senses": [
+      "semut"
+    ],
+    "ex": [
+      "Seekor semut membawa remah roti melintasi lantai dapur.",
+      "Semut berkontribusi pada ekosistem yang sehat dengan memindahkan biji dan memperbaiki struktur tanah."
+    ],
+    "col": [
+      "koloni semut",
+      "sarang semut",
+      "semut pekerja"
+    ],
+    "tip": "ant adalah kata benda terhitung; karena diawali bunyi vokal, gunakan an ant untuk 'seekor semut'."
+  },
+  "raise": {
+    "src": "3bc2bac3a881",
+    "senses": [
+      "menaikkan; mengangkat",
+      "menggalang; mengumpulkan (dana)",
+      "membesarkan; memelihara"
+    ],
+    "ex": [
+      "Tolong angkat tanganmu kalau kamu butuh pensil lagi.",
+      "Acara komunitas dapat menggalang dana untuk proyek konservasi sekaligus membantu warga memahami tantangan lingkungan setempat."
+    ],
+    "col": [
+      "meningkatkan kesadaran",
+      "menggalang dana",
+      "membesarkan anak",
+      "mengajukan pertanyaan"
+    ],
+    "tip": "raise adalah kata kerja transitif yang selalu memerlukan objek, sedangkan rise tidak memerlukan objek karena berarti naik sendiri."
+  },
+  "set": {
+    "src": "e4400af9f760",
+    "senses": [
+      "meletakkan; menetapkan; mengatur",
+      "perangkat; set; kelompok",
+      "tetap; sudah ditentukan"
+    ],
+    "ex": [
+      "Dia meletakkan mangkuk itu perlahan di atas meja dapur.",
+      "Pemerintah sebaiknya menetapkan target yang jelas untuk mengurangi polusi udara dan secara berkala menilai kemajuan pencapaiannya."
+    ],
+    "col": [
+      "menetapkan tujuan",
+      "menata meja makan",
+      "satu set perkakas",
+      "waktu yang ditentukan"
+    ],
+    "tip": "Bentuk lampau dan partisip lampau set tetap set, sedangkan bentuk -ing-nya menggandakan huruf t menjadi setting."
+  },
+  "feed": {
+    "src": "f222f2cb5d69",
+    "senses": [
+      "memberi makan; makan",
+      "pakan ternak",
+      "umpan konten; lini masa"
+    ],
+    "ex": [
+      "Tolong beri makan kucing itu sebelum kamu berangkat sekolah.",
+      "Program makan sekolah membantu memberi makan anak-anak yang keluarganya tidak selalu mampu membeli makanan bergizi."
+    ],
+    "col": [
+      "memberi makan hewan",
+      "memakan serangga",
+      "pakan hewan",
+      "umpan berita"
+    ],
+    "tip": "Bentuk lampau dan partisip lampau feed adalah fed. Frasa feed on digunakan untuk hewan dan berarti 'memakan'."
+  },
+  "pancake": {
+    "src": "4100e3fb9e2d",
+    "senses": [
+      "panekuk"
+    ],
+    "ex": [
+      "Dia membalik panekuk itu lalu meraih madu.",
+      "Membuat panekuk di kelas memasak memungkinkan siswa berlatih menakar bahan dan menggunakan peralatan dapur dengan aman."
+    ],
+    "col": [
+      "adonan panekuk",
+      "membalik panekuk",
+      "setumpuk panekuk"
+    ],
+    "tip": "Di Inggris, pancake umumnya tipis seperti krep, sedangkan di Amerika Serikat biasanya lebih tebal dan lembut."
+  },
+  "except": {
+    "src": "52aad1b4a430",
+    "senses": [
+      "kecuali; selain",
+      "hanya saja; kecuali bahwa"
+    ],
+    "ex": [
+      "Semua orang kecuali saudara laki-lakiku ingin berjalan kaki pulang.",
+      "Kebijakan transportasi yang diusulkan menguntungkan sebagian besar warga, kecuali mereka yang tinggal di komunitas pedesaan terpencil."
+    ],
+    "col": [
+      "kecuali",
+      "hanya saja",
+      "semua orang kecuali"
+    ],
+    "tip": "except mengecualikan sesuatu, sedangkan besides berarti 'selain itu' dan tetap mengikutsertakannya."
+  },
+  "still": {
+    "src": "de85ace31fcf",
+    "senses": [
+      "masih",
+      "diam; tenang",
+      "meskipun begitu; tetap saja"
+    ],
+    "ex": [
+      "Sudah hampir tengah malam, tetapi saudara perempuanku masih terjaga.",
+      "Meskipun transportasi umum telah membaik, banyak komuter masih mengandalkan mobil pribadi karena layanannya tetap kurang andal di wilayah pedesaan."
+    ],
+    "col": [
+      "masih menunggu",
+      "berdiri diam",
+      "tetap diam",
+      "air yang tenang"
+    ],
+    "tip": "Dalam arti 'masih', still biasanya diletakkan sebelum kata kerja utama atau setelah kata kerja be."
+  },
+  "fresh": {
+    "src": "c18ed937c9fd",
+    "senses": [
+      "segar",
+      "sejuk; segar (tentang udara)",
+      "baru"
+    ],
+    "ex": [
+      "Aku membeli stroberi segar di pasar pagi ini.",
+      "Akses terhadap buah dan sayuran segar sangat penting untuk memperbaiki pola makan di komunitas perkotaan berpenghasilan rendah."
+    ],
+    "col": [
+      "hasil bumi segar",
+      "udara segar",
+      "awal yang baru",
+      "air tawar"
+    ],
+    "tip": "Perhatikan frasa fresh water yang berarti 'air tawar' (bukan air segar), sedangkan fresh air berarti 'udara segar'."
+  },
+  "comma": {
+    "src": "db3d8e83a33a",
+    "senses": [
+      "koma"
+    ],
+    "ex": [
+      "Aku menambahkan koma agar kalimatnya lebih jelas.",
+      "Koma yang salah tempat dapat mengubah makna kalimat dan membingungkan pembaca tulisan akademis."
+    ],
+    "col": [
+      "menambahkan koma",
+      "koma yang salah tempat",
+      "memisahkan butir dengan koma"
+    ],
+    "tip": "comma berarti tanda 'koma', sedangkan tanda 'titik' disebut full stop (Inggris) atau period (Amerika)."
+  }
+}
