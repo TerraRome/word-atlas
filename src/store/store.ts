@@ -462,7 +462,7 @@ export function importBackup(text: string): { ok: true; cards: number } | { ok: 
   // Reject an unsupported inner version instead of letting sanitizeProgress empty it and overwrite real cards.
   if (data.progress.version !== 2) return { ok: false, error: t("备份的数据版本不受支持，未做改动。") };
   const progress = sanitizeProgress({ ...data.progress, session: null }, id);
-  state = { ...state, progress, settings: { ...sanitizeSettings(data.settings), onboarded: true } };
+  state = { ...state, progress, settings: { ...sanitizeSettings(data.settings), lang: state.settings.lang, onboarded: true } };
   emit();
   markDirty();
   flush();

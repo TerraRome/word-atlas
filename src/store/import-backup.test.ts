@@ -49,3 +49,35 @@ test("imports an old backup without lang and defaults lang to id while preservin
   assert.equal(store.get().settings.accent, "us");
   assert.equal(store.get().settings.theme, "light");
 });
+
+test("importBackup preserves current device lang while importing other settings", () => {
+  store.useDataset("word-atlas-open");
+  store.settings({ lang: "zh", dailyNew: 10, accent: "uk", theme: "dark" });
+
+  const fromIdBackup = JSON.stringify({
+    app: "word-atlas",
+    version: 2,
+    progress: { version: 2, datasetId: "word-atlas-open", cards: { c1: card } },
+    settings: { lang: "id", dailyNew: 25, accent: "us", theme: "light" },
+  });
+  const r1 = importBackup(fromIdBackup);
+  assert.deepEqual(r1, { ok: true, cards: 1 });
+  assert.equal(store.get().settings.lang, "zh", "current zh lang must be preserved");
+  assert.equal(store.get().settings.dailyNew, 25);
+  assert.equal(store.get().settings.accent, "us");
+  assert.equal(store.get().settings.theme, "light");
+
+  store.settings({ lang: "id" });
+  const fromZhBackup = JSON.stringify({
+    app: "word-atlas",
+    version: 2,
+    progress: { version: 2, datasetId: "word-atlas-open", cards: { c2: card } },
+    settings: { lang: "zh", dailyNew: 15, accent: "uk", theme: "dark" },
+  });
+  const r2 = importBackup(fromZhBackup);
+  assert.deepEqual(r2, { ok: true, cards: 1 });
+  assert.equal(store.get().settings.lang, "id", "current id lang must be preserved");
+  assert.equal(store.get().settings.dailyNew, 15);
+  assert.equal(store.get().settings.accent, "uk");
+  assert.equal(store.get().settings.theme, "dark");
+});
