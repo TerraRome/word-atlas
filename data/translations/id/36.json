@@ -962,5 +962,777 @@
       "di bawah payung matahari"
     ],
     "tip": "sunshade digunakan khusus untuk berlindung dari sinar matahari, sedangkan umbrella umumnya merujuk pada payung hujan."
+  },
+  "removal": {
+    "src": "84f0f1228933",
+    "senses": [
+      "penghilangan; penyingkiran",
+      "pencopotan; pemecatan",
+      "pindahan; pemindahan barang"
+    ],
+    "ex": [
+      "Penghilangan noda lebih mudah kalau kamu bertindak cepat.",
+      "Penghilangan kemasan yang tidak perlu dapat mengurangi secara signifikan jumlah sampah rumah tangga yang dikirim ke tempat pembuangan akhir."
+    ],
+    "col": [
+      "pengangkutan sampah",
+      "penghilangan noda",
+      "pencopotan dari jabatan",
+      "perusahaan jasa pindahan"
+    ],
+    "tip": "Arti 'pindahan' terutama dipakai dalam bahasa Inggris Britania; perusahaan jasa pindahan disebut removal company."
+  },
+  "rotate": {
+    "src": "1ab51cf2c951",
+    "senses": [
+      "berputar; memutar",
+      "merotasi; menggilir"
+    ],
+    "ex": [
+      "Putar potnya supaya setiap sisi kena sinar matahari.",
+      "Beberapa rumah sakit merotasi staf antarbagian untuk memperluas pengalaman mereka dan meningkatkan kerja sama antartim medis."
+    ],
+    "col": [
+      "berputar searah jarum jam",
+      "melakukan rotasi tanaman",
+      "menggilir tugas"
+    ],
+    "tip": "Bisa dipakai dengan atau tanpa objek: rotate the wheel ('memutar roda') dan the wheel rotates ('roda berputar')."
+  },
+  "enthusiasm": {
+    "src": "19388a083d2b",
+    "senses": [
+      "antusiasme; semangat"
+    ],
+    "ex": [
+      "Anak-anak itu menunjukkan antusiasme yang tulus untuk menanam sayuran mereka sendiri.",
+      "Guru yang menunjukkan antusiasme terhadap mata pelajarannya dapat memotivasi siswa untuk mengeksplorasi gagasan di luar kelas."
+    ],
+    "col": [
+      "antusiasme terhadap",
+      "dengan antusias",
+      "membangkitkan antusiasme",
+      "kehilangan antusiasme"
+    ],
+    "tip": "Untuk menyatakan antusiasme terhadap sesuatu, gunakan enthusiasm for. Kata ini umumnya tidak dapat dihitung."
+  },
+  "sneak": {
+    "src": "5f2351f41c78",
+    "senses": [
+      "menyelinap; mengendap-endap",
+      "menyelundupkan; mengambil diam-diam"
+    ],
+    "ex": [
+      "Aku menyelinap ke lantai bawah untuk mengambil air saat semua orang tidur.",
+      "Sebagian siswa menyelundupkan ponsel ke dalam ujian, yang menegaskan perlunya aturan yang lebih jelas dan pengawasan yang lebih ketat."
+    ],
+    "col": [
+      "menyelinap keluar",
+      "menyelinap masuk ke",
+      "mengintip sekilas",
+      "menyelundupkan sesuatu tanpa diketahui seseorang"
+    ],
+    "tip": "Bentuk lampau yang umum adalah sneaked, tetapi dalam bahasa Inggris Amerika bentuk snuck juga sering dipakai."
+  },
+  "throne": {
+    "src": "4dcb94fc57ea",
+    "senses": [
+      "singgasana",
+      "takhta"
+    ],
+    "ex": [
+      "Ratu itu duduk di singgasana di samping jendela.",
+      "Kenaikannya ke takhta menandai perubahan besar dalam hubungan politik negara tersebut dengan negara-negara tetangganya."
+    ],
+    "col": [
+      "duduk di singgasana",
+      "naik takhta",
+      "pewaris takhta"
+    ],
+    "tip": "Frasa the throne dapat merujuk pada 'takhta' atau kekuasaan raja dan ratu, tidak selalu berarti kursi fisiknya."
+  },
+  "downside": {
+    "src": "71053ae18220",
+    "senses": [
+      "kekurangan; sisi negatif"
+    ],
+    "ex": [
+      "Satu-satunya kekurangan apartemen ini adalah kebisingannya.",
+      "Salah satu sisi negatif kerja jarak jauh adalah karyawan mungkin memiliki lebih sedikit kesempatan untuk membangun hubungan profesional yang kuat."
+    ],
+    "col": [
+      "kekurangan dari",
+      "potensi sisi negatif",
+      "dari sisi negatifnya"
+    ],
+    "tip": "Sering dipakai dalam pola the downside of/to something untuk menyatakan kekurangan atau sisi negatif dari sesuatu."
+  },
+  "escort": {
+    "src": "551a53e1f072",
+    "senses": [
+      "mengawal; mendampingi",
+      "pengawal; pendamping"
+    ],
+    "ex": [
+      "Seorang staf mendampingi kami ke ruang tunggu.",
+      "Relawan terlatih dapat mendampingi warga lanjut usia ke janji temu medis sehingga meningkatkan akses terhadap layanan kesehatan dasar."
+    ],
+    "col": [
+      "mendampingi seseorang ke",
+      "pengawal polisi",
+      "dalam pengawalan"
+    ],
+    "tip": "Sebagai kata kerja, tekanan bunyinya di suku kata kedua (es-CORT); sebagai kata benda, tekanannya di suku kata pertama (ES-cort)."
+  },
+  "transmit": {
+    "src": "7dc8ba30757e",
+    "senses": [
+      "mengirimkan; memancarkan",
+      "menularkan"
+    ],
+    "ex": [
+      "Sensor kecil ini mengirimkan data suhu ke ponselku.",
+      "Jaringan satelit yang lebih baik dapat mengirimkan informasi penting ke masyarakat terpencil saat terjadi banjir dan bencana alam lainnya."
+    ],
+    "col": [
+      "mengirimkan data",
+      "memancarkan sinyal",
+      "menularkan virus"
+    ],
+    "tip": "Bentuk lampaunya transmitted dan bentuk -ing-nya transmitting; huruf t ditulis ganda."
+  },
+  "identification": {
+    "src": "188b2d826b64",
+    "senses": [
+      "identifikasi; pengenalan",
+      "kartu identitas; tanda pengenal",
+      "rasa keterikatan; identifikasi diri"
+    ],
+    "ex": [
+      "Resepsionis memintaku menunjukkan tanda pengenal.",
+      "Identifikasi dini terhadap kesulitan belajar memungkinkan sekolah memberikan dukungan yang tepat sebelum siswa tertinggal."
+    ],
+    "col": [
+      "bukti identitas",
+      "identifikasi spesies",
+      "identifikasi dini",
+      "rasa keterikatan dengan"
+    ],
+    "tip": "Saat berarti 'tanda pengenal', kata ini biasanya tidak dapat dihitung dan sering disingkat menjadi ID."
+  },
+  "motion": {
+    "src": "ecc82abd336d",
+    "senses": [
+      "gerakan; gerak",
+      "mosi; usulan resmi",
+      "memberi isyarat"
+    ],
+    "ex": [
+      "Gerakan lembut perahu itu membuatku mengantuk.",
+      "Dewan menyetujui mosi untuk memperbaiki transportasi umum dan mengurangi lalu lintas di kawasan permukiman."
+    ],
+    "col": [
+      "sedang bergerak",
+      "menggerakkan",
+      "menyetujui mosi",
+      "memberi isyarat kepada seseorang"
+    ],
+    "tip": "Untuk arti 'mosi', gunakan kata kerja pass ('menyetujui') atau reject ('menolak'). Frasa in motion berarti 'sedang bergerak'."
+  },
+  "madness": {
+    "src": "996d7cd19941",
+    "senses": [
+      "kegilaan; tindakan nekat",
+      "gangguan jiwa (istilah lama)"
+    ],
+    "ex": [
+      "Menyetir menembus kabut setebal ini benar-benar kegilaan.",
+      "Para pengkritik menyebut perusakan hutan yang sehat demi keuntungan ekonomi sementara sebagai kegilaan lingkungan."
+    ],
+    "col": [
+      "kegilaan total",
+      "benar-benar gila",
+      "tindakan nekat sesaat"
+    ],
+    "tip": "Pemakaian kata ini untuk gangguan jiwa sudah usang dan bisa menyinggung; hindari dalam konteks medis."
+  },
+  "unaware": {
+    "src": "46f8c04cdf0b",
+    "senses": [
+      "tidak menyadari; tidak tahu"
+    ],
+    "ex": [
+      "Aku tidak sadar payungku masih di luar.",
+      "Banyak konsumen masih tidak menyadari kerusakan lingkungan yang ditimbulkan oleh produksi pakaian murah."
+    ],
+    "col": [
+      "tidak menyadari",
+      "sama sekali tidak tahu",
+      "tetap tidak menyadari"
+    ],
+    "tip": "Umumnya dipakai dalam pola be unaware of diikuti kata benda, atau be unaware that diikuti klausa."
+  },
+  "peer": {
+    "src": "9a5dabfc1a44",
+    "senses": [
+      "teman sebaya; rekan sejawat",
+      "mengamati dengan saksama; menatap lekat-lekat",
+      "bangsawan Inggris"
+    ],
+    "ex": [
+      "Dia menatap lekat-lekat melalui jendela untuk melihat anak kucing itu.",
+      "Siswa sering kali lebih percaya diri ketika menerima umpan balik yang membangun dari teman sebaya dalam kegiatan kerja sama di kelas."
+    ],
+    "col": [
+      "tekanan teman sebaya",
+      "tinjauan sejawat",
+      "kelompok sebaya",
+      "menatap melalui"
+    ],
+    "tip": "Sebagai kata benda, kata ini sering dipakai dalam bentuk jamak peers. Sebagai kata kerja, sering diikuti preposisi through, at, atau into."
+  },
+  "defence": {
+    "src": "438d6aee718f",
+    "senses": [
+      "pertahanan; perlindungan",
+      "pembelaan",
+      "pertahanan (olahraga); lini belakang"
+    ],
+    "ex": [
+      "Dinding tebal itu memberikan pertahanan yang kuat dari para penyerang.",
+      "Pemulihan lahan basah pesisir memberikan pertahanan alami terhadap banjir sekaligus menciptakan habitat berharga bagi satwa liar."
+    ],
+    "col": [
+      "pertahanan terhadap",
+      "untuk membela",
+      "bela diri",
+      "anggaran pertahanan"
+    ],
+    "tip": "Ejaan bahasa Inggris Britania adalah defence, sedangkan ejaan Amerika adalah defense."
+  },
+  "diameter": {
+    "src": "4e07dd33707e",
+    "senses": [
+      "diameter; garis tengah"
+    ],
+    "ex": [
+      "Kue bulat itu berdiameter tiga puluh sentimeter.",
+      "Insinyur harus menghitung diameter pipa air dengan cermat untuk memastikan pasokan yang memadai bagi kota-kota yang terus berkembang."
+    ],
+    "col": [
+      "berdiameter",
+      "mengukur diameter",
+      "diameter dalam",
+      "diameter luar"
+    ],
+    "tip": "Garis tengah adalah diameter, sedangkan jari-jari adalah radius. Ukuran lingkaran biasanya diikuti frasa in diameter."
+  },
+  "senior": {
+    "src": "541e8f6280d7",
+    "senses": [
+      "senior; berpangkat tinggi",
+      "lebih tua; lanjut usia",
+      "siswa tingkat akhir; warga lanjut usia"
+    ],
+    "ex": [
+      "Seorang perawat senior mengajariku cara mengganti perban.",
+      "Manajer senior sebaiknya berkonsultasi dengan karyawan sebelum menerapkan kebijakan yang berdampak besar pada kondisi kerja di seluruh organisasi."
+    ],
+    "col": [
+      "manajemen senior",
+      "jabatan tinggi",
+      "warga lanjut usia",
+      "berpangkat lebih tinggi daripada seseorang"
+    ],
+    "tip": "Untuk membandingkan jabatan atau usia, gunakan senior to, bukan senior than."
+  },
+  "activate": {
+    "src": "08b63e0ba243",
+    "senses": [
+      "mengaktifkan; menyalakan"
+    ],
+    "ex": [
+      "Tekan tombol ini untuk menyalakan lampu luar.",
+      "Sensor pintar dapat mengaktifkan sistem ventilasi secara otomatis saat kualitas udara dalam ruangan turun di bawah batas yang dapat diterima."
+    ],
+    "col": [
+      "mengaktifkan akun",
+      "mengaktifkan alarm",
+      "mengaktifkan sistem"
+    ],
+    "tip": "Kata ini menekankan membuat perangkat atau sistem mulai bekerja; lawan katanya adalah deactivate ('menonaktifkan')."
+  },
+  "attribute": {
+    "src": "6480b2856b76",
+    "senses": [
+      "menganggap disebabkan oleh; mengaitkan (sebagai penyebab)",
+      "sifat; ciri; atribut"
+    ],
+    "ex": [
+      "Dia menganggap kesehatannya yang baik berasal dari jalan kaki setiap hari.",
+      "Para peneliti mengaitkan penurunan polusi udara setempat dengan pengawasan yang lebih ketat terhadap emisi industri."
+    ],
+    "col": [
+      "menganggap kesuksesan disebabkan oleh",
+      "dianggap disebabkan oleh",
+      "ciri utama"
+    ],
+    "tip": "Pola attribute A to B berarti menganggap A disebabkan oleh B. Sebagai kata benda, tekanan bunyinya di suku kata pertama (AT-tribute)."
+  },
+  "multifunction": {
+    "src": "4d3823a410d5",
+    "senses": [
+      "multifungsi; serbaguna"
+    ],
+    "ex": [
+      "Printer multifungsi kami bisa memindai dokumen dan memfotokopi.",
+      "Perangkat multifungsi dapat membantu usaha kecil menghemat ruang kantor dengan menggabungkan beberapa layanan penting dalam satu mesin."
+    ],
+    "col": [
+      "printer multifungsi",
+      "perangkat multifungsi",
+      "layar multifungsi"
+    ],
+    "tip": "Kata sifat ini biasanya diletakkan sebelum nama perangkat; bentuk multifunctional juga dapat dipakai dengan arti yang sama."
+  },
+  "sympathize": {
+    "src": "7c5fac454937",
+    "senses": [
+      "bersimpati; turut prihatin",
+      "mendukung; sependapat"
+    ],
+    "ex": [
+      "Aku bersimpati padamu; kehilangan hewan peliharaan memang menyakitkan.",
+      "Banyak warga mendukung para pekerja yang menuntut kondisi kerja lebih baik, meskipun mereka merasa pemogokan transportasi merepotkan."
+    ],
+    "col": [
+      "bersimpati kepada seseorang",
+      "mendukung suatu perjuangan"
+    ],
+    "tip": "Kata ini tidak diikuti objek langsung, melainkan memakai preposisi with (sympathize with). Dalam bahasa Inggris Britania, ejaannya juga bisa sympathise."
+  },
+  "steadily": {
+    "src": "f5861996547f",
+    "senses": [
+      "secara stabil; terus-menerus",
+      "dengan mantap"
+    ],
+    "ex": [
+      "Hujan turun terus-menerus saat kami berjalan pulang dari stasiun.",
+      "Proporsi rumah tangga yang menggunakan listrik terbarukan telah meningkat secara stabil selama dekade terakhir."
+    ],
+    "col": [
+      "meningkat secara stabil",
+      "menurun secara stabil",
+      "tumbuh secara stabil",
+      "bekerja secara konsisten"
+    ],
+    "tip": "Dalam tulisan grafik IELTS, rise steadily sering dipakai untuk menggambarkan kenaikan yang stabil, bukan lonjakan tajam."
+  },
+  "protein": {
+    "src": "53b8758b4165",
+    "senses": [
+      "protein"
+    ],
+    "ex": [
+      "Kacang-kacangan ini menambah protein pada sup sayur kita.",
+      "Pola makan nabati yang seimbang dapat menyediakan protein yang cukup apabila mencakup sumber beragam seperti polong-polongan dan kacang-kacangan."
+    ],
+    "col": [
+      "tinggi protein",
+      "sumber protein",
+      "protein nabati",
+      "asupan protein"
+    ],
+    "tip": "Sebagai zat gizi, protein umumnya tidak dapat dihitung, tetapi bisa menjadi dapat dihitung saat merujuk pada berbagai jenis protein."
+  },
+  "logic": {
+    "src": "d6232bb9b354",
+    "senses": [
+      "logika; penalaran",
+      "ilmu logika"
+    ],
+    "ex": [
+      "Aku mengerti logika di balik rencanamu untuk menabung.",
+      "Logika di balik investasi pada transportasi umum adalah jumlah mobil yang lebih sedikit dapat mengurangi kemacetan kota."
+    ],
+    "col": [
+      "logika di balik sesuatu",
+      "logika yang kuat",
+      "logika yang cacat",
+      "logika formal"
+    ],
+    "tip": "Kata logic umumnya tidak dapat dihitung; frasa the logic behind berarti 'alasan atau dasar pemikiran di balik'."
+  },
+  "radiation": {
+    "src": "ac61ee1fa125",
+    "senses": [
+      "radiasi",
+      "terapi radiasi; radioterapi"
+    ],
+    "ex": [
+      "Kaca khusus ini menghalangi sebagian besar radiasi ultraviolet matahari.",
+      "Pekerja di fasilitas nuklir memerlukan alat pelindung dan pemantauan berkala untuk membatasi paparan radiasi."
+    ],
+    "col": [
+      "radiasi ultraviolet",
+      "paparan radiasi",
+      "terapi radiasi",
+      "radiasi matahari"
+    ],
+    "tip": "Kata radiation umumnya tidak dapat dihitung dan tidak hanya merujuk pada radiasi nuklir, tetapi juga mencakup sinar matahari."
+  },
+  "specialised": {
+    "src": "28954b2fc766",
+    "senses": [
+      "khusus; terspesialisasi"
+    ],
+    "ex": [
+      "Montir itu memakai peralatan khusus untuk memperbaiki sepedaku.",
+      "Rumah sakit membutuhkan peralatan khusus dan staf terlatih untuk memberikan perawatan efektif bagi pasien dengan kondisi kompleks."
+    ],
+    "col": [
+      "peralatan khusus",
+      "pengetahuan khusus",
+      "pelatihan khusus",
+      "sangat terspesialisasi"
+    ],
+    "tip": "Ejaan UK umumnya specialised, sedangkan ejaan US menggunakan specialized."
+  },
+  "pine": {
+    "src": "a5c56f852dd7",
+    "senses": [
+      "pinus; kayu pinus",
+      "sangat merindukan; merana"
+    ],
+    "ex": [
+      "Kami beristirahat di bawah pohon pinus yang tinggi setelah makan siang.",
+      "Penanaman pohon pinus dapat mendukung produksi kayu, tetapi hutan asli yang beragam umumnya menyediakan habitat satwa liar yang lebih kaya."
+    ],
+    "col": [
+      "hutan pinus",
+      "buah pinus",
+      "sangat merindukan seseorang",
+      "merana karena rindu"
+    ],
+    "tip": "Sebagai kata kerja, pine for berarti 'sangat merindukan atau mendambakan', sedangkan pine away berarti 'merana hingga melemah'."
+  },
+  "folk": {
+    "src": "4672911818c0",
+    "senses": [
+      "orang-orang; warga",
+      "rakyat; tradisional",
+      "musik rakyat; musik folk"
+    ],
+    "ex": [
+      "Warga setempat berkumpul di sini untuk mengobrol setiap sore.",
+      "Musik rakyat tradisional dapat membantu generasi muda memahami warisan budaya komunitas mereka."
+    ],
+    "col": [
+      "warga setempat",
+      "musik rakyat",
+      "cerita rakyat",
+      "tari rakyat"
+    ],
+    "tip": "Saat berarti 'orang-orang', folk menggunakan kata kerja jamak; dalam bahasa santai, my folks berarti 'orang tua saya'."
+  },
+  "discipline": {
+    "src": "380d8827e01e",
+    "senses": [
+      "disiplin; kedisiplinan",
+      "disiplin ilmu; bidang studi",
+      "mendisiplinkan; menghukum"
+    ],
+    "ex": [
+      "Berlatih piano setiap pagi membutuhkan kesabaran dan disiplin.",
+      "Universitas semakin mendorong kolaborasi antara peneliti dari berbagai disiplin ilmu untuk mengatasi tantangan lingkungan yang kompleks."
+    ],
+    "col": [
+      "disiplin diri",
+      "menjaga kedisiplinan",
+      "disiplin ilmu",
+      "mendisiplinkan diri untuk melakukan sesuatu"
+    ],
+    "tip": "Saat berarti 'kedisiplinan', discipline umumnya tidak dapat dihitung, tetapi dapat dihitung saat berarti 'disiplin ilmu'."
+  },
+  "terrace": {
+    "src": "a5664b83590a",
+    "senses": [
+      "teras",
+      "terasering; sengkedan",
+      "deretan rumah gandeng"
+    ],
+    "ex": [
+      "Kami sarapan di teras yang menghadap ke kebun.",
+      "Petani merawat setiap terasering dengan cermat untuk mengurangi erosi tanah dan menanam tanaman di lereng gunung yang curam."
+    ],
+    "col": [
+      "teras atap",
+      "teras yang cerah",
+      "sawah terasering",
+      "deretan rumah gandeng"
+    ],
+    "tip": "Kata terrace merujuk pada area datar terbuka yang lebih luas di samping atau atap bangunan, berbeda dari balcony yang menjorok dari dinding lantai atas."
+  },
+  "forefinger": {
+    "src": "708ee89b3edc",
+    "senses": [
+      "jari telunjuk"
+    ],
+    "ex": [
+      "Dia menekan bel pintu perlahan dengan jari telunjuknya.",
+      "Peserta menggunakan jari telunjuk mereka untuk menekan tombol setiap kali melihat perubahan di layar."
+    ],
+    "col": [
+      "ibu jari dan jari telunjuk",
+      "jari telunjuk kanan",
+      "ujung jari telunjuk"
+    ],
+    "tip": "Kata forefinger bersinonim dengan index finger, keduanya berarti 'jari telunjuk'."
+  },
+  "anxiously": {
+    "src": "897b2e31d702",
+    "senses": [
+      "dengan cemas; dengan gelisah",
+      "dengan penuh harap; dengan tidak sabar"
+    ],
+    "ex": [
+      "Dia menunggu dengan cemas di luar saat dokter hewan memeriksa kucingnya.",
+      "Banyak lulusan menunggu tawaran kerja dengan cemas seiring meningkatnya persaingan untuk posisi tingkat pemula."
+    ],
+    "col": [
+      "menunggu dengan cemas",
+      "menatap dengan cemas",
+      "menantikan dengan cemas"
+    ],
+    "tip": "Kata anxiously biasanya mengandung rasa khawatir; untuk penantian yang murni penuh antusiasme, gunakan eagerly."
+  },
+  "boundary": {
+    "src": "61d47aca7ee2",
+    "senses": [
+      "batas; garis batas",
+      "batasan"
+    ],
+    "ex": [
+      "Tembok batu rendah menandai batas kebun kami.",
+      "Batasan yang jelas antara pekerjaan dan kehidupan pribadi dapat melindungi kesehatan mental karyawan serta mengurangi stres jangka panjang."
+    ],
+    "col": [
+      "batas negara",
+      "menetapkan batasan",
+      "melampaui batas",
+      "memperluas batasan"
+    ],
+    "tip": "Kata boundary menekankan garis pemisah atau batasan secara umum, sedangkan border lebih sering dipakai untuk perbatasan negara atau wilayah."
+  },
+  "rebuild": {
+    "src": "85dbd9c96d54",
+    "senses": [
+      "membangun kembali",
+      "memulihkan; membangun ulang"
+    ],
+    "ex": [
+      "Kami berencana membangun kembali tembok kebun akhir pekan ini.",
+      "Setelah banjir parah, pemerintah daerah harus membangun kembali infrastruktur penting dan membantu masyarakat terdampak pulih."
+    ],
+    "col": [
+      "membangun kembali rumah",
+      "membangun kembali kepercayaan",
+      "memulihkan perekonomian"
+    ],
+    "tip": "Kata kerja ini tidak beraturan: bentuk lampau (V2) dan partisip lampau (V3) keduanya adalah rebuilt."
+  },
+  "detergent": {
+    "src": "81c51bf35d13",
+    "senses": [
+      "detergen"
+    ],
+    "ex": [
+      "Aku menuangkan detergen sebelum menyalakan mesin cuci.",
+      "Penggunaan detergen secara berlebihan memboroskan uang dan dapat meningkatkan jumlah bahan kimia yang masuk ke saluran air setempat."
+    ],
+    "col": [
+      "detergen pakaian",
+      "detergen cair",
+      "detergen lembut"
+    ],
+    "tip": "Saat merujuk pada detergen secara umum, kata ini tidak dapat dihitung, tetapi dapat dihitung saat membicarakan berbagai jenisnya."
+  },
+  "freelance": {
+    "src": "a7591c07e915",
+    "senses": [
+      "lepas",
+      "secara lepas",
+      "bekerja lepas"
+    ],
+    "ex": [
+      "Kakak perempuanku adalah desainer lepas yang bekerja dari rumah.",
+      "Pekerjaan lepas menawarkan fleksibilitas, tetapi pekerja mungkin kesulitan menjaga pendapatan yang stabil tanpa kontrak tetap."
+    ],
+    "col": [
+      "penulis lepas",
+      "bekerja lepas",
+      "pekerjaan lepas"
+    ],
+    "tip": "Dalam frasa work freelance, kata ini berfungsi sebagai kata keterangan; untuk orangnya, gunakan kata benda freelancer."
+  },
+  "horizon": {
+    "src": "ccd8a51b2456",
+    "senses": [
+      "cakrawala; ufuk",
+      "wawasan; pandangan"
+    ],
+    "ex": [
+      "Kami melihat perahu kecil menghilang di balik cakrawala.",
+      "Belajar di luar negeri dapat memperluas wawasan mahasiswa dengan mengenalkan mereka pada adat istiadat baru dan cara belajar yang berbeda."
+    ],
+    "col": [
+      "di cakrawala; akan segera terjadi",
+      "memperluas wawasan",
+      "di balik cakrawala"
+    ],
+    "tip": "Saat berarti 'wawasan', horizon biasanya dipakai dalam bentuk jamak, misalnya broaden your horizons."
+  },
+  "dimension": {
+    "src": "759e911abe40",
+    "senses": [
+      "aspek; dimensi (segi)",
+      "ukuran",
+      "dimensi (ruang)"
+    ],
+    "ex": [
+      "Memasak bersama menambah dimensi baru dalam persahabatan kami.",
+      "Perencanaan kota memiliki aspek sosial, karena desain lingkungan tempat tinggal dapat memengaruhi seberapa sering warga berinteraksi."
+    ],
+    "col": [
+      "aspek sosial",
+      "menambah dimensi baru",
+      "ukuran fisik",
+      "dalam tiga dimensi"
+    ],
+    "tip": "Saat merujuk pada ukuran panjang, lebar, dan tinggi suatu benda, kata ini biasanya dipakai dalam bentuk jamak dimensions."
+  },
+  "thus": {
+    "src": "0ceda11f338d",
+    "senses": [
+      "oleh karena itu; sehingga; dengan demikian",
+      "demikian; dengan cara ini"
+    ],
+    "ex": [
+      "Jalannya banjir; oleh karena itu, kami mengambil rute lain.",
+      "Peningkatan transportasi umum dapat mengurangi ketergantungan pada mobil pribadi, sehingga menurunkan emisi dan mengurai kemacetan kota."
+    ],
+    "col": [
+      "sehingga mengurangi biaya",
+      "sehingga memungkinkan",
+      "sejauh ini"
+    ],
+    "tip": "Kata thus adalah kata keterangan, bukan kata hubung, sehingga tidak boleh menghubungkan dua kalimat lengkap hanya dengan koma."
+  },
+  "textile": {
+    "src": "f976fc121cd3",
+    "senses": [
+      "tekstil; kain",
+      "berkaitan dengan tekstil"
+    ],
+    "ex": [
+      "Kios pasar itu menjual kain warna-warni untuk membuat gorden.",
+      "Industri tekstil dapat mengurangi pencemaran air dengan menerapkan metode produksi yang lebih bersih dan mengolah air limbah secara efektif."
+    ],
+    "col": [
+      "industri tekstil",
+      "produksi tekstil",
+      "limbah tekstil",
+      "pabrik tekstil"
+    ],
+    "tip": "Saat merujuk pada berbagai jenis kain atau produk kain, kata ini umumnya dipakai dalam bentuk jamak textiles."
+  },
+  "craftsman": {
+    "src": "b2562b511803",
+    "senses": [
+      "perajin"
+    ],
+    "ex": [
+      "Perajin itu mengukir burung kayu untuk pajangan.",
+      "Mendukung perajin lokal dapat melestarikan keterampilan tradisional sekaligus memberi masyarakat sumber pendapatan yang berkelanjutan."
+    ],
+    "col": [
+      "perajin yang terampil",
+      "perajin ulung",
+      "perajin tradisional"
+    ],
+    "tip": "Bentuk jamaknya adalah craftsmen; untuk istilah yang netral gender, gunakan craftsperson."
+  },
+  "emit": {
+    "src": "6615f2770a63",
+    "senses": [
+      "memancarkan; mengeluarkan; melepaskan"
+    ],
+    "ex": [
+      "Lampu-lampu kecil ini memancarkan cahaya yang lembut dan hangat.",
+      "Pabrik yang mengeluarkan gas berbahaya sebaiknya memasang teknologi yang lebih bersih untuk mengurangi dampaknya terhadap kesehatan masyarakat."
+    ],
+    "col": [
+      "memancarkan cahaya",
+      "memancarkan radiasi",
+      "mengeluarkan gas rumah kaca"
+    ],
+    "tip": "Bentuk lampaunya emitted dan bentuk -ing adalah emitting; huruf t ditulis ganda pada keduanya."
+  },
+  "impatience": {
+    "src": "dce94307f8df",
+    "senses": [
+      "ketidaksabaran; kegelisahan",
+      "keinginan kuat (agar segera terjadi)"
+    ],
+    "ex": [
+      "Dia mengetuk-ngetukkan kakinya karena tidak sabar saat antrean macet.",
+      "Meningkatnya ketidaksabaran terhadap transportasi umum yang tidak andal dapat mendorong para komuter menggunakan mobil pribadi sehingga memperparah kemacetan perkotaan."
+    ],
+    "col": [
+      "ketidaksabaran terhadap keterlambatan",
+      "menunjukkan ketidaksabaran",
+      "ketidaksabaran yang meningkat",
+      "dengan tidak sabar"
+    ],
+    "tip": "Biasanya tidak dapat dihitung; gunakan preposisi with untuk menyatakan ketidaksabaran terhadap seseorang atau sesuatu."
+  },
+  "organic": {
+    "src": "c57a74c1ed09",
+    "senses": [
+      "organik",
+      "organik (berkaitan dengan makhluk hidup atau senyawa karbon)",
+      "alami; berkembang secara alami"
+    ],
+    "ex": [
+      "Dia membeli wortel organik dari kebun terdekat.",
+      "Pertanian organik dapat mendukung keanekaragaman hayati, meskipun hasil panennya yang lebih rendah mungkin memerlukan lahan lebih luas untuk produksi pangan."
+    ],
+    "col": [
+      "makanan organik",
+      "pertanian organik",
+      "bahan organik",
+      "pertumbuhan alami"
+    ],
+    "tip": "Dalam konteks makanan, organic berarti diproduksi tanpa pupuk atau pestisida sintetis; dalam kimia, kata ini merujuk pada senyawa berbasis karbon."
+  },
+  "dismiss": {
+    "src": "ce45e9699f3c",
+    "senses": [
+      "mengabaikan; menepis; menolak",
+      "memecat; memberhentikan",
+      "membubarkan; mempersilakan pergi"
+    ],
+    "ex": [
+      "Jangan langsung menolak idenya sebelum kamu mendengar detailnya.",
+      "Pemerintah tidak seharusnya mengabaikan kekhawatiran masyarakat mengenai dampak lingkungan jangka panjang dari perluasan industri."
+    ],
+    "col": [
+      "mengabaikan kekhawatiran",
+      "menolak ide",
+      "memecat seseorang dari pekerjaan",
+      "menganggap sesuatu tidak relevan lalu mengabaikannya"
+    ],
+    "tip": "Pola dismiss A as B berarti menganggap A sebagai B lalu mengabaikannya."
   }
 }
