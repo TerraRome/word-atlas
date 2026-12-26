@@ -1,5 +1,6 @@
 import type { Atlas, WordRef } from "../atlas/types";
 import { MEDIA } from "../atlas/types";
+import { posOf, stripPos } from "../lib/pos";
 import { hashSeed, normalize, shuffle } from "../lib/text";
 import { isMastered, review, Rating, type Grade } from "./srs";
 import { bumpDay, dayKey, REVLOG_MAX, store, type ActiveSession, type Progress, type QuizKind, type Settings, type Step } from "./store";
@@ -53,17 +54,7 @@ function quizKind(ref: WordRef, p: Progress, s: Settings, salt: number): QuizKin
   return roll < 50 ? "listen" : hasImg ? "picture" : "meaning";
 }
 
-const POS_RE = /^(adj|adv|conj|det|int|n|num|phr|prep|pron|v)\.\s+/i;
 const HAN_RE = /[\u3400-\u9fff]/;
-
-function posOf(gloss: string): string {
-  const m = gloss.trim().match(POS_RE);
-  return m ? m[1].toLowerCase() : "";
-}
-
-function stripPos(sense: string): string {
-  return sense.trim().replace(POS_RE, "");
-}
 
 const SENSE_CACHE = new WeakMap<WordRef, Set<string>>();
 
