@@ -1096,5 +1096,628 @@
       "mengirimkan faktur kepada seseorang atas sesuatu"
     ],
     "tip": "Bedakan invoice dengan receipt: invoice adalah tagihan yang dikirim sebelum pembayaran, sedangkan receipt adalah bukti tanda terima setelah dibayar."
+  },
+  "scholarship": {
+    "src": "2b7b191a88ae",
+    "senses": [
+      "beasiswa",
+      "kajian akademis; keilmuan"
+    ],
+    "ex": [
+      "Beasiswa membantu Ravi membayar kuliahnya.",
+      "Universitas sebaiknya menawarkan lebih banyak beasiswa kepada pelamar berbakat dari keluarga dengan kondisi keuangan terbatas."
+    ],
+    "col": [
+      "meraih beasiswa",
+      "beasiswa penuh",
+      "kajian akademis"
+    ],
+    "tip": "Bisa dihitung (countable) saat berarti 'beasiswa', tetapi tidak bisa dihitung saat berarti 'kajian akademis' atau 'keilmuan'."
+  },
+  "media": {
+    "src": "4c12b0288f95",
+    "senses": [
+      "media massa; media"
+    ],
+    "ex": [
+      "Media lokal memberitakan festival di lingkungan kami.",
+      "Media dapat memengaruhi sikap publik dengan menentukan isu lingkungan mana yang paling banyak mendapat perhatian."
+    ],
+    "col": [
+      "media massa",
+      "liputan media",
+      "media sosial",
+      "media berita"
+    ],
+    "tip": "Untuk merujuk media berita secara umum, gunakan the media. Bentuk tunggalnya untuk satu saluran saja adalah medium."
+  },
+  "commander": {
+    "src": "6a2a00a4a7ae",
+    "senses": [
+      "komandan"
+    ],
+    "ex": [
+      "Komandan meminta para kru memeriksa perlengkapan mereka.",
+      "Selama operasi penanggulangan bencana, komandan militer mengoordinasikan transportasi untuk mengirimkan pasokan penting ke komunitas terpencil."
+    ],
+    "col": [
+      "komandan militer",
+      "komandan angkatan laut",
+      "panglima tertinggi"
+    ],
+    "tip": "Secara umum berarti 'komandan', tetapi jika dipakai sebagai pangkat militer resmi, tingkatannya berbeda-beda di tiap negara."
+  },
+  "fury": {
+    "src": "cc899e398681",
+    "senses": [
+      "murka; amarah besar",
+      "keganasan; amukan"
+    ],
+    "ex": [
+      "Dia gemetar karena murka saat mengetahui kerusakan itu.",
+      "Penutupan mendadak rumah sakit setempat memicu amarah besar di kalangan warga yang bergantung pada layanannya."
+    ],
+    "col": [
+      "gemetar karena murka",
+      "memicu amarah besar",
+      "keganasan badai"
+    ],
+    "tip": "Maknanya jauh lebih kuat daripada anger. Frasa in a fury berarti 'sangat marah' atau 'murka'."
+  },
+  "portable": {
+    "src": "83c20b0ec8d3",
+    "senses": [
+      "portabel; mudah dibawa"
+    ],
+    "ex": [
+      "Kami membawa speaker portabel ke acara piknik.",
+      "Peralatan medis portabel memungkinkan tenaga kesehatan memberikan layanan penting di komunitas pedesaan terpencil."
+    ],
+    "col": [
+      "perangkat portabel",
+      "pengisi daya portabel",
+      "peralatan portabel"
+    ],
+    "tip": "Menekankan sifat mudah dibawa atau dipindahkan, tetapi ukurannya tidak harus kecil sampai muat di saku."
+  },
+  "reign": {
+    "src": "ee0d18253921",
+    "senses": [
+      "masa pemerintahan (raja atau ratu)",
+      "memerintah; bertakhta",
+      "merajalela; mendominasi"
+    ],
+    "ex": [
+      "Kastel ini dibangun pada masa pemerintahan seorang ratu muda.",
+      "Pada masa pemerintahan raja tersebut, investasi di perpustakaan umum membuat pendidikan lebih mudah diakses oleh masyarakat biasa."
+    ],
+    "col": [
+      "pada masa pemerintahan",
+      "masa pemerintahan yang panjang",
+      "berkuasa penuh",
+      "kekacauan merajalela"
+    ],
+    "tip": "Diucapkan sama dengan rain (/reɪn/). Jangan tertukar dengan rein yang berarti 'tali kekang'."
+  },
+  "bruise": {
+    "src": "0606d3e67b8d",
+    "senses": [
+      "memar; lebam",
+      "membuat memar; menjadi memar"
+    ],
+    "ex": [
+      "Ada memar ungu di lututku.",
+      "Buah lunak dapat menjadi memar selama pengiriman, sehingga produsen memerlukan kemasan yang memberikan perlindungan memadai."
+    ],
+    "col": [
+      "memar yang parah",
+      "mudah memar",
+      "lutut yang memar"
+    ],
+    "tip": "bruise berarti luka memar tanpa merobek kulit, sedangkan cut adalah luka sayat yang membuat kulit terbuka."
+  },
+  "complication": {
+    "src": "8332e8daf699",
+    "senses": [
+      "masalah tambahan; kerumitan",
+      "komplikasi"
+    ],
+    "ex": [
+      "Kereta yang terlambat menambah kerumitan dalam perjalanan kami.",
+      "Pemeriksaan medis rutin dapat membantu mendeteksi komplikasi sejak dini dan meningkatkan hasil pengobatan pasien dengan penyakit kronis."
+    ],
+    "col": [
+      "kerumitan yang tak terduga",
+      "komplikasi serius",
+      "menghindari komplikasi atau kerumitan",
+      "komplikasi pascaoperasi"
+    ],
+    "tip": "Bisa berarti 'masalah tambahan' dalam situasi umum maupun 'komplikasi' medis akibat penyakit atau perawatan."
+  },
+  "paw": {
+    "src": "bc7110dd9704",
+    "senses": [
+      "telapak kaki hewan; cakar",
+      "mencakar-cakar; menggaruk dengan kaki"
+    ],
+    "ex": [
+      "Anak anjing itu meletakkan satu telapak kakinya yang berlumpur di lututku.",
+      "Satwa liar perkotaan dapat mengalami cedera telapak kaki akibat pecahan kaca dan sampah lain yang tertinggal di ruang publik."
+    ],
+    "col": [
+      "telapak kaki depan",
+      "jejak kaki hewan",
+      "menggaruk-garuk pintu"
+    ],
+    "tip": "paw merujuk pada seluruh telapak kaki hewan seperti kucing atau anjing, sedangkan claw merujuk pada kuku tajamnya."
+  },
+  "poke": {
+    "src": "18b93995964f",
+    "senses": [
+      "menusuk; mencolek",
+      "menyembul; menjulurkan",
+      "tusukan; colekan"
+    ],
+    "ex": [
+      "Dia mencolek adonan itu pelan-pelan untuk mengecek kelembutannya.",
+      "Pengunjung museum dapat mencolek objek virtual di layar interaktif untuk menjelajahi konsep ilmiah melalui permainan."
+    ],
+    "col": [
+      "menusuk hingga berlubang",
+      "menjulurkan kepala keluar",
+      "mengejek"
+    ],
+    "tip": "Idiom poke fun at berarti 'mengejek' atau 'mengolok-olok', bukan menusuk secara fisik."
+  },
+  "detach": {
+    "src": "ee8c3741968b",
+    "senses": [
+      "melepas; memisahkan",
+      "melepaskan diri secara emosional; menjaga jarak"
+    ],
+    "ex": [
+      "Kamu bisa melepas tudungnya kalau hujan sudah berhenti.",
+      "Peneliti harus melepaskan diri dari preferensi pribadi saat mengevaluasi bukti agar kesimpulan mereka tetap dapat diandalkan."
+    ],
+    "col": [
+      "melepas dari",
+      "melepas kabel",
+      "melepaskan diri dari"
+    ],
+    "tip": "Pola umumnya adalah detach A from B. Bentuk kata sifatnya detachable berarti 'dapat dilepas'."
+  },
+  "relay": {
+    "src": "dee61eb2c455",
+    "senses": [
+      "lomba estafet; estafet",
+      "meneruskan; menyiarkan ulang",
+      "relai"
+    ],
+    "ex": [
+      "Tim kami menjatuhkan tongkat saat lomba estafet sekolah.",
+      "Layanan darurat meneruskan peringatan cuaca ke komunitas terpencil melalui stasiun radio lokal dan jaringan seluler."
+    ],
+    "col": [
+      "lomba estafet",
+      "meneruskan pesan",
+      "meneruskan informasi",
+      "relai listrik"
+    ],
+    "tip": "Sebagai kata kerja, relay dapat dilafalkan /rɪˈleɪ/ atau /ˈriːleɪ/. Frasa relay a message berarti 'meneruskan pesan'."
+  },
+  "gene": {
+    "src": "5efec6160a2d",
+    "senses": [
+      "gen"
+    ],
+    "ex": [
+      "Gen ini bisa memengaruhi warna bulu kucing.",
+      "Mengidentifikasi gen yang berkaitan dengan penyakit keturunan dapat membantu peneliti mengembangkan pengobatan yang lebih efektif."
+    ],
+    "col": [
+      "ekspresi gen",
+      "terapi gen",
+      "mewarisi gen"
+    ],
+    "tip": "gene adalah kata benda yang bisa dihitung (jamak: genes), sedangkan genetics berarti 'ilmu genetika'."
+  },
+  "stare": {
+    "src": "0f32b2358fe1",
+    "senses": [
+      "menatap lama; memandang lekat-lekat",
+      "tatapan lama; tatapan lekat"
+    ],
+    "ex": [
+      "Kucing itu memandang lekat-lekat seekor burung di luar jendela.",
+      "Anak-anak yang menatap layar dalam waktu lama mungkin memiliki lebih sedikit kesempatan untuk melakukan aktivitas fisik."
+    ],
+    "col": [
+      "menatap lama pada",
+      "menatap kosong",
+      "tatapan kosong"
+    ],
+    "tip": "Gunakan preposisi at: stare at berarti 'menatap lama', berbeda dengan glance at yang berarti 'melirik sekilas'."
+  },
+  "mankind": {
+    "src": "a98796af0128",
+    "senses": [
+      "umat manusia"
+    ],
+    "ex": [
+      "Museum ini mengulas bagaimana umat manusia belajar menanam bahan pangan.",
+      "Perubahan iklim menghadirkan tantangan bagi umat manusia yang memerlukan kerja sama berkelanjutan lintas batas negara."
+    ],
+    "col": [
+      "masa depan umat manusia",
+      "sejarah umat manusia",
+      "demi kebaikan umat manusia"
+    ],
+    "tip": "Merujuk pada seluruh umat manusia, bukan hanya laki-laki. Untuk pilihan yang lebih netral gender, gunakan humankind."
+  },
+  "graceful": {
+    "src": "2af33a1b87de",
+    "senses": [
+      "anggun; luwes"
+    ],
+    "ex": [
+      "Angsa itu berbelok dengan anggun melintasi kolam.",
+      "Jembatan tersebut memadukan lengkungan yang anggun dengan rekayasa praktis, menciptakan markah tanah yang menarik bagi kota."
+    ],
+    "col": [
+      "gerakan yang anggun",
+      "lengkungan yang anggun",
+      "penari yang anggun"
+    ],
+    "tip": "graceful menggambarkan gerak atau bentuk yang anggun, sedangkan gracious menggambarkan sikap yang ramah dan santun."
+  },
+  "closely": {
+    "src": "c99626d47daa",
+    "senses": [
+      "dengan saksama; secara cermat",
+      "secara erat",
+      "dari dekat; berdekatan"
+    ],
+    "ex": [
+      "Lihat daun ini dengan saksama dan perhatikan tulang daunnya yang kecil.",
+      "Pemerintah sebaiknya memantau kualitas udara di sekitar sekolah secara cermat untuk melindungi anak-anak dari dampak buruk polusi."
+    ],
+    "col": [
+      "memantau secara cermat",
+      "berkaitan erat",
+      "bekerja sama secara erat dengan",
+      "melihat dengan saksama"
+    ],
+    "tip": "look closely berarti 'melihat dengan saksama', sedangkan untuk jarak fisik biasanya dipakai kata close, misalnya stand close."
+  },
+  "formula": {
+    "src": "ad0963015027",
+    "senses": [
+      "rumus",
+      "cara; formula",
+      "susu formula"
+    ],
+    "ex": [
+      "Guru kami menunjukkan rumus untuk menghitung luas.",
+      "Tidak ada satu cara tunggal untuk mengurangi kemiskinan perkotaan, karena kondisi ekonomi setempat sangat beragam."
+    ],
+    "col": [
+      "rumus matematika",
+      "formula kesuksesan",
+      "susu formula bayi"
+    ],
+    "tip": "Bentuk jamaknya bisa formulas atau formulae (lebih formal). Saat berarti 'cara' atau 'resep', sering diikuti preposisi for."
+  },
+  "unreasonable": {
+    "src": "73f95ab5f234",
+    "senses": [
+      "tidak masuk akal; tidak adil",
+      "berlebihan; kelewat tinggi"
+    ],
+    "ex": [
+      "Rasanya tidak masuk akal kalau menyalahkanmu atas cuaca.",
+      "Mengharapkan karyawan membalas pesan sepanjang liburan mereka merupakan tuntutan berlebihan terhadap waktu mereka dan merugikan kesejahteraan."
+    ],
+    "col": [
+      "tuntutan yang berlebihan",
+      "perilaku yang tidak masuk akal",
+      "harapan yang tidak masuk akal"
+    ],
+    "tip": "Bisa dipakai untuk orang yang tidak mau diajak berpikir jernih maupun untuk tuntutan atau harga yang berlebihan."
+  },
+  "mill": {
+    "src": "61292d15a03b",
+    "senses": [
+      "penggilingan; mesin penggiling",
+      "pabrik (pengolahan bahan baku)",
+      "menggiling"
+    ],
+    "ex": [
+      "Kami melihat gandum digiling di penggilingan tua itu.",
+      "Mengubah pabrik tekstil terbengkalai menjadi hunian dapat melestarikan warisan industri sekaligus memenuhi permintaan tempat tinggal di perkotaan."
+    ],
+    "col": [
+      "penggilingan tepung",
+      "pabrik baja",
+      "pabrik kertas",
+      "menggiling biji-bijian"
+    ],
+    "tip": "mill umumnya merujuk pada pabrik pengolahan bahan mentah seperti baja, kertas, atau tekstil, sedangkan factory untuk pabrik secara umum."
+  },
+  "overwhelming": {
+    "src": "dddf8a7ce9eb",
+    "senses": [
+      "sangat besar; luar biasa",
+      "terlalu berat; membuat kewalahan"
+    ],
+    "ex": [
+      "Usulan itu mendapat dukungan sangat besar dari para tetangga kami.",
+      "Mayoritas warga yang sangat besar mendukung investasi pada transportasi umum yang andal daripada pelebaran jalan."
+    ],
+    "col": [
+      "mayoritas yang sangat besar",
+      "bukti yang sangat kuat",
+      "dukungan yang sangat besar",
+      "tekanan yang terlalu berat"
+    ],
+    "tip": "Menekankan tingkat yang sangat besar; bisa menggambarkan hal positif seperti dukungan maupun hal negatif seperti tekanan."
+  },
+  "minister": {
+    "src": "64c29901cbad",
+    "senses": [
+      "menteri",
+      "pendeta",
+      "merawat; melayani"
+    ],
+    "ex": [
+      "Menteri itu mengunjungi sekolah kami untuk menemui para guru.",
+      "Relawan terlatih melayani kebutuhan warga lanjut usia yang tidak memiliki akses ke perawatan medis rutin."
+    ],
+    "col": [
+      "menteri pendidikan",
+      "perdana menteri",
+      "pendeta gereja",
+      "melayani kebutuhan seseorang"
+    ],
+    "tip": "Sebagai kata kerja, minister tergolong formal dan biasanya diikuti preposisi to, seperti minister to someone's needs."
+  },
+  "valid": {
+    "src": "b71e1c9182cb",
+    "senses": [
+      "sah; berlaku",
+      "masuk akal; beralasan"
+    ],
+    "ex": [
+      "Tiketmu masih berlaku untuk perjalanan pulang.",
+      "Meskipun pembelajaran daring menawarkan fleksibilitas, siswa memiliki kekhawatiran yang masuk akal mengenai terbatasnya interaksi dengan guru mereka."
+    ],
+    "col": [
+      "tiket yang masih berlaku",
+      "alasan yang masuk akal",
+      "berlaku selama; berlaku untuk",
+      "kekhawatiran yang beralasan"
+    ],
+    "tip": "Gunakan valid for diikuti jangka waktu berlakunya, dan valid until diikuti tanggal atau waktu berakhirnya."
+  },
+  "prohibit": {
+    "src": "5768b6e598aa",
+    "senses": [
+      "melarang",
+      "menghalangi; mencegah"
+    ],
+    "ex": [
+      "Aturan kolam renang melarang berlari di lantai yang basah.",
+      "Pemerintah seharusnya melarang pembuangan limbah industri yang belum diolah ke sungai untuk melindungi kesehatan masyarakat."
+    ],
+    "col": [
+      "melarang keras",
+      "melarang seseorang melakukan sesuatu",
+      "melarang penggunaan"
+    ],
+    "tip": "Gunakan pola prohibit doing atau prohibit someone from doing, bukan prohibit someone to do."
+  },
+  "jellyfish": {
+    "src": "4f3e9df57b0c",
+    "senses": [
+      "ubur-ubur"
+    ],
+    "ex": [
+      "Seekor ubur-ubur bening hanyut melewati perahu kami pagi ini.",
+      "Kenaikan suhu laut dapat mendorong pertumbuhan populasi ubur-ubur, yang berpotensi mengganggu ekosistem laut dan pariwisata pesisir."
+    ],
+    "col": [
+      "sengatan ubur-ubur",
+      "sekawanan ubur-ubur",
+      "populasi ubur-ubur"
+    ],
+    "tip": "Bentuk jamaknya biasanya tetap jellyfish tanpa -es; meski mengandung kata fish, ubur-ubur bukan ikan."
+  },
+  "miracle": {
+    "src": "c770a03bfc7a",
+    "senses": [
+      "keajaiban; mukjizat"
+    ],
+    "ex": [
+      "Sungguh keajaiban vas itu tidak pecah.",
+      "Meskipun teknologi baru tampak dapat menciptakan keajaiban, kemajuan lingkungan yang berkelanjutan juga memerlukan perubahan perilaku masyarakat."
+    ],
+    "col": [
+      "menciptakan keajaiban",
+      "keajaiban medis",
+      "obat ajaib"
+    ],
+    "tip": "Frasa work miracles berarti 'menciptakan keajaiban', dan sering dipakai untuk menggambarkan hasil yang sangat luar biasa."
+  },
+  "establish": {
+    "src": "ab4b31f68fd5",
+    "senses": [
+      "mendirikan; membentuk; menetapkan",
+      "membangun; memantapkan",
+      "memastikan; membuktikan"
+    ],
+    "ex": [
+      "Tetangga kami mendirikan klub berkebun pada musim semi lalu.",
+      "Pemerintah seharusnya menetapkan standar yang jelas untuk memastikan perumahan baru aman sekaligus hemat energi."
+    ],
+    "col": [
+      "mendirikan usaha",
+      "membangun reputasi",
+      "memastikan fakta",
+      "membangun hubungan"
+    ],
+    "tip": "establish adalah kata kerja transitif yang langsung diikuti objek, seperti lembaga, aturan, reputasi, atau fakta."
+  },
+  "criteria": {
+    "src": "c1fb6c203853",
+    "senses": [
+      "kriteria; tolok ukur"
+    ],
+    "ex": [
+      "Apartemen ini memenuhi semua kriteria kami untuk tempat tinggal.",
+      "Beasiswa seharusnya diberikan berdasarkan kriteria yang jelas dengan mempertimbangkan prestasi akademik maupun kebutuhan finansial."
+    ],
+    "col": [
+      "memenuhi kriteria",
+      "kriteria seleksi",
+      "kriteria penilaian"
+    ],
+    "tip": "criteria adalah bentuk jamak, sedangkan bentuk tunggalnya criterion; gunakan kata kerja jamak seperti criteria are."
+  },
+  "interact": {
+    "src": "6134d7c7f8af",
+    "senses": [
+      "berinteraksi; bergaul",
+      "saling memengaruhi; bereaksi satu sama lain"
+    ],
+    "ex": [
+      "Para tetangga kami sering berinteraksi saat anak-anak mereka bermain di luar.",
+      "Proyek kelompok mendorong siswa untuk berinteraksi dengan teman sekelas yang pengalaman dan sudut pandangnya berbeda dari mereka."
+    ],
+    "col": [
+      "berinteraksi dengan",
+      "berinteraksi secara sosial",
+      "saling berinteraksi"
+    ],
+    "tip": "interact adalah kata kerja intransitif, jadi selalu pakai preposisi with sebelum objek, seperti interact with someone."
+  },
+  "superstitious": {
+    "src": "9e181df7746e",
+    "senses": [
+      "percaya takhayul"
+    ],
+    "ex": [
+      "Sepupuku yang percaya takhayul selalu membawa batu keberuntungan.",
+      "Kepercayaan takhayul dapat memengaruhi keputusan keuangan ketika orang mengandalkan benda keberuntungan daripada bukti yang andal."
+    ],
+    "col": [
+      "kepercayaan takhayul",
+      "percaya takhayul tentang",
+      "praktik takhayul"
+    ],
+    "tip": "Gunakan pola be superstitious about untuk menyatakan seseorang percaya takhayul terhadap suatu hal."
+  },
+  "congress": {
+    "src": "a5c6f675c490",
+    "senses": [
+      "kongres (lembaga legislatif); parlemen",
+      "kongres (pertemuan besar); muktamar"
+    ],
+    "ex": [
+      "Kongres memperdebatkan undang-undang baru itu hingga larut malam.",
+      "Para delegasi dalam kongres internasional tersebut membahas cara praktis untuk meningkatkan akses layanan kesehatan di masyarakat pedesaan."
+    ],
+    "col": [
+      "kongres nasional",
+      "kongres internasional",
+      "anggota Kongres"
+    ],
+    "tip": "Jika merujuk khusus pada parlemen Amerika Serikat atau negara tertentu, Congress ditulis dengan huruf kapital."
+  },
+  "panic": {
+    "src": "661d5fd3f812",
+    "senses": [
+      "kepanikan",
+      "panik; membuat panik"
+    ],
+    "ex": [
+      "Aku sempat merasakan kepanikan saat kunciku hilang.",
+      "Komunikasi yang jelas saat keadaan darurat dapat mengurangi kepanikan publik dan membantu masyarakat mengikuti petunjuk keselamatan dengan lebih efektif."
+    ],
+    "col": [
+      "dalam keadaan panik",
+      "serangan panik",
+      "menimbulkan kepanikan",
+      "pembelian panik"
+    ],
+    "tip": "Tambahkan huruf k setelah c pada bentuk lampau dan -ing: panicked dan panicking, bukan paniced atau panicing."
+  },
+  "cement": {
+    "src": "392313ae68a2",
+    "senses": [
+      "semen",
+      "mempererat; mengukuhkan"
+    ],
+    "ex": [
+      "Tukang bangunan itu mencampur semen dan air di dalam ember.",
+      "Proyek penelitian bersama dapat mempererat hubungan antaruniversitas dan mendorong pertukaran pengetahuan ilmiah."
+    ],
+    "col": [
+      "sekarung semen",
+      "mengaduk semen",
+      "mempererat hubungan"
+    ],
+    "tip": "Bedakan cement ('semen', bubuk pengikat) dengan concrete ('beton', campuran semen, pasir, dan kerikil)."
+  },
+  "severe": {
+    "src": "87ed0bc52c7e",
+    "senses": [
+      "parah; hebat",
+      "keras; berat"
+    ],
+    "ex": [
+      "Badai hebat menumbangkan beberapa pohon di dekat rumah kami.",
+      "Kekurangan air yang parah dapat melemahkan produksi pertanian, sehingga memaksa pemerintah berinvestasi pada sistem irigasi yang lebih efisien."
+    ],
+    "col": [
+      "nyeri hebat",
+      "cuaca ekstrem",
+      "kekurangan yang parah",
+      "hukuman berat"
+    ],
+    "tip": "severe sering dipasangkan dengan rasa sakit, cuaca, kelangkaan, atau hukuman untuk menekankan tingkat yang sangat parah atau berat."
+  },
+  "function": {
+    "src": "cecf466ebb81",
+    "senses": [
+      "fungsi; kegunaan",
+      "berfungsi; beroperasi",
+      "fungsi (matematika)"
+    ],
+    "ex": [
+      "Apa fungsi tombol merah kecil ini?",
+      "Taman kota menjalankan fungsi penting dengan menyediakan ruang untuk berolahraga, bersantai, dan berinteraksi sosial."
+    ],
+    "col": [
+      "menjalankan fungsi",
+      "berfungsi dengan baik",
+      "berfungsi sebagai",
+      "fungsi dasar"
+    ],
+    "tip": "Sebagai kata kerja, gunakan pola function as diikuti kata benda untuk menyatakan 'berfungsi sebagai'."
+  },
+  "presumably": {
+    "src": "73bae08dcb85",
+    "senses": [
+      "kemungkinan besar; agaknya"
+    ],
+    "ex": [
+      "Mantelnya sudah tidak ada, jadi kemungkinan besar dia sudah pergi.",
+      "Layanan bus yang lebih sering kemungkinan besar akan mendorong para komuter meninggalkan mobil mereka di rumah, sehingga mengurangi kemacetan kota."
+    ],
+    "col": [
+      "kemungkinan besar karena",
+      "agaknya dimaksudkan untuk",
+      "diduga benar"
+    ],
+    "tip": "presumably menyatakan dugaan yang masuk akal berdasarkan petunjuk, jadi tingkat kepastiannya lebih rendah daripada certainly."
   }
 }
