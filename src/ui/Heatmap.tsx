@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { fmtNum, t } from "../lib/i18n";
 import { dayKey, type DayStat } from "../store/store";
+import { boldCount } from "./format";
 
 interface DayCell {
   kind: "day";
@@ -37,18 +38,6 @@ const MONTH_LABELS = [
   t("11月"),
   t("12月"),
 ];
-
-function renderStrong(template: string, value: string) {
-  const idx = template.indexOf("{n}");
-  if (idx === -1) return template;
-  return (
-    <>
-      {template.slice(0, idx)}
-      <strong>{value}</strong>
-      {template.slice(idx + 3)}
-    </>
-  );
-}
 
 function intensityLevel(reviews: number): 0 | 1 | 2 | 3 | 4 {
   if (reviews <= 0) return 0;
@@ -167,9 +156,9 @@ export function Heatmap({ days }: { days: Record<string, DayStat> }) {
       <div className="hm-head">
         <h3 className="eyebrow">{t("90 天星光学习日历")}</h3>
         <ul className="hm-kpis" aria-label={t("近 90 天学习统计")}>
-          <li>{renderStrong(t("活跃 {n} 天"), fmtNum(model.activeDays))}</li>
-          <li>{renderStrong(t("累计答题 {n} 次"), fmtNum(model.totalReviews))}</li>
-          <li>{renderStrong(t("最长连胜 {n} 天"), fmtNum(model.longestStreak))}</li>
+          <li>{boldCount(t("活跃 {n} 天"), model.activeDays, "strong")}</li>
+          <li>{boldCount(t("累计答题 {n} 次"), model.totalReviews, "strong")}</li>
+          <li>{boldCount(t("最长连胜 {n} 天"), model.longestStreak, "strong")}</li>
         </ul>
       </div>
 

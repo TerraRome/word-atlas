@@ -6,6 +6,7 @@ import { exportAnkiCsv } from "../store/anki";
 import { applySpellSetting } from "../store/session";
 import { isMastered } from "../store/srs";
 import { clearKnown, dayKey, exportBackup, flush, importBackup, resetProgress, store, useStore, type Lang, type Settings } from "../store/store";
+import { boldCount } from "../ui/format";
 import { Heatmap } from "../ui/Heatmap";
 import { OfflinePacks } from "../ui/OfflinePacks";
 import { toast } from "../ui/Toast";
@@ -307,7 +308,7 @@ export function Me({ privateAvailable }: { privateAvailable: boolean }) {
           </div>
           {(progress.known?.length ?? 0) > 0 && (
             <div className="known-row">
-              <span>{renderBoldCount(t("手动标熟：{n} 词"), fmtNum(progress.known!.length))}</span>
+              <span>{boldCount(t("手动标熟：{n} 词"), progress.known!.length)}</span>
               <button
                 type="button"
                 className="btn btn-ghost known-row-btn"
@@ -327,18 +328,6 @@ export function Me({ privateAvailable }: { privateAvailable: boolean }) {
         </section>
       </div>
     </div>
-  );
-}
-
-function renderBoldCount(template: string, count: string) {
-  const idx = template.indexOf("{n}");
-  if (idx === -1) return template;
-  return (
-    <>
-      {template.slice(0, idx)}
-      <b>{count}</b>
-      {template.slice(idx + 3)}
-    </>
   );
 }
 
