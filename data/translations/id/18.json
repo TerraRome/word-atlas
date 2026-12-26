@@ -1,4 +1,420 @@
 {
+  "either": {
+    "src": "3abe769fca40",
+    "senses": [
+      "salah satu dari dua; masing-masing (dari dua)",
+      "salah satunya (dari dua)",
+      "juga tidak"
+    ],
+    "ex": [
+      "Kamu boleh meminjam salah satu payung itu; keduanya kering.",
+      "Siswa dapat memilih pelatihan kejuruan ataupun pendidikan universitas, bergantung pada minat dan tujuan karier mereka."
+    ],
+    "col": [
+      "bagaimanapun juga",
+      "salah satu sisi; kedua sisi",
+      "juga tidak",
+      "salah satu dari mereka"
+    ],
+    "tip": "Pola either ... or ... menyatakan pilihan di antara dua hal. Di akhir kalimat negatif, either berarti 'juga tidak'."
+  },
+  "camp": {
+    "src": "5eb8efb3d667",
+    "senses": [
+      "perkemahan; kamp",
+      "berkemah",
+      "kubu; kelompok"
+    ],
+    "ex": [
+      "Kami kembali ke perkemahan sebelum hujan turun.",
+      "Sekolah dapat menyelenggarakan perkemahan luar ruang untuk membantu siswa mengembangkan kemandirian dan mempelajari keterampilan praktis di luar kelas."
+    ],
+    "col": [
+      "mendirikan perkemahan",
+      "pergi berkemah",
+      "perkemahan musim panas",
+      "kubu yang berseberangan"
+    ],
+    "tip": "Gunakan go camping untuk arti 'pergi berkemah'. Selain tempat berkemah, camp juga bisa berarti 'kubu' yang sependapat."
+  },
+  "suddenly": {
+    "src": "975d483b5193",
+    "senses": [
+      "tiba-tiba; mendadak"
+    ],
+    "ex": [
+      "Lampu tiba-tiba padam saat kami sedang memasak.",
+      "Ketika permintaan meningkat secara tiba-tiba, sistem transportasi umum mungkin kesulitan menyediakan layanan yang memadai bagi penumpang."
+    ],
+    "col": [
+      "tiba-tiba muncul",
+      "tiba-tiba menyadari",
+      "berhenti mendadak"
+    ],
+    "tip": "suddenly dapat diletakkan di awal kalimat atau sebelum kata kerja untuk menekankan perubahan yang terjadi tanpa diduga."
+  },
+  "gas": {
+    "src": "f94da4ca8f8f",
+    "senses": [
+      "gas",
+      "gas (bahan bakar)",
+      "bensin (Inggris AS)"
+    ],
+    "ex": [
+      "Kami memakai gas untuk memasak di rumah.",
+      "Mengurangi emisi gas rumah kaca memerlukan investasi pada energi yang lebih bersih dan sistem transportasi umum yang lebih efisien."
+    ],
+    "col": [
+      "gas rumah kaca",
+      "gas alam",
+      "kebocoran gas",
+      "pom bensin (Inggris AS)"
+    ],
+    "tip": "Untuk zat gas secara umum, kata ini tidak dapat dihitung; bentuk jamaknya gases dipakai untuk menyebut berbagai jenis gas. Dalam bahasa Inggris AS, gas juga berarti 'bensin'."
+  },
+  "scissors": {
+    "src": "0be465d8273b",
+    "senses": [
+      "gunting"
+    ],
+    "ex": [
+      "Tolong pakai gunting ini untuk memotong kertas kado itu.",
+      "Guru sebaiknya mengawasi anak-anak kecil ketika mereka menggunakan gunting selama kegiatan kerajinan tangan di kelas."
+    ],
+    "col": [
+      "sebuah gunting",
+      "gunting tajam",
+      "memotong dengan gunting"
+    ],
+    "tip": "scissors selalu berbentuk jamak dan diikuti kata kerja jamak. Untuk menyebut satu gunting, gunakan a pair of scissors."
+  },
+  "goldfish": {
+    "src": "7342d310e8ad",
+    "senses": [
+      "ikan mas koki"
+    ],
+    "ex": [
+      "Ikan mas koki kami berenang di antara tanaman air di akuariumnya yang besar.",
+      "Memelihara ikan mas koki di akuarium berukuran sesuai dapat mengajarkan tanggung jawab dan pentingnya kesejahteraan hewan kepada anak-anak."
+    ],
+    "col": [
+      "memelihara ikan mas koki",
+      "memberi makan ikan mas koki",
+      "kolam ikan mas koki"
+    ],
+    "tip": "Bentuk tunggal dan jamak goldfish sama: one goldfish, two goldfish (bukan goldfishes dalam pemakaian umum)."
+  },
+  "tail": {
+    "src": "502e90b14d93",
+    "senses": [
+      "ekor",
+      "membuntuti; menguntit"
+    ],
+    "ex": [
+      "Anjing itu mengibas-ngibaskan ekornya saat aku pulang.",
+      "Beberapa hewan menggunakan ekornya untuk menjaga keseimbangan, sehingga membantu mereka bergerak dengan aman melintasi habitat hutan yang rumit."
+    ],
+    "col": [
+      "mengibaskan ekor",
+      "ekor yang lebat",
+      "bagian akhir"
+    ],
+    "tip": "Jangan tertukar dengan tale yang berbunyi sama: tail berarti 'ekor', sedangkan tale berarti 'cerita'."
+  },
+  "own": {
+    "src": "d772c7c3be0d",
+    "senses": [
+      "sendiri; milik sendiri",
+      "memiliki"
+    ],
+    "ex": [
+      "Aku akhirnya punya kamar sendiri di apartemen baru kami.",
+      "Orang yang memiliki rumah sendiri mungkin merasa lebih aman secara finansial, meskipun biaya perawatannya bisa cukup besar."
+    ],
+    "col": [
+      "kamarku sendiri",
+      "memiliki rumah",
+      "sendirian; secara mandiri",
+      "milikmu sendiri"
+    ],
+    "tip": "Untuk arti 'sendiri', own selalu didahului kata kepunyaan seperti my, your, atau their (misalnya my own room, bukan an own room)."
+  },
+  "celebrate": {
+    "src": "c29147726a51",
+    "senses": [
+      "merayakan",
+      "memuji; menyanjung"
+    ],
+    "ex": [
+      "Kami memasak makan malam spesial untuk merayakan kelulusannya.",
+      "Festival komunitas merayakan tradisi setempat sekaligus memberi warga kesempatan untuk mempererat hubungan dengan tetangga mereka."
+    ],
+    "col": [
+      "merayakan ulang tahun",
+      "merayakan suatu pencapaian",
+      "merayakan keberagaman"
+    ],
+    "tip": "Gunakan celebrate untuk 'merayakan' suatu acara atau pencapaian, sedangkan untuk 'memberi selamat' kepada orang gunakan congratulate."
+  },
+  "wooden": {
+    "src": "c9a8e6f1adfd",
+    "senses": [
+      "terbuat dari kayu; kayu",
+      "kaku; tidak luwes"
+    ],
+    "ex": [
+      "Dia mengaduk sup perlahan dengan sendok kayu.",
+      "Bangunan kayu dapat memberikan manfaat lingkungan apabila bahannya berasal dari hutan yang dikelola secara bertanggung jawab."
+    ],
+    "col": [
+      "lantai kayu",
+      "perabotan kayu",
+      "sendok kayu",
+      "penampilan yang kaku"
+    ],
+    "tip": "wooden berarti 'terbuat dari kayu' atau 'kaku', sedangkan woody berarti 'berkayu' atau 'banyak ditumbuhi pohon'."
+  },
+  "necessary": {
+    "src": "77951eb7b3ef",
+    "senses": [
+      "perlu; diperlukan"
+    ],
+    "ex": [
+      "Bawalah mantel hangat kalau menurutmu perlu.",
+      "Investasi pada transportasi umum diperlukan untuk mengurangi kemacetan lalu lintas dan meningkatkan kualitas udara perkotaan."
+    ],
+    "col": [
+      "jika perlu",
+      "langkah pencegahan yang diperlukan",
+      "diperlukan untuk",
+      "sangat diperlukan"
+    ],
+    "tip": "Sering dipakai dalam pola it is necessary to + kata kerja. Perhatikan bahwa necessarily berarti 'secara pasti' atau 'tentu saja', terutama dalam not necessarily."
+  },
+  "suggest": {
+    "src": "fcae5a4cf838",
+    "senses": [
+      "menyarankan; mengusulkan",
+      "menunjukkan; mengisyaratkan"
+    ],
+    "ex": [
+      "Aku menyarankan membawa payung karena awan itu terlihat gelap.",
+      "Penelitian terbaru menunjukkan bahwa akses ke ruang terbuka hijau dapat meningkatkan kesehatan mental penduduk perkotaan."
+    ],
+    "col": [
+      "mengusulkan solusi",
+      "menyarankan untuk melakukan sesuatu",
+      "mengisyaratkan dengan kuat",
+      "bukti menunjukkan bahwa"
+    ],
+    "tip": "Gunakan suggest + verb-ing atau suggest that + klausa, jangan pakai suggest to + kata kerja (misalnya suggest going, bukan suggest to go)."
+  },
+  "air-conditioning": {
+    "src": "105bdc4d82b1",
+    "senses": [
+      "penyejuk udara; AC"
+    ],
+    "ex": [
+      "Tolong nyalakan AC sebelum tamu-tamu datang.",
+      "Ketergantungan yang lebih besar pada penyejuk udara selama gelombang panas dapat memberikan tekanan besar pada pasokan listrik perkotaan."
+    ],
+    "col": [
+      "sistem penyejuk udara",
+      "penyejuk udara sentral",
+      "menyalakan AC"
+    ],
+    "tip": "air-conditioning tidak dapat dihitung karena merujuk pada sistemnya. Untuk menyebut satu unit mesin AC, gunakan an air conditioner."
+  },
+  "messy": {
+    "src": "202ac5b62720",
+    "senses": [
+      "berantakan; kotor",
+      "rumit; kacau"
+    ],
+    "ex": [
+      "Mejanya berantakan setelah melukis sepanjang sore.",
+      "Tanpa pembagian tanggung jawab yang jelas, kerja sama antarlembaga publik dapat menjadi kacau dan menunda penyediaan layanan penting."
+    ],
+    "col": [
+      "kamar yang berantakan",
+      "tulisan tangan yang berantakan",
+      "situasi yang rumit"
+    ],
+    "tip": "messy bisa berarti 'berantakan' untuk benda atau ruangan, maupun 'rumit' dan 'kacau' untuk situasi yang sulit ditangani."
+  },
+  "recently": {
+    "src": "e8e97f809cc9",
+    "senses": [
+      "baru-baru ini; belum lama ini"
+    ],
+    "ex": [
+      "Kami baru-baru ini pindah ke apartemen dekat sungai.",
+      "Para peneliti baru-baru ini meneliti bagaimana akses ke ruang terbuka hijau memengaruhi kesehatan mental penduduk kota."
+    ],
+    "col": [
+      "hingga baru-baru ini",
+      "baru-baru ini saja",
+      "baru-baru ini diterbitkan"
+    ],
+    "tip": "Dapat dipakai dengan simple past atau present perfect, tidak terbatas pada bentuk perfect saja."
+  },
+  "mostly": {
+    "src": "f6665963bdf7",
+    "senses": [
+      "sebagian besar; terutama"
+    ],
+    "ex": [
+      "Akhir pekanku sebagian besar kuhabiskan untuk memasak dan membaca.",
+      "Di banyak daerah pedesaan, penduduk terutama bergantung pada kendaraan pribadi karena layanan transportasi umum terbatas."
+    ],
+    "col": [
+      "sebagian besar cerah",
+      "sebagian besar terbuat dari",
+      "terutama karena"
+    ],
+    "tip": "mostly berarti 'sebagian besar', sedangkan almost berarti 'hampir'."
+  },
+  "musical": {
+    "src": "7ed620a5250f",
+    "senses": [
+      "berkaitan dengan musik; berbakat musik",
+      "musikal; drama musikal",
+      "merdu; enak didengar"
+    ],
+    "ex": [
+      "Dia menyimpan alat-alat musiknya di samping sofa.",
+      "Sekolah yang menawarkan pelatihan musik memberikan kesempatan berharga bagi anak-anak untuk mengembangkan kreativitas dan melatih kerja sama tim."
+    ],
+    "col": [
+      "alat musik",
+      "bakat musik",
+      "pertunjukan musik",
+      "drama musikal panggung"
+    ],
+    "tip": "Sebagai kata sifat berarti 'berkaitan dengan musik'; sebagai kata benda yang dapat dihitung berarti 'drama musikal'."
+  },
+  "shake": {
+    "src": "0045b2f30863",
+    "senses": [
+      "menggoyang; mengocok; gemetar",
+      "mengguncang; menggoyahkan",
+      "goyangan; getaran"
+    ],
+    "ex": [
+      "Kocok botolnya baik-baik sebelum menuangkan jus ke gelasmu.",
+      "Kegagalan berulang pada transportasi umum dapat menggoyahkan kepercayaan komuter terhadap keandalan layanan kota."
+    ],
+    "col": [
+      "berjabat tangan",
+      "menggelengkan kepala",
+      "gemetar ketakutan",
+      "menggoyahkan kepercayaan"
+    ],
+    "tip": "Kata kerja tidak beraturan: shake—shook—shaken."
+  },
+  "litre": {
+    "src": "97b2f37e0b34",
+    "senses": [
+      "liter"
+    ],
+    "ex": [
+      "Kita butuh seliter susu untuk puding ini.",
+      "Mengukur penggunaan air rumah tangga dalam satuan liter dapat membantu penduduk memahami konsumsi dan menemukan cara mengurangi pemborosan."
+    ],
+    "col": [
+      "seliter susu",
+      "setengah liter",
+      "liter per menit"
+    ],
+    "tip": "Ejaan Inggris Britania litre, ejaan Inggris Amerika liter; bentuk jamaknya ditambah -s."
+  },
+  "haircut": {
+    "src": "e519076e3621",
+    "senses": [
+      "potong rambut; potongan rambut"
+    ],
+    "ex": [
+      "Aku perlu potong rambut sebelum pernikahan sepupuku.",
+      "Menyediakan layanan potong rambut yang terjangkau di pusat komunitas dapat membantu penata rambut magang memperoleh pengalaman praktik sekaligus melayani warga setempat."
+    ],
+    "col": [
+      "pergi potong rambut",
+      "potongan rambut pendek",
+      "perlu potong rambut"
+    ],
+    "tip": "Gunakan get atau have a haircut, bukan cut a haircut."
+  },
+  "expect": {
+    "src": "d3a4faacf43b",
+    "senses": [
+      "memperkirakan; menduga",
+      "mengharapkan; menuntut",
+      "menunggu; menantikan kedatangan"
+    ],
+    "ex": [
+      "Kami memperkirakan akan turun hujan, jadi bawalah payung.",
+      "Pemberi kerja semakin mengharapkan lulusan menunjukkan keterampilan praktis sekaligus pemahaman yang kuat atas bidang studinya."
+    ],
+    "col": [
+      "memperkirakan akan melakukan sesuatu",
+      "mengharapkan seseorang melakukan sesuatu",
+      "sepenuhnya memperkirakan",
+      "sebagaimana diperkirakan"
+    ],
+    "tip": "expect menekankan keyakinan bahwa sesuatu akan terjadi, sedangkan hope menekankan keinginan agar sesuatu terjadi."
+  },
+  "pineapple": {
+    "src": "4fb6f21fee25",
+    "senses": [
+      "nanas"
+    ],
+    "ex": [
+      "Dia mengiris nanas segar untuk piknik kami.",
+      "Menanam nanas untuk ekspor dapat menopang pendapatan pedesaan, tetapi pertanian intensif dapat merusak tanah setempat."
+    ],
+    "col": [
+      "nanas segar",
+      "jus nanas",
+      "potongan nanas"
+    ],
+    "tip": "Dapat dihitung jika merujuk pada buah nanas utuh, tetapi biasanya tidak dapat dihitung jika merujuk pada daging buahnya sebagai makanan."
+  },
+  "bone": {
+    "src": "7ff1a9a4a2bc",
+    "senses": [
+      "tulang",
+      "memisahkan tulang (dari daging atau ikan)"
+    ],
+    "ex": [
+      "Dia mengalami patah tulang di pergelangan tangannya saat bermain seluncur es.",
+      "Olahraga beban secara teratur membantu menjaga kekuatan tulang dan dapat mengurangi risiko patah tulang pada lansia."
+    ],
+    "col": [
+      "patah tulang",
+      "kekuatan tulang",
+      "sumsum tulang",
+      "kepadatan tulang"
+    ],
+    "tip": "Sebagai kata kerja, bone berarti 'memisahkan tulang'; kata sifat boneless berarti 'tanpa tulang'."
+  },
+  "mirror": {
+    "src": "deb5cb4e6483",
+    "senses": [
+      "cermin",
+      "mencerminkan; menyerupai"
+    ],
+    "ex": [
+      "Dia memeriksa rambutnya di cermin sebelum berangkat.",
+      "Perubahan pengeluaran konsumen sering mencerminkan tren ekonomi yang lebih luas, terutama pada masa ketidakpastian keuangan."
+    ],
+    "col": [
+      "bercermin",
+      "cermin seluruh badan",
+      "mencerminkan perubahan",
+      "mencerminkan kenyataan"
+    ],
+    "tip": "Untuk 'bercermin', gunakan look in the mirror, bukan look the mirror."
+  },
   "hut": {
     "src": "9618fef58917",
     "senses": [
@@ -32,5 +448,181 @@
       "memperburuk hubungan"
     ],
     "tip": "Frasa go sour bisa berarti makanan menjadi 'basi' sekaligus hubungan atau keadaan yang 'memburuk'."
+  },
+  "currency": {
+    "src": "5dd1c7d24030",
+    "senses": [
+      "mata uang",
+      "pemakaian luas; penerimaan umum"
+    ],
+    "ex": [
+      "Kami menukar uang kami ke mata uang setempat di bandara.",
+      "Mata uang yang lebih lemah dapat menarik wisatawan mancanegara karena membuat akomodasi dan layanan lain lebih terjangkau."
+    ],
+    "col": [
+      "mata uang asing",
+      "mata uang setempat",
+      "penukaran mata uang",
+      "semakin diterima luas"
+    ],
+    "tip": "Dapat dihitung jika merujuk pada jenis mata uang, tetapi biasanya tidak dapat dihitung jika merujuk pada mata uang secara umum."
+  },
+  "qualification": {
+    "src": "a8fc00b36267",
+    "senses": [
+      "kualifikasi; ijazah; sertifikat keahlian",
+      "persyaratan; kecakapan",
+      "syarat pembatas; catatan keberatan"
+    ],
+    "ex": [
+      "Sertifikat keahlian ini membantuku mendapat pekerjaan di taman kanak-kanak.",
+      "Pemberi kerja semakin menghargai pengalaman praktis di samping kualifikasi formal saat merekrut lulusan untuk posisi profesional yang menuntut."
+    ],
+    "col": [
+      "kualifikasi akademik",
+      "kualifikasi profesional",
+      "syarat masuk",
+      "tanpa syarat"
+    ],
+    "tip": "Saat membicarakan ijazah atau latar belakang pendidikan, bentuk jamak qualifications lebih sering digunakan."
+  },
+  "issue": {
+    "src": "8a424ceca5a6",
+    "senses": [
+      "isu; persoalan",
+      "menerbitkan; mengeluarkan",
+      "edisi (surat kabar atau majalah)"
+    ],
+    "ex": [
+      "Kami membahas persoalan parkir dalam rapat warga.",
+      "Pemerintah harus mengatasi persoalan keterjangkauan perumahan agar orang dewasa muda dapat hidup mandiri."
+    ],
+    "col": [
+      "mengatasi persoalan",
+      "isu yang kontroversial",
+      "mengeluarkan peringatan",
+      "edisi terbaru"
+    ],
+    "tip": "Dalam arti 'isu' atau 'persoalan', issue merujuk pada topik penting yang perlu dibahas, bukan selalu masalah negatif."
+  },
+  "indoors": {
+    "src": "dfee16486b7b",
+    "senses": [
+      "di dalam ruangan; ke dalam ruangan"
+    ],
+    "ex": [
+      "Kami tetap di dalam ruangan dan bermain catur selama badai.",
+      "Anak-anak yang menghabiskan sebagian besar waktunya di dalam ruangan mungkin memiliki lebih sedikit kesempatan untuk beraktivitas fisik."
+    ],
+    "col": [
+      "tetap di dalam ruangan",
+      "masuk ke dalam ruangan",
+      "memelihara hewan peliharaan di dalam ruangan"
+    ],
+    "tip": "indoors adalah kata keterangan; di depan kata benda gunakan kata sifat indoor, misalnya indoor sports."
+  },
+  "amaze": {
+    "src": "afcc50f43694",
+    "senses": [
+      "membuat takjub; mengagumkan"
+    ],
+    "ex": [
+      "Trik pintar pesulap itu tidak pernah gagal membuat anak-anak takjub.",
+      "Kemajuan teknologi medis terus membuat para peneliti takjub dan memberikan harapan baru bagi pasien dengan kondisi yang rumit."
+    ],
+    "col": [
+      "tidak pernah berhenti membuat takjub",
+      "membuat penonton takjub",
+      "merasa takjub pada"
+    ],
+    "tip": "Gunakan amazed untuk perasaan orang ('merasa takjub') dan amazing untuk sesuatu yang menimbulkan rasa itu ('menakjubkan')."
+  },
+  "maker": {
+    "src": "01b02a130e9a",
+    "senses": [
+      "pembuat; produsen"
+    ],
+    "ex": [
+      "Pembuat furnitur itu mengukir kursi yang indah dari kayu ek.",
+      "Produsen mobil sedang berinvestasi pada teknologi yang lebih bersih untuk memenuhi standar lingkungan yang lebih ketat dan harapan konsumen yang berubah."
+    ],
+    "col": [
+      "produsen furnitur",
+      "produsen mobil",
+      "pengambil keputusan"
+    ],
+    "tip": "Sering dipadukan dengan nama produk; untuk 'pengambil keputusan', gunakan decision maker."
+  },
+  "solution": {
+    "src": "edb3ff93b331",
+    "senses": [
+      "solusi; pemecahan",
+      "larutan"
+    ],
+    "ex": [
+      "Menambah satu rak lagi menjadi solusi sederhana untuk mengatasi kekacauan itu.",
+      "Investasi pada energi terbarukan menawarkan solusi jangka panjang bagi masalah lingkungan yang disebabkan oleh bahan bakar fosil."
+    ],
+    "col": [
+      "solusi atas suatu masalah",
+      "menemukan solusi",
+      "solusi yang praktis",
+      "larutan garam"
+    ],
+    "tip": "Untuk menyatakan 'solusi atas sesuatu', gunakan preposisi to (solution to), bukan of."
+  },
+  "therefore": {
+    "src": "791c74cd8dcb",
+    "senses": [
+      "oleh karena itu; maka"
+    ],
+    "ex": [
+      "Tokonya tutup; oleh karena itu, kami pulang dengan tangan kosong.",
+      "Taman umum mendorong aktivitas fisik dan interaksi sosial; oleh karena itu, kota-kota sebaiknya berinvestasi dalam merawat ruang terbuka hijau yang mudah diakses."
+    ],
+    "col": [
+      "oleh karena itu menyimpulkan",
+      "oleh karena itu perlu",
+      "dan oleh karena itu"
+    ],
+    "tip": "therefore adalah kata keterangan, sehingga tidak bisa menghubungkan dua kalimat lengkap hanya dengan koma; gunakan titik koma atau titik."
+  },
+  "routine": {
+    "src": "334e852c2a9b",
+    "senses": [
+      "rutinitas; kebiasaan tetap",
+      "rutin; biasa dilakukan",
+      "rangkaian gerakan (dalam pertunjukan)"
+    ],
+    "ex": [
+      "Jalan kaki singkat adalah bagian dari rutinitas pagiku.",
+      "Menjaga rutinitas tidur yang teratur dapat meningkatkan konsentrasi dan membantu pelajar menghadapi tekanan akademik."
+    ],
+    "col": [
+      "rutinitas harian",
+      "pemeriksaan rutin",
+      "rangkaian gerakan olahraga",
+      "membangun rutinitas"
+    ],
+    "tip": "Sebagai kata benda berarti 'rutinitas'; sebagai kata sifat berarti 'rutin' atau dilakukan secara berkala."
+  },
+  "claim": {
+    "src": "2faa736cda79",
+    "senses": [
+      "mengklaim; menyatakan",
+      "menuntut; mengambil hak",
+      "klaim; tuntutan"
+    ],
+    "ex": [
+      "Dia mengklaim bisa memperbaiki sepedaku sebelum makan siang.",
+      "Sebagian peneliti mengklaim bahwa akses ke ruang terbuka hijau dapat meningkatkan kesehatan mental dan memperkuat hubungan masyarakat."
+    ],
+    "col": [
+      "mengklaim bahwa",
+      "mengklaim tanggung jawab atas",
+      "menuntut ganti rugi",
+      "mengajukan klaim atau tuntutan"
+    ],
+    "tip": "claim menekankan pernyataan seseorang yang belum tentu terbukti kebenarannya."
   }
 }
