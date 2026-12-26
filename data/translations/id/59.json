@@ -102,7 +102,7 @@
       "mesin pembakaran dalam",
       "pembakaran spontan"
     ],
-    "tip": "Umumnya tak terhitung. Ini padanan ilmiah yang lebih formal untuk burning."
+    "tip": "Umumnya tidak dapat dihitung. Ini padanan ilmiah yang lebih formal untuk burning."
   },
   "nameless": {
     "src": "a15ccbf779c6",
@@ -149,7 +149,7 @@
     "col": [
       "meletakkan karangan bunga",
       "rangkaian bunga melingkar",
-      "mahkota daun salam"
+      "mahkota daun laurel"
     ],
     "tip": "Huruf w tidak diucapkan. Bentuk jamaknya wreaths, sedangkan kata kerjanya wreathe."
   },
@@ -328,7 +328,7 @@
       "karya seni potong kertas; hiasan guntingan kertas"
     ],
     "ex": [
-      "Dia membingkai karya potong kertas bergambar burung dan bunga yang halus.",
+      "Dia membingkai karya potong kertas yang halus bergambar burung dan bunga.",
       "Memamerkan karya potong kertas tradisional di museum komunitas dapat membantu generasi muda menghargai keterampilan kerajinan lokal dan warisan budaya."
     ],
     "col": [
@@ -608,7 +608,7 @@
   "pioneering": {
     "src": "06ebd6591c14",
     "senses": [
-      "perintis; pelopor"
+      "bersifat merintis; memelopori"
     ],
     "ex": [
       "Desain rintisannya memungkinkan pengguna kursi roda menjangkau setiap rak.",
@@ -645,14 +645,14 @@
       "menetralkan (asam atau basa)"
     ],
     "ex": [
-      "Semprotan ini membantu menghilangkan bau tidak sedap di dapur.",
+      "Semprotan ini membantu menetralkan bau tidak sedap di dapur.",
       "Petani terkadang menambahkan kapur ke tanah asam untuk menetralkan kelebihan keasaman dan memperbaiki kondisi bagi pertumbuhan tanaman."
     ],
     "col": [
       "menetralkan asam",
       "meniadakan ancaman",
       "meniadakan pengaruh",
-      "menghilangkan bau"
+      "menetralkan bau"
     ],
     "tip": "Ejaan Inggris juga neutralise. Maknanya meniadakan pengaruh, belum tentu menyingkirkan bendanya."
   },
@@ -738,8 +738,7 @@
       "budaya Aborigin",
       "komunitas Aborigin"
     ],
-    "tip": "Untuk penduduk asli Australia, huruf awalnya kapital (Aboriginal). Hindari memakainya sebagai kata benda untuk menyebut orang.",
-    "flag": "Istilah sensitif: pemilik perlu memutuskan apakah 'Aborigin' tetap dipakai atau diganti dengan 'penduduk asli Australia'."
+    "tip": "Untuk penduduk asli Australia, huruf awalnya kapital (Aboriginal). Hindari memakainya sebagai kata benda untuk menyebut orang."
   },
   "offset": {
     "src": "a6a0ffa49e17",
@@ -764,7 +763,7 @@
     ],
     "ex": [
       "Keluarga itu menanam kentang di sebidang kecil lahan garapan.",
-      "Perluasan kota yang cepat mengurangi luas lahan subur yang tersedia untuk produksi pangan di banyak daerah."
+      "Perluasan kota yang cepat mengurangi luas lahan yang dapat ditanami untuk produksi pangan di banyak daerah."
     ],
     "col": [
       "lahan yang dapat ditanami",
@@ -915,7 +914,7 @@
   "expiration": {
     "src": "8ff97e369f6e",
     "senses": [
-      "berakhirnya masa berlaku; kedaluwarsa"
+      "berakhirnya masa berlaku"
     ],
     "ex": [
       "Cek tanggal kedaluwarsanya sebelum kamu membeli yoghurt itu.",
@@ -934,7 +933,7 @@
       "kepatuhan pada norma; konformitas"
     ],
     "ex": [
-      "Guru seni kami mendorong kreativitas, bukan sekadar ikut aturan secara kaku.",
+      "Guru seni kami lebih mendorong kreativitas daripada kepatuhan yang kaku pada aturan.",
       "Tekanan kuat untuk menyeragamkan diri di sekolah dapat membuat siswa enggan mempertanyakan gagasan yang mapan dan mengembangkan penilaian mandiri."
     ],
     "col": [
@@ -974,7 +973,7 @@
     "col": [
       "tugas yang membosankan",
       "proses yang panjang dan menjemukan",
-      "pekerjaan administrasi yang merepotkan"
+      "pekerjaan administrasi yang membosankan"
     ],
     "tip": "Biasa dipakai untuk tugas yang membosankan karena terlalu lama atau berulang-ulang."
   },
@@ -1176,7 +1175,7 @@
       "pengendalian hewan pengerat",
       "serbuan hewan pengerat"
     ],
-    "tip": "Tikus, tupai, dan berang-berang termasuk rodent, tetapi kelinci tidak."
+    "tip": "Tikus, bajing, dan landak (porcupine) termasuk rodent, tetapi kelinci tidak."
   },
   "normalization": {
     "src": "c7043219a38d",

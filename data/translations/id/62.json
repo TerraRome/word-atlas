@@ -7,7 +7,7 @@
     ],
     "ex": [
       "Seorang tukang setempat memperbaiki jendela yang pecah sebelum makan siang.",
-      "Mempekerjakan tukang yang berkualifikasi untuk perbaikan listrik dapat mengurangi risiko keselamatan dan mencegah kerusakan properti yang mahal."
+      "Mempekerjakan tukang yang berkualifikasi untuk perbaikan listrik dapat mengurangi risiko keselamatan dan mencegah kerusakan properti yang menelan biaya besar."
     ],
     "col": [
       "tukang yang terampil",
@@ -37,7 +37,7 @@
     "src": "d01eed121654",
     "senses": [
       "biola",
-      "memainkan-mainkan; mengutak-atik",
+      "memain-mainkan; mengutak-atik",
       "memanipulasi (data); memalsukan"
     ],
     "ex": [
@@ -256,7 +256,7 @@
     "senses": [
       "pound sterling (mata uang Inggris)",
       "sangat baik; terpuji",
-      "perak sterling (berkadar minimal 92,5 persen)"
+      "berbahan perak sterling (berkadar perak minimal 92,5 persen)"
     ],
     "ex": [
       "Kemarin kami menukar sisa mata uang asing kami ke pound sterling.",
@@ -623,7 +623,7 @@
       "hal yang sering terjadi",
       "timbulnya penyakit"
     ],
-    "tip": "Ejaannya memakai dua c dan dua r. Dalam arti 'kejadian' dapat dihitung, misalnya a rare occurrence."
+    "tip": "Perhatikan huruf gandanya: cc dan rr. Dalam arti 'kejadian' dapat dihitung, misalnya a rare occurrence."
   },
   "oceanography": {
     "src": "2660a6823ab0",
@@ -822,7 +822,7 @@
     ],
     "col": [
       "tersebar merata",
-      "diterapkan secara seragam",
+      "menerapkan secara seragam",
       "tinggi tanpa kecuali"
     ],
     "tip": "Uniformly menekankan kesamaan di semua bagian atau kasus, bukan seberapa sering sesuatu terjadi."
@@ -892,7 +892,7 @@
     "col": [
       "sedang berkabung",
       "masa berkabung",
-      "hari berkabung nasional"
+      "perkabungan nasional"
     ],
     "tip": "Jangan tertukar dengan morning 'pagi', yang bunyinya sama atau sangat mirip. In mourning berarti 'sedang berkabung'."
   },
@@ -921,7 +921,7 @@
     ],
     "ex": [
       "Mobil yang tiba-tiba melaju kencang membuatku terdorong ke sandaran kursi.",
-      "Pesatnya percepatan pertumbuhan kota telah meningkatkan permintaan akan perumahan terjangkau dan transportasi umum yang andal."
+      "Percepatan pertumbuhan kota telah meningkatkan permintaan akan perumahan terjangkau dan transportasi umum yang andal."
     ],
     "col": [
       "percepatan yang pesat",
@@ -936,7 +936,7 @@
       "menyimpang; melenceng"
     ],
     "ex": [
-      "Kami tidak lewat rute biasa untuk menghindari macet.",
+      "Kami menyimpang dari rute biasa untuk menghindari macet.",
       "Peneliti harus menjelaskan alasan mereka menyimpang dari prosedur yang disepakati karena perubahan tak terduga dapat memengaruhi keandalan hasil."
     ],
     "col": [
@@ -1232,7 +1232,7 @@
   "recurrence": {
     "src": "a74bafd7cac1",
     "senses": [
-      "terulangnya kembali; kekambuhan"
+      "terulangnya (kejadian atau masalah); kekambuhan"
     ],
     "ex": [
       "Peregangan secara teratur mungkin membantu mencegah kambuhnya sakit punggung.",

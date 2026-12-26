@@ -6,7 +6,7 @@
       "tindakan memasuki properti tanpa izin"
     ],
     "ex": [
-      "Tolong jangan masuk ke lahan pertanian itu tanpa izin untuk berfoto.",
+      "Tolong jangan masuk ke lahan pertanian itu tanpa izin untuk memotret.",
       "Batas yang jelas di sekeliling habitat yang dilindungi dapat mencegah orang masuk tanpa izin dan mengurangi gangguan terhadap burung yang bersarang."
     ],
     "col": [
@@ -482,7 +482,7 @@
       "Pemerintah daerah telah berjanji untuk meningkatkan transportasi umum dan mengurangi kemacetan lalu lintas dalam sepuluh tahun ke depan."
     ],
     "col": [
-      "membuat janji",
+      "berikrar; menyatakan janji",
       "menepati janji",
       "menjanjikan dukungan",
       "berjanji melakukan sesuatu"
@@ -759,7 +759,7 @@
   "whisker": {
     "src": "f49398588ae0",
     "senses": [
-      "kumis (hewan); misai",
+      "kumis (hewan)",
       "cambang; janggut"
     ],
     "ex": [
@@ -985,7 +985,7 @@
       "orang dalam"
     ],
     "ex": [
-      "Seorang orang dalam memberi tahu kami bahwa restoran itu akan buka lagi minggu depan.",
+      "Ada orang dalam yang memberi tahu kami bahwa restoran itu akan buka lagi minggu depan.",
       "Orang dalam di industri ini berpendapat bahwa perusahaan kecil mungkin kesulitan menanggung biaya akibat peraturan lingkungan yang lebih ketat."
     ],
     "col": [
@@ -1057,7 +1057,7 @@
       "Pendidikan publik dapat menjadi sarana yang ampuh untuk mengurangi limbah dan mendorong konsumsi yang lebih berkelanjutan."
     ],
     "col": [
-      "obat keras atau ampuh",
+      "obat ampuh",
       "simbol yang kuat",
       "kekuatan yang berpengaruh besar",
       "pengingat yang kuat"
@@ -1415,7 +1415,7 @@
       "Pembelajar bahasa sering mencapai fase stagnan dan mungkin memerlukan metode belajar yang berbeda agar dapat terus berkembang."
     ],
     "col": [
-      "dataran tinggi yang menjulang",
+      "dataran tinggi",
       "mencapai fase stagnan",
       "fase stagnan dalam belajar"
     ],
@@ -1562,7 +1562,7 @@
   "starvation": {
     "src": "917fa9b83b71",
     "senses": [
-      "kelaparan parah; mati kelaparan"
+      "kelaparan parah; kematian akibat kelaparan"
     ],
     "ex": [
       "Para relawan membawakan makanan untuk hewan-hewan yang terancam mati kelaparan.",

@@ -45,7 +45,7 @@
     "col": [
       "gagal terwujud",
       "tidak pernah terwujud",
-      "manfaatnya mulai terwujud"
+      "manfaat terwujud"
     ],
     "tip": "Umumnya tanpa objek: the plan never materialized. Ejaan Inggris juga memakai materialise."
   },
@@ -148,7 +148,7 @@
       "bazar amal",
       "pasar beratap"
     ],
-    "tip": "Ejaan Inggrisnya bazaar dengan dua huruf a, sedangkan bahasa Indonesia bazar. Bisa berarti pasar berlapak banyak atau acara penjualan amal."
+    "tip": "Ejaan Inggrisnya bazaar dengan aa sebelum r, sedangkan bahasa Indonesia bazar. Bisa berarti pasar berlapak banyak atau acara penjualan amal."
   },
   "deluge": {
     "src": "b45fe306b6be",
@@ -243,7 +243,7 @@
     ],
     "ex": [
       "Rasa cinta tanah airnya terpancar setiap kali dia membicarakan pencapaian negaranya.",
-      "Sekolah dapat menumbuhkan cinta tanah air sambil mengajarkan siswa untuk menghormati bangsa lain dan memahami tanggung jawab global."
+      "Sekolah dapat menumbuhkan cinta tanah air sambil mengajari siswa untuk menghormati bangsa lain dan memahami tanggung jawab global."
     ],
     "col": [
       "rasa cinta tanah air",
@@ -446,7 +446,7 @@
     ],
     "ex": [
       "Sepedaku sangat kubutuhkan untuk berangkat kerja.",
-      "Akses internet yang andal telah menjadi kebutuhan mutlak bagi pelajar yang bergantung pada platform digital untuk menyelesaikan tugas kuliah mereka."
+      "Akses internet yang andal telah menjadi kebutuhan mutlak bagi mahasiswa yang bergantung pada platform digital untuk menyelesaikan tugas kuliah mereka."
     ],
     "col": [
       "sangat diperlukan bagi",
@@ -719,7 +719,7 @@
       "kesulitan; kemalangan"
     ],
     "ex": [
-      "Teman-temannya tetap mendampinginya selama bertahun-tahun masa sulit.",
+      "Teman-temannya tetap mendampinginya sepanjang masa sulit yang berlangsung bertahun-tahun.",
       "Jaringan komunitas yang kuat dapat membantu keluarga menghadapi kesulitan pada masa ketidakpastian ekonomi."
     ],
     "col": [
@@ -977,7 +977,7 @@
       "dapat dipecahkan; dapat diselesaikan"
     ],
     "ex": [
-      "Tablet larut ini cepat hancur dalam segelas air.",
+      "Tablet yang dapat larut ini cepat lenyap dalam segelas air.",
       "Polutan yang larut dalam air dapat menyebar melalui sungai sehingga pencemaran sulit dibendung begitu masuk ke pasokan air."
     ],
     "col": [
@@ -1435,7 +1435,7 @@
     ],
     "col": [
       "gula rafinasi",
-      "minyak murni hasil penyulingan",
+      "minyak rafinasi",
       "tata krama yang halus",
       "teknik yang disempurnakan"
     ],
@@ -1523,8 +1523,7 @@
       "identitas queer"
     ],
     "tip": "Arti 'aneh' sudah terdengar kuno. Untuk identitas, ikuti istilah yang dipakai orang yang bersangkutan untuk dirinya sendiri.",
-    "note": "Dalam konteks seksualitas atau gender, sebagian orang memakai kata ini untuk menyebut dirinya, tetapi sebagian lain menganggapnya menyinggung.",
-    "flag": "Kata sensitif: pemilik perlu memutuskan apakah istilah queer dipertahankan untuk arti identitas."
+    "note": "Dalam konteks seksualitas atau gender, sebagian orang memakai kata ini untuk menyebut dirinya, tetapi sebagian lain menganggapnya menyinggung."
   },
   "nautical": {
     "src": "ed2522da07ad",
@@ -1691,7 +1690,7 @@
       "Rumah sakit dapat mengefisienkan sistem janji temu untuk mengurangi waktu tunggu dan memperluas akses ke layanan yang penting."
     ],
     "col": [
-      "mengefisienkan operasional",
+      "mengefisienkan operasi",
       "menyederhanakan proses",
       "merampingkan administrasi"
     ],

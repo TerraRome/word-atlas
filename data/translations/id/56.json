@@ -544,7 +544,7 @@
       "memilah (persoalan rumit); membebaskan (dari situasi sulit)"
     ],
     "ex": [
-      "Aku melepaskan kalung itu dengan hati-hati dari lilitan kabel earphone-ku.",
+      "Aku melepaskan kalung itu dengan hati-hati dari lilitan kabel headphone-ku.",
       "Peneliti harus memilah pengaruh pendapatan dan pendidikan ketika mengkaji perbedaan dalam kesehatan masyarakat."
     ],
     "col": [
@@ -992,8 +992,7 @@
       "lendutan balok",
       "pengalihan kritik"
     ],
-    "tip": "Menekankan perubahan arah akibat benturan atau gaya. Dalam teknik, kata ini juga berarti 'lendutan' pada balok.",
-    "flag": "Contoh kedua dan kolokasi beam deflection bermakna 'lendutan' (teknik), yang tidak tercakup tepat oleh kedua definisi arti."
+    "tip": "Menekankan perubahan arah akibat benturan atau gaya. Dalam teknik, kata ini juga berarti 'lendutan' pada balok."
   },
   "blunder": {
     "src": "caab8033a9a8",
@@ -1277,7 +1276,7 @@
   "climactic": {
     "src": "d2f93575f5ba",
     "senses": [
-      "klimaks; puncak"
+      "yang menjadi klimaks; yang menjadi puncak"
     ],
     "ex": [
       "Semua orang menahan napas saat adegan klimaks film itu.",
@@ -1286,7 +1285,7 @@
     "col": [
       "adegan klimaks",
       "momen puncak",
-      "akhir cerita yang klimaks"
+      "akhir cerita yang menjadi klimaks"
     ],
     "tip": "Jangan tertukar dengan climatic yang berarti 'berkaitan dengan iklim'. Climactic berasal dari climax."
   },
@@ -1331,12 +1330,12 @@
     ],
     "ex": [
       "Sebatang lilin kecil berkelip di keremangan ruang bawah tanah.",
-      "Meskipun suasana ekonomi secara luas tampak suram, investasi pada energi terbarukan terus membuka peluang bagi pekerja terampil."
+      "Meskipun kesuraman ekonomi meluas, investasi pada energi terbarukan terus membuka peluang bagi pekerja terampil."
     ],
     "col": [
       "dalam keremangan",
       "kesuraman ekonomi",
-      "rasa pesimis",
+      "perasaan muram",
       "serba suram dan tanpa harapan"
     ],
     "tip": "Bisa berarti cahaya yang remang atau suasana hati dan prospek yang suram. Kata sifatnya gloomy."
@@ -1408,7 +1407,7 @@
   "envision": {
     "src": "7aa6ff6ee7e1",
     "senses": [
-      "membayangkan; memvisikan"
+      "membayangkan"
     ],
     "ex": [
       "Aku membayangkan ada taman kecil di belakang rumah baru kita.",
@@ -1675,7 +1674,7 @@
     "src": "8b1f7c30ac52",
     "senses": [
       "berpendar (fluoresen); neon (lampu)",
-      "menyala (warna); ngejreng"
+      "mencolok (warna); menyala"
     ],
     "ex": [
       "Lampu neon di atas bak cuci piring itu berkedip-kedip.",

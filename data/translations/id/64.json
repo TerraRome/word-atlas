@@ -209,7 +209,7 @@
     ],
     "ex": [
       "Supku sudah tinggal suam-suam kuku saat aku duduk.",
-      "Usulan itu mendapat tanggapan dingin dari warga, yang meragukan apakah usulan tersebut akan memperbaiki transportasi umum."
+      "Usulan itu mendapat tanggapan yang kurang antusias dari warga, yang meragukan apakah usulan tersebut akan memperbaiki transportasi umum."
     ],
     "col": [
       "air suam-suam kuku",
@@ -317,13 +317,12 @@
       "pastor paroki",
       "dewan paroki; dewan parish (pemerintahan lokal)"
     ],
-    "tip": "Dalam konteks gereja, parish berarti 'paroki', lebih kecil daripada diocese (keuskupan). Di Inggris, parish juga bisa berarti wilayah pemerintahan terkecil.",
-    "flag": "Parish council pada contoh kedua adalah lembaga pemerintahan lokal di Inggris, bukan dewan gereja. Tidak ada padanan Indonesia yang pas; teks Mandarin memakai istilah bernuansa gereja."
+    "tip": "Dalam konteks gereja, parish berarti 'paroki', lebih kecil daripada diocese (keuskupan). Di Inggris, parish juga bisa berarti wilayah pemerintahan terkecil."
   },
   "bulky": {
     "src": "9cdf2ae3f295",
     "senses": [
-      "besar dan makan tempat; bongsor"
+      "besar dan makan tempat"
     ],
     "ex": [
       "Koper besar ini nyaris tidak muat di lemari kecil itu.",
@@ -644,7 +643,7 @@
     ],
     "ex": [
       "Aroma roti yang baru matang membangkitkan kenangan akan rumah.",
-      "Musik tradisional dapat membangkitkan rasa memiliki yang kuat pada orang yang tinggal jauh dari tanah air mereka."
+      "Musik tradisional dapat membangkitkan rasa keterikatan yang kuat pada orang yang tinggal jauh dari tanah air mereka."
     ],
     "col": [
       "membangkitkan kenangan",
@@ -944,7 +943,7 @@
       "berusaha keras; memaksakan diri"
     ],
     "ex": [
-      "Kamu harus terus menekan dengan kuat untuk membuka tutup ini.",
+      "Kamu harus memberikan tekanan yang stabil untuk membuka tutup ini.",
       "Orang tua dapat memberikan pengaruh besar pada kebiasaan makan anak dengan menyiapkan makanan bergizi seimbang di rumah."
     ],
     "col": [
@@ -973,7 +972,7 @@
   "condolence": {
     "src": "26d5702679f3",
     "senses": [
-      "belasungkawa; dukacita"
+      "belasungkawa; ucapan dukacita"
     ],
     "ex": [
       "Para tetangga kami mengirimkan ucapan belasungkawa yang tulus.",
@@ -1081,7 +1080,7 @@
     ],
     "ex": [
       "Suasana santai selalu terasa di dapur kami pada hari Minggu.",
-      "Di tempat yang masih lazim dengan pandangan tradisional, kampanye edukasi publik mungkin diperlukan untuk mendorong kesempatan yang lebih setara bagi perempuan."
+      "Di tempat yang pandangan tradisionalnya masih lazim, kampanye edukasi publik mungkin diperlukan untuk mendorong kesempatan yang lebih setara bagi perempuan."
     ],
     "col": [
       "kondisi yang umum berlaku",
@@ -1148,7 +1147,7 @@
       "pelumasan"
     ],
     "ex": [
-      "Rantai sepeda itu perlu dilumasi setelah kehujanan begitu deras.",
+      "Rantai sepeda itu perlu pelumasan setelah terus-terusan kena hujan.",
       "Pelumasan rutin mengurangi gesekan pada mesin industri sehingga meningkatkan efisiensi energi dan memperpanjang usia pakai komponen bergerak."
     ],
     "col": [
@@ -1185,7 +1184,7 @@
       "Kenaikan permukaan laut dapat menenggelamkan permukiman pesisir dataran rendah, sehingga memaksa penduduk pindah dan membebani kota-kota terdekat."
     ],
     "col": [
-      "terendam sepenuhnya",
+      "merendam sepenuhnya",
       "merendam dalam air",
       "terendam sebagian"
     ],
@@ -1241,8 +1240,7 @@
       "sebagai tanda salam"
     ],
     "tip": "Sapaan Dear… di awal surat disebut salutation. Untuk hormat ala militer, biasanya dipakai salute.",
-    "note": "Ejaan salution pada data asli keliru. Ejaan yang benar sesuai definisinya adalah salutation.",
-    "flag": "ID entri masih memakai ejaan keliru salution, sedangkan katanya sudah dikoreksi menjadi salutation."
+    "note": "Ejaan salution pada data asli keliru. Ejaan yang benar sesuai definisinya adalah salutation."
   },
   "painstaking": {
     "src": "71b8a434fa9b",
@@ -1422,7 +1420,7 @@
     ],
     "ex": [
       "Seorang donatur setempat membayari bahan-bahan untuk seniman muda itu.",
-      "Penyokong swasta dapat mendanai seni eksperimental yang mungkin sulit memperoleh dukungan keuangan dari publik."
+      "Penyokong swasta dapat mendanai seni eksperimental yang mungkin sulit memperoleh dukungan dana pemerintah."
     ],
     "col": [
       "penyokong kesenian",

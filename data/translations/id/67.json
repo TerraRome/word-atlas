@@ -378,10 +378,10 @@
     ],
     "col": [
       "padang rumput berbunga liar",
-      "padang rumput untuk jerami",
+      "padang rumput untuk dijadikan pakan kering",
       "padang rumput pegunungan"
     ],
-    "tip": "Meadow adalah padang rumput alami atau untuk jerami, sedangkan lawn adalah halaman rumput yang dipangkas rapi."
+    "tip": "Meadow adalah padang rumput alami atau yang rumputnya dipanen untuk pakan ternak (hay), sedangkan lawn adalah halaman rumput yang dipangkas rapi."
   },
   "loom": {
     "src": "d5a7788c3348",
@@ -698,12 +698,12 @@
     ],
     "ex": [
       "Sepupuku maniak kebugaran yang berolahraga setiap hari.",
-      "Seorang fanatik politik mungkin menolak perdebatan yang rasional sehingga masyarakat lebih sulit menyelesaikan perbedaan pendapat secara damai."
+      "Orang yang fanatik dalam politik mungkin menolak perdebatan yang rasional sehingga masyarakat lebih sulit menyelesaikan perbedaan pendapat secara damai."
     ],
     "col": [
       "maniak kebugaran",
       "penggemar berat sepak bola",
-      "fanatik agama"
+      "orang yang fanatik dalam beragama"
     ],
     "tip": "Untuk hobi, fanatic bisa bernada santai. Untuk keyakinan agama atau politik, biasanya bernada negatif. Kata sifatnya fanatical."
   },
@@ -936,7 +936,7 @@
       "Seiring bertambahnya penduduk perkotaan, pemerintah sangat perlu berinvestasi dalam transportasi umum yang andal dan terjangkau."
     ],
     "col": [
-      "sangat penting bahwa",
+      "sangat penting agar",
       "harus segera bertindak",
       "keharusan moral",
       "modus imperatif"
@@ -1148,7 +1148,7 @@
   "mania": {
     "src": "fb7165e403e6",
     "senses": [
-      "kegandrungan; keranjingan",
+      "kegandrungan; demam (kegemaran yang sedang melanda)",
       "mania (gangguan suasana hati)"
     ],
     "ex": [
@@ -1221,7 +1221,7 @@
     ],
     "ex": [
       "Dokter menjelaskan bahwa tulang rawan menjadi bantalan bagi sendi lututku.",
-      "Olahraga ringan hingga sedang secara teratur dapat menunjang kesehatan sendi, tetapi tulang rawan yang rusak sering kali butuh waktu lama untuk pulih."
+      "Olahraga berintensitas sedang secara teratur dapat menunjang kesehatan sendi, tetapi tulang rawan yang rusak sering kali butuh waktu lama untuk pulih."
     ],
     "col": [
       "tulang rawan yang rusak",
@@ -1245,13 +1245,13 @@
       "memvisualisasikan data",
       "membayangkan hasilnya"
     ],
-    "tip": "Ejaan Inggris juga menulisnya visualise. Bisa diikuti kata benda atau bentuk -ing: visualize winning."
+    "tip": "Dalam ejaan Inggris Britania, kata ini juga ditulis visualise. Bisa diikuti kata benda atau bentuk -ing: visualize winning."
   },
   "distort": {
     "src": "45a4a336e965",
     "senses": [
       "memutarbalikkan; mendistorsi",
-      "mengubah bentuk; membuat cacat (gambar atau suara)"
+      "mengubah bentuk; mendistorsi (gambar atau suara)"
     ],
     "ex": [
       "Cuplikan yang sudah diedit itu memutarbalikkan ucapanku yang sebenarnya.",
@@ -1519,7 +1519,7 @@
     ],
     "ex": [
       "Panasnya jadi tertahankan setelah kami membuka jendela.",
-      "Ventilasi yang lebih baik dapat menjaga suhu ruang kelas pada tingkat yang masih nyaman ditoleransi tanpa sepenuhnya bergantung pada pendingin udara."
+      "Ventilasi yang lebih baik dapat menjaga suhu ruang kelas pada tingkat yang masih dapat ditoleransi tanpa sepenuhnya bergantung pada pendingin udara."
     ],
     "col": [
       "rasa sakit yang tertahankan",

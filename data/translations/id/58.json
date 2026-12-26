@@ -118,7 +118,7 @@
     "src": "5aa2519011e1",
     "senses": [
       "daya gugah; kesan yang menyentuh",
-      "gema; kenyaringan (suara)",
+      "gaung; kualitas bunyi yang dalam dan penuh",
       "resonansi"
     ],
     "ex": [
@@ -191,12 +191,12 @@
     ],
     "ex": [
       "Seorang insinyur menyatakan secara resmi bahwa boiler baru kami aman.",
-      "Lembaga independen menyertifikasi bahwa produk tertentu memenuhi standar lingkungan sehingga membantu konsumen mengambil keputusan pembelian dengan informasi yang lebih baik."
+      "Lembaga independen menyatakan secara resmi bahwa produk tertentu memenuhi standar lingkungan sehingga membantu konsumen mengambil keputusan pembelian dengan informasi yang lebih baik."
     ],
     "col": [
       "menyatakan secara resmi bahwa",
       "menyatakan aman secara resmi",
-      "produk organik bersertifikat"
+      "bersertifikat organik"
     ],
     "tip": "Menekankan pernyataan resmi dari pihak berwenang, sering dengan pola certify that. Kata bendanya certificate dan certification."
   },
@@ -362,7 +362,7 @@
     "col": [
       "raut wajah sedih",
       "suara yang pilu",
-      "perpisahan yang mengharukan"
+      "perpisahan yang memilukan"
     ],
     "tip": "Lebih formal daripada sad, sering dipakai untuk raut wajah, suara, atau perpisahan."
   },
@@ -525,7 +525,7 @@
     ],
     "ex": [
       "Dia yakin mengembalikan dompet itu adalah pilihan yang benar.",
-      "Kemarahan yang dilandasi rasa keadilan terhadap ketimpangan sosial dapat mendorong warga menuntut perubahan berarti dalam kebijakan publik."
+      "Kemarahan atas ketidakadilan sosial yang dilandasi rasa keadilan dapat mendorong warga menuntut perubahan berarti dalam kebijakan publik."
     ],
     "col": [
       "kemarahan demi keadilan",
@@ -553,7 +553,7 @@
   "oblong": {
     "src": "d31cf673a3bc",
     "senses": [
-      "persegi panjang; lonjong bersudut",
+      "persegi panjang",
       "bentuk persegi panjang"
     ],
     "ex": [
@@ -946,7 +946,7 @@
     ],
     "ex": [
       "Sepanjang akhir pekan aku pusing memikirkan mata kuliah mana yang harus kupilih.",
-      "Banyak lulusan sangat bimbang antara melanjutkan pendidikan atau memasuki pasar kerja yang makin kompetitif."
+      "Banyak lulusan sangat bimbang apakah akan melanjutkan pendidikan atau memasuki pasar kerja yang makin kompetitif."
     ],
     "col": [
       "sangat bimbang soal suatu keputusan",
@@ -1043,7 +1043,7 @@
     "senses": [
       "mengejek; mengolok-olok",
       "tiruan; simulasi",
-      "ujian uji coba"
+      "ujian latihan; simulasi ujian"
     ],
     "ex": [
       "Tolong jangan ejek tarianku; aku masih belajar.",
@@ -1051,7 +1051,7 @@
     ],
     "col": [
       "mengejek aksen seseorang",
-      "ujian uji coba",
+      "simulasi ujian",
       "simulasi wawancara"
     ],
     "tip": "Sebagai kata kerja, mock langsung diikuti objek tanpa at: mock someone."
@@ -1149,7 +1149,7 @@
       "Penggunaan pupuk kandang dapat meningkatkan kesuburan tanah, tetapi pemberian yang berlebihan dapat mencemari sungai dan air tanah di sekitarnya."
     ],
     "col": [
-      "pupuk kandang dari hewan",
+      "pupuk dari kotoran hewan",
       "menebarkan pupuk kandang",
       "pupuk kandang yang sudah matang"
     ],
@@ -1278,7 +1278,7 @@
     "src": "df1314d44377",
     "senses": [
       "mati; tewas; binasa",
-      "lapuk; getas (karet dan sejenisnya)"
+      "melapuk; menjadi getas (karet dan sejenisnya)"
     ],
     "ex": [
       "Tanaman yang rapuh ini akan mati kalau dibiarkan di luar malam ini.",

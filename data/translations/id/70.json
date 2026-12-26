@@ -205,7 +205,7 @@
   "rebate": {
     "src": "96e4bec39f12",
     "senses": [
-      "pengembalian uang; rabat; restitusi (pajak)"
+      "pengembalian uang (setelah membayar); restitusi (pajak)"
     ],
     "ex": [
       "Kami mendapat pengembalian uang setelah membeli kulkas baru.",
@@ -750,7 +750,7 @@
   "glutinous": {
     "src": "e32343822e79",
     "senses": [
-      "lengket; pulut"
+      "lengket; kental dan lengket"
     ],
     "ex": [
       "Ketan yang lengket itu menempel kuat di sendok kayuku.",
@@ -788,7 +788,7 @@
       "Pemeriksaan rutin dapat mendeteksi sel abnormal pada serviks sebelum berkembang menjadi masalah kesehatan yang serius."
     ],
     "col": [
-      "serviks rahim",
+      "leher rahim",
       "sel-sel serviks",
       "kanker serviks"
     ],
@@ -812,7 +812,7 @@
   "bushel": {
     "src": "803db15eae8d",
     "senses": [
-      "gantang (satuan takaran biji-bijian); bushel"
+      "bushel (satuan takaran biji-bijian)"
     ],
     "ex": [
       "Petani itu menakar satu bushel gandum.",

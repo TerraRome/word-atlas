@@ -339,7 +339,7 @@
     ],
     "col": [
       "zaman baru",
-      "zaman bersejarah",
+      "zaman dalam sejarah",
       "menandai awal suatu zaman"
     ],
     "tip": "Lebih menonjolkan ciri atau perubahan khas suatu masa daripada period. Dalam geologi, epoch adalah 'kala', bagian dari period."
@@ -348,7 +348,7 @@
     "src": "52a642112c9a",
     "senses": [
       "imperialis; pendukung imperialisme",
-      "imperialis; bersifat imperialisme"
+      "imperialis; imperialistis"
     ],
     "ex": [
       "Novel itu menggambarkan sang gubernur sebagai seorang imperialis yang ambisius.",
@@ -402,7 +402,7 @@
       "awet muda; berjiwa muda; penuh semangat muda"
     ],
     "ex": [
-      "Kakekku masih punya senyum yang awet muda dan energi yang tak ada habisnya.",
+      "Senyum kakekku masih tampak muda dan energinya tak ada habisnya.",
       "Tenaga kerja berusia muda dapat membawa gagasan segar, sementara karyawan berpengalaman menyumbangkan pengetahuan praktis yang berharga."
     ],
     "col": [
@@ -680,7 +680,7 @@
   "firmness": {
     "src": "110b4c3727aa",
     "senses": [
-      "kekerasan; kepadatan",
+      "tingkat kekerasan (benda); kekukuhan",
       "ketegasan; keteguhan"
     ],
     "ex": [
@@ -803,7 +803,7 @@
     ],
     "ex": [
       "Tumbuhan yang lebat menutupi jalan setapak di tepi sungai.",
-      "Penghilangan vegetasi alami meningkatkan erosi tanah dan mengurangi kemampuan lahan untuk menyerap curah hujan yang tinggi."
+      "Penghilangan vegetasi alami meningkatkan erosi tanah dan mengurangi kemampuan lahan untuk menyerap air hujan yang lebat."
     ],
     "col": [
       "vegetasi lebat",
@@ -886,7 +886,7 @@
       "yang berada di bawah"
     ],
     "ex": [
-      "Montir itu menemukan penyebab utama bunyi tersebut.",
+      "Montir itu menemukan akar penyebab bunyi tersebut.",
       "Mengatasi akar penyebab kemiskinan memerlukan investasi berkelanjutan dalam pendidikan, layanan kesehatan, dan lapangan kerja yang stabil."
     ],
     "col": [
@@ -1037,11 +1037,11 @@
       "secara nyata; cukup terasa"
     ],
     "ex": [
-      "Ruangan itu terasa jauh lebih hangat setelah kita menutup jendela.",
+      "Ruangan itu terasa lebih hangat secara nyata setelah kami menutup jendela.",
       "Perluasan transportasi umum yang andal dapat mengurangi kemacetan secara nyata dan meningkatkan kualitas udara di daerah perkotaan."
     ],
     "col": [
-      "jauh lebih tinggi",
+      "lebih tinggi secara nyata",
       "mengurangi secara nyata",
       "berbeda secara nyata"
     ],
@@ -1077,7 +1077,7 @@
     ],
     "col": [
       "uang pesangon PHK",
-      "PHK wajib",
+      "PHK paksa",
       "PHK sukarela",
       "sistem cadangan bawaan"
     ],
@@ -1201,8 +1201,7 @@
       "macan kumbang",
       "puma Florida"
     ],
-    "tip": "Black panther bukan spesies tersendiri, melainkan macan tutul atau jaguar berbulu hitam. Di Amerika Utara, panther juga bisa berarti puma.",
-    "flag": "Pada contoh kedua, panther bisa berarti macan kumbang (versi Mandarin) atau puma, sehingga istilah Inggrisnya dipertahankan."
+    "tip": "Black panther bukan spesies tersendiri, melainkan macan tutul atau jaguar berbulu hitam. Di Amerika Utara, panther juga bisa berarti puma."
   },
   "paradox": {
     "src": "8fddb2dc3b0f",
@@ -1214,7 +1213,7 @@
       "Teknologi modern menciptakan sebuah paradoks: orang dapat berkomunikasi secara instan, tetapi tetap mengalami keterasingan sosial yang mendalam."
     ],
     "col": [
-      "paradoks yang tampak",
+      "hal yang tampaknya paradoks",
       "memecahkan paradoks",
       "menghadirkan paradoks"
     ],
@@ -1452,7 +1451,7 @@
       "materialisme filosofis",
       "materialisme historis"
     ],
-    "tip": "Dalam topik konsumsi, artinya sikap mengutamakan harta. Orangnya atau sifatnya disebut materialistic, bukan materialism."
+    "tip": "Dalam topik konsumsi, artinya sikap mengutamakan harta. Orangnya disebut materialist, sedangkan kata sifatnya materialistic."
   },
   "standpoint": {
     "src": "234f492d356b",
@@ -1460,7 +1459,7 @@
       "sudut pandang; pendirian"
     ],
     "ex": [
-      "Menurutku, flat yang lebih kecil itu lebih praktis.",
+      "Dari sudut pandangku, flat yang lebih kecil itu lebih praktis.",
       "Dari sudut pandang lingkungan, berinvestasi pada transportasi umum lebih baik daripada membangun lebih banyak jalan untuk kendaraan pribadi."
     ],
     "col": [

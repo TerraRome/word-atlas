@@ -51,7 +51,7 @@
   "subordinate": {
     "src": "730fd020cd00",
     "senses": [
-      "bawahan (berpangkat lebih rendah); kurang penting",
+      "lebih rendah (pangkat atau wewenangnya); kurang penting",
       "bawahan; anak buah"
     ],
     "ex": [
@@ -199,8 +199,7 @@
       "dampak yang tersisa",
       "penghasilan yang terus mengalir setelah pekerjaan selesai"
     ],
-    "tip": "Sering dipakai dalam konteks teknis untuk sesuatu yang masih tertinggal setelah sebagian besar hilang atau dibuang.",
-    "flag": "Kolokasi residual income bermakna ganda: sumber Mandarin mengartikannya pendapatan berulang, padahal dalam keuangan juga berarti sisa penghasilan setelah biaya atau kewajiban."
+    "tip": "Sering dipakai dalam konteks teknis untuk sesuatu yang masih tertinggal setelah sebagian besar hilang atau dibuang."
   },
   "transcript": {
     "src": "9c11bf1088a9",
@@ -1015,7 +1014,7 @@
       "rajin; tekun"
     ],
     "ex": [
-      "Tetanggaku yang rajin menanam sayur dan memperbaiki perabot setiap akhir pekan.",
+      "Tetanggaku rajin sekali; setiap akhir pekan dia menanam sayur dan memperbaiki perabot.",
       "Meskipun karyawan yang tekun berkontribusi besar terhadap produktivitas, pemberi kerja juga harus menyediakan pelatihan yang memadai dan kondisi kerja yang layak."
     ],
     "col": [
@@ -1047,7 +1046,7 @@
     "src": "b1bcb784b1da",
     "senses": [
       "gempa kecil; getaran",
-      "gemetar (pada tubuh atau suara)"
+      "tremor; getaran (pada tubuh atau suara)"
     ],
     "ex": [
       "Getaran kecil membuat cangkir-cangkir yang tergantung di kaitnya berkelentingan.",
@@ -1090,7 +1089,7 @@
       "membahayakan prospek",
       "membahayakan hubungan"
     ],
-    "tip": "Langsung diikuti objek tanpa preposisi: jeopardize safety. Dalam ejaan Inggris British juga sering ditulis jeopardise."
+    "tip": "Langsung diikuti objek tanpa preposisi: jeopardize safety. Dalam ejaan UK juga sering ditulis jeopardise."
   },
   "clarification": {
     "src": "77e039f9c34d",
@@ -1149,7 +1148,7 @@
       "pengungkapan; penyingkapan"
     ],
     "ex": [
-      "Ceritanya tentang taman tersembunyi itu mengejutkan kami semua.",
+      "Fakta yang dia ungkapkan tentang taman tersembunyi itu mengejutkan kami semua.",
       "Pengungkapan terbaru tentang pencemaran industri telah meningkatkan desakan publik agar peraturan lingkungan diperketat dan perusahaan lebih transparan."
     ],
     "col": [
@@ -1266,7 +1265,7 @@
       "lebar"
     ],
     "ex": [
-      "Luasnya minat dia selalu membuat teman-temannya kagum.",
+      "Keluasan minatnya selalu mengejutkan teman-temannya.",
       "Universitas sebaiknya menyeimbangkan keluasan pengetahuan dengan kesempatan bagi mahasiswa untuk mengembangkan keahlian di bidang pilihan mereka."
     ],
     "col": [
@@ -1313,7 +1312,7 @@
   "contempt": {
     "src": "1e0ec7e33089",
     "senses": [
-      "penghinaan; sikap memandang rendah",
+      "sikap memandang rendah; perasaan meremehkan",
       "penghinaan terhadap pengadilan"
     ],
     "ex": [
@@ -1368,7 +1367,7 @@
     ],
     "ex": [
       "Dia menyimpan surat-suratnya dengan sepupunya di dalam laci.",
-      "Surat-menyurat bersejarah dapat mengungkap bagaimana keluarga biasa mengalami perubahan sosial yang hanya digambarkan secara singkat dalam catatan resmi."
+      "Surat-menyurat dari masa lampau dapat mengungkap bagaimana keluarga biasa mengalami perubahan sosial yang hanya digambarkan secara singkat dalam catatan resmi."
     ],
     "col": [
       "surat-menyurat dengan seseorang",
@@ -1457,7 +1456,7 @@
     "col": [
       "kebanggaan sebagai pencinta tanah air",
       "lagu-lagu patriotik",
-      "kewajiban membela tanah air"
+      "kewajiban terhadap tanah air"
     ],
     "tip": "Patriotic menekankan cinta tanah air dan tidak otomatis berarti memusuhi atau merendahkan negara lain."
   },

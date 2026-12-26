@@ -202,7 +202,7 @@
     "src": "f01d068cadd8",
     "senses": [
       "modular; terdiri atas bagian yang bisa digabung",
-      "golongan; sektoral"
+      "sektoral; bersifat golongan"
     ],
     "ex": [
       "Kami menata ulang sofa modular kami agar menghadap ke jendela.",
@@ -537,7 +537,7 @@
       "konsol gim",
       "panel kendali"
     ],
-    "tip": "Tekanan kata kerjanya di suku kedua, sedangkan kata bendanya di suku pertama: Inggris British /ˈkɒnsəʊl/."
+    "tip": "Tekanan kata kerjanya di suku kedua (/kənˈsəʊl/), sedangkan kata bendanya di suku pertama (/ˈkɒnsəʊl/). Keduanya pelafalan Britania."
   },
   "terminate": {
     "src": "06c84bbea734",
@@ -825,7 +825,7 @@
       "menghentikan operasi",
       "tidak ada lagi",
       "menghentikan produksi",
-      "berhenti berdagang"
+      "berhenti beroperasi (perusahaan)"
     ],
     "tip": "cease lebih formal daripada stop. Bisa diikuti verba-ing atau to + verba. Berbeda dengan stop to do, cease to do tetap berarti berhenti melakukan."
   },
@@ -940,7 +940,7 @@
     ],
     "col": [
       "tenaga kuda mesin",
-      "tenaga kuda rem",
+      "tenaga kuda efektif (diukur pada poros mesin)",
       "tenaga kuda besar"
     ],
     "tip": "horsepower tidak ditambah s, misalnya 100 horsepower, dan sering disingkat hp. Satuan ini mengukur daya, bukan kecepatan."
@@ -1030,7 +1030,7 @@
       "poros penggerak",
       "seberkas sinar matahari"
     ],
-    "tip": "Ruang luncur lift disebut lift shaft dalam ejaan Inggris dan elevator shaft dalam bahasa Inggris Amerika."
+    "tip": "Ruang luncur lift disebut lift shaft dalam bahasa Inggris Britania dan elevator shaft dalam bahasa Inggris Amerika."
   },
   "accordingly": {
     "src": "673dbbc7b2bc",
@@ -1111,7 +1111,7 @@
       "jatuh tempo"
     ],
     "ex": [
-      "Lena menunjukkan kedewasaan dengan tenang mengakui kesalahannya.",
+      "Lena menunjukkan kedewasaan dengan mengakui kesalahannya secara tenang.",
       "Sekolah dapat memupuk kematangan emosional dengan mendorong siswa menyelesaikan perselisihan secara santun dan mempertimbangkan sudut pandang yang berbeda."
     ],
     "col": [
@@ -1388,7 +1388,7 @@
       "Permintaan akan kayu dari sumber berkelanjutan dapat mendorong pemilik hutan menerapkan pengelolaan yang lebih bertanggung jawab."
     ],
     "col": [
-      "tempat penimbunan kayu",
+      "tempat penjualan kayu bangunan",
       "setumpuk kayu",
       "berjalan lamban dan berat"
     ],
@@ -1476,7 +1476,7 @@
       "wacana politik",
       "analisis wacana"
     ],
-    "tip": "Ragamnya formal. Dalam linguistik berarti 'wacana', bukan 'diskursus' dalam arti makalah atau karya tulis."
+    "tip": "Ragamnya formal. Dalam linguistik berarti 'wacana', misalnya discourse analysis 'analisis wacana'. Untuk menyebut topiknya, lazim diikuti on atau about."
   },
   "adjoin": {
     "src": "9f806b08905d",

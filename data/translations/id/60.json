@@ -303,7 +303,7 @@
   "bypass": {
     "src": "7f209a850c67",
     "senses": [
-      "memutari; melewati (tanpa melalui)",
+      "memutari; menghindari (tahap atau prosedur)",
       "jalan lingkar",
       "saluran pintas; operasi bypass"
     ],
@@ -313,7 +313,7 @@
     ],
     "col": [
       "memutari kota",
-      "melewati pemeriksaan keamanan tanpa diperiksa",
+      "menghindari pemeriksaan keamanan",
       "membangun jalan lingkar",
       "operasi bypass jantung"
     ],
@@ -322,15 +322,15 @@
   "multitude": {
     "src": "4b298ade6bcd",
     "senses": [
-      "banyak sekali; beragam",
+      "jumlah yang sangat banyak; banyak sekali",
       "kerumunan besar; khalayak"
     ],
     "ex": [
       "Banyak sekali burung berwarna-warni berkumpul di sekitar kolam.",
-      "Perencana kota harus mempertimbangkan beragam faktor saat merancang perumahan terjangkau bagi populasi yang terus bertambah."
+      "Perencana kota harus mempertimbangkan banyak sekali faktor saat merancang perumahan terjangkau bagi populasi yang terus bertambah."
     ],
     "col": [
-      "beragam faktor",
+      "banyak sekali faktor",
       "banyak sekali pilihan",
       "kerumunan yang sangat besar"
     ],
@@ -514,7 +514,7 @@
       "buruh tani; pekerja pertanian"
     ],
     "ex": [
-      "Seorang buruh tani mengangkut jerami segar ke dalam lumbung pagi ini.",
+      "Seorang buruh tani mengangkut rumput kering yang masih baru ke dalam lumbung pagi ini.",
       "Buruh tani musiman berperan penting dalam memanen tanaman di tempat yang sulit dijangkau mesin pertanian."
     ],
     "col": [
@@ -665,7 +665,7 @@
       "tanpa ampun; kejam"
     ],
     "ex": [
-      "Hujan yang tak kunjung reda membuat kami di dalam rumah sepanjang akhir pekan.",
+      "Hujan yang tak kunjung reda membuat kami terus berada di dalam rumah sepanjang akhir pekan.",
       "Tekanan tanpa henti untuk meraih nilai tinggi dapat mengikis kepercayaan diri siswa dan merusak kesehatan mental mereka."
     ],
     "col": [
@@ -707,7 +707,7 @@
       "situasi yang serupa",
       "proses yang serupa"
     ],
-    "tip": "Polanya be analogous to, bukan with. Kata ini menekankan kemiripan dalam hal tertentu sehingga keduanya bisa dibandingkan."
+    "tip": "Pola yang paling umum adalah be analogous to. Kata ini menekankan kemiripan dalam hal tertentu sehingga keduanya bisa dibandingkan."
   },
   "popularize": {
     "src": "ad28b52a74af",
@@ -813,7 +813,7 @@
     "src": "6f7faff62f81",
     "senses": [
       "pakan ternak",
-      "bahan; sasaran empuk (untuk dimanfaatkan)"
+      "bahan (untuk tujuan tertentu)"
     ],
     "ex": [
       "Kami menyimpan pakan ternak tambahan di lumbung sebelum musim dingin.",
@@ -880,7 +880,7 @@
   "habitual": {
     "src": "d1971d614faa",
     "senses": [
-      "yang menjadi kebiasaan; kebiasaan"
+      "yang sudah menjadi kebiasaan; rutin"
     ],
     "ex": [
       "Kebiasaannya terlambat membuat kita sering ketinggalan bus.",
@@ -977,7 +977,7 @@
       "untuk iseng atau bersenang-senang",
       "bersenang-senang"
     ],
-    "tip": "For a lark berarti 'sekadar iseng' dan bersifat informal, terutama dalam bahasa Inggris British."
+    "tip": "For a lark berarti 'sekadar iseng' dan bersifat informal, terutama dalam bahasa Inggris Britania."
   },
   "dual": {
     "src": "3647bafbd5f6",
@@ -1033,10 +1033,10 @@
   "obliging": {
     "src": "3296f38d053b",
     "senses": [
-      "suka menolong; ringan tangan"
+      "suka menolong; suka membantu"
     ],
     "ex": [
-      "Seorang tetangga yang baik hati menyirami tanaman kami selagi kami bepergian.",
+      "Seorang tetangga yang suka menolong menyirami tanaman kami selagi kami bepergian.",
       "Staf yang suka membantu dapat meningkatkan pengalaman pasien dengan menjawab pertanyaan secara sabar dan segera menanggapi permintaan yang wajar."
     ],
     "col": [
@@ -1101,7 +1101,7 @@
       "bersemangat; sungguh-sungguh; berapi-api"
     ],
     "ex": [
-      "Dia pendukung setia tim sepak bola daerah kita yang sangat bersemangat.",
+      "Dia pendukung yang sangat bersemangat bagi tim sepak bola daerah kita.",
       "Para pendukung gigih pelestarian satwa liar berpendapat bahwa perlindungan habitat alami harus diutamakan daripada pembangunan komersial."
     ],
     "col": [
@@ -1286,7 +1286,7 @@
     "src": "1a860d44a0ea",
     "senses": [
       "dataran tinggi",
-      "dataran tinggi (bersifat atau terkait)"
+      "terkait dataran tinggi; di dataran tinggi"
     ],
     "ex": [
       "Kami menjelajahi dataran tinggi dengan berjalan kaki selama liburan.",
@@ -1497,7 +1497,7 @@
     ],
     "col": [
       "lubang hidung tersumbat",
-      "lubang hidung yang kembang kempis atau melebar"
+      "lubang hidung yang melebar"
     ],
     "tip": "Nostril dapat dihitung; untuk kedua lubang hidung gunakan bentuk jamak nostrils."
   },
@@ -1576,7 +1576,7 @@
       "keengganan; keseganan"
     ],
     "ex": [
-      "Dengan sangat enggan, Leo mengembalikan mainan kesayangan itu.",
+      "Dengan sangat enggan, Leo mengembalikan mainan kesayangannya.",
       "Sebagian penglaju enggan menggunakan transportasi umum karena layanannya jarang dan tidak dapat diandalkan."
     ],
     "col": [
@@ -1606,7 +1606,7 @@
   "imperial": {
     "src": "ca0dab26099b",
     "senses": [
-      "kekaisaran; kerajaan (imperium)",
+      "berkaitan dengan kekaisaran; bersifat kekaisaran",
       "imperial (sistem satuan inci, pon, dan galon)"
     ],
     "ex": [
@@ -1645,7 +1645,7 @@
     ],
     "ex": [
       "Pelabuhan yang ramai itu membawa kemakmuran bagi kota kami.",
-      "Investasi dalam pendidikan dapat menopang kemakmuran jangka panjang dengan membekali pekerja keterampilan yang dibutuhkan dalam ekonomi yang terus berubah."
+      "Investasi dalam pendidikan dapat menopang kemakmuran jangka panjang karena membekali pekerja dengan keterampilan yang dibutuhkan dalam ekonomi yang terus berubah."
     ],
     "col": [
       "kemakmuran ekonomi",

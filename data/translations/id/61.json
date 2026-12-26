@@ -249,7 +249,7 @@
       "menguatkan diri sambil mengatupkan gigi",
       "menaburkan pasir kasar di jalan",
       "menunjukkan kegigihan",
-      "keberanian dan tekad"
+      "kegigihan dan tekad"
     ],
     "tip": "Sebagai kata benda, grit tidak dapat dihitung. Ungkapan grit your teeth berarti 'menguatkan diri menghadapi kesulitan'."
   },
@@ -511,7 +511,7 @@
     ],
     "ex": [
       "Kami menunggu di luar ruang sidang selagi dewan rapat.",
-      "Majelis tinggi parlemen meninjau rancangan undang-undang sebelum dapat memperoleh persetujuan akhir."
+      "Majelis tinggi parlemen meninjau rancangan undang-undang sebelum rancangan tersebut dapat memperoleh persetujuan akhir."
     ],
     "col": [
       "ruang sidang dewan",
@@ -697,7 +697,7 @@
     "senses": [
       "mengatur sebelumnya",
       "sudah diatur sebelumnya",
-      "pengaturan bawaan; prasetel"
+      "pengaturan tersimpan; prasetel"
     ],
     "ex": [
       "Aku mengatur pengatur waktu oven dulu sebelum menyiapkan sayuran.",
@@ -1384,11 +1384,11 @@
   "imminent": {
     "src": "96d665c894f6",
     "senses": [
-      "segera terjadi; sudah di ambang mata"
+      "segera terjadi; sudah di depan mata"
     ],
     "ex": [
       "Awan gelap itu membuat hujan deras tampaknya akan segera turun.",
-      "Masyarakat pesisir memerlukan sistem peringatan yang andal ketika banjir parah sudah di ambang mata agar warga punya cukup waktu untuk mengungsi."
+      "Masyarakat pesisir memerlukan sistem peringatan yang andal ketika banjir parah sudah di depan mata agar warga punya cukup waktu untuk mengungsi."
     ],
     "col": [
       "bahaya yang sudah di depan mata",
@@ -1564,7 +1564,7 @@
       "korban pembantaian",
       "memperingati peristiwa pembantaian"
     ],
-    "tip": "Berarti pembunuhan banyak orang secara sengaja. Nuansanya sangat berat, jadi jangan dipakai untuk peristiwa dengan korban biasa."
+    "tip": "Berarti pembunuhan banyak orang secara sengaja. Nuansanya sangat berat, jadi jangan dipakai untuk kecelakaan atau bencana yang menelan korban."
   },
   "herald": {
     "src": "654adc99777e",
