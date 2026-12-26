@@ -1,5 +1,5 @@
 /**
- * Search the atlas by English spelling or Chinese gloss.
+ * Search the atlas by English spelling, Chinese gloss, or Indonesian meaning.
  *
  * The index row only has room for the headword's first meaning, so a Chinese
  * query for 缠绕 used to miss `wind` (n. 风 / v. 缠绕 / v. 蜿蜒). Every row now
@@ -7,11 +7,18 @@
  * all of them and prefers the earliest, tightest gloss that fits.
  */
 import type { Atlas, WordRef } from "../atlas/types";
+import { getLang } from "./i18n";
+import { stripPos } from "./pos";
 
 const HAN = /[\u4e00-\u9fff]/;
 
 /** True when the query should be matched against Chinese glosses. */
 export const isChinese = (q: string) => HAN.test(q);
+
+const PARENS = /\([^)]*\)|（[^）]*）/g;
+
+const normalizeSpaces = (s: string) => s.trim().replace(/\s+/g, " ");
+const normalizeQuery = (raw: string) => normalizeSpaces(raw).toLowerCase();
 
 /** Every gloss on a row — first sense (what the grid shows) included. */
 export function sensesOf(w: WordRef): string[] {
@@ -19,29 +26,140 @@ export function sensesOf(w: WordRef): string[] {
   return list.filter(Boolean);
 }
 
-/** `n. 风` → `风`, so an exact meaning still counts as exact. */
-const bare = (sense: string) => sense.replace(/^[a-z]+\.\s*/i, "");
+const isWordChar = (code: number) =>
+  (code >= 97 && code <= 122) ||
+  (code >= 48 && code <= 57) ||
+  (code >= 0x00c0 && code <= 0x024f);
+
+interface PreparedSense {
+  raw: string;
+  text: string;
+  equivalents: string[];
+}
+
+interface PreparedRow {
+  ref: WordRef;
+  wordLower: string;
+  senses: PreparedSense[] | null;
+}
+
+const preparedAtlasCache = new WeakMap<Atlas, PreparedRow[]>();
+
+function prepareSenses(w: WordRef): PreparedSense[] | null {
+  if (w.translated === false) return null;
+  const list = sensesOf(w);
+  const out: PreparedSense[] = [];
+  for (const raw of list) {
+    const text = normalizeSpaces(stripPos(raw).toLowerCase());
+    if (!text) continue;
+    const equivalents = text
+      .replace(PARENS, "")
+      .split(/[;；]/)
+      .map(normalizeSpaces)
+      .filter(Boolean);
+    out.push({ raw, text, equivalents });
+  }
+  return out;
+}
+
+function getPrepared(atlas: Atlas): PreparedRow[] {
+  let rows = preparedAtlasCache.get(atlas);
+  if (!rows) {
+    rows = atlas.words.map((ref) => ({
+      ref,
+      wordLower: ref.word.toLowerCase(),
+      senses: prepareSenses(ref),
+    }));
+    preparedAtlasCache.set(atlas, rows);
+  }
+  return rows;
+}
+
+function matchHeadword(wordLower: string, q: string): number {
+  if (wordLower === q) return 6000;
+  if (wordLower.startsWith(q)) return 4000 - Math.min(200, wordLower.length);
+  const at = wordLower.indexOf(q);
+  if (at >= 0) return 2000 - Math.min(100, at) - Math.min(100, wordLower.length);
+  return 0;
+}
+
+function matchPreparedSenses(senses: PreparedSense[], q: string): { sense: string; score: number } | null {
+  let best: { sense: string; score: number } | null = null;
+  for (let i = 0; i < senses.length; i++) {
+    const s = senses[i];
+    const penalty = Math.min(200, i * 30) + Math.min(100, s.text.length * 0.5);
+    let score = 0;
+    if (s.equivalents.includes(q)) {
+      score = 5000 - penalty;
+    } else {
+      let isWholeWord = false;
+      let isWordStart = false;
+      let pos = 0;
+      const limit = s.text.length - q.length;
+      while (pos <= limit) {
+        const at = s.text.indexOf(q, pos);
+        if (at < 0) break;
+        const leftOk = at === 0 || !isWordChar(s.text.charCodeAt(at - 1));
+        if (leftOk) {
+          isWordStart = true;
+          const end = at + q.length;
+          const rightOk = end === s.text.length || !isWordChar(s.text.charCodeAt(end));
+          if (rightOk) {
+            isWholeWord = true;
+            break;
+          }
+        }
+        pos = at + 1;
+      }
+      if (isWholeWord) score = 3000 - penalty;
+      else if (isWordStart) score = 2000 - penalty;
+    }
+    if (score > 0 && (!best || score > best.score)) {
+      best = { sense: s.raw, score };
+    }
+  }
+  return best;
+}
 
 /**
- * The best gloss on a row for a Chinese query, with its score.
+ * The best gloss on a row for a Chinese or Indonesian query, with its score.
  *
  * Scoring favours, in order: an exact gloss, a gloss that starts with the
  * query, an early match inside a gloss; then earlier senses and shorter
  * glosses, so `风` puts `wind` above a word that merely mentions 风 in a long
  * third sense.
  */
-export function matchSense(w: WordRef, q: string): { sense: string; score: number } | null {
-  let best: { sense: string; score: number } | null = null;
-  sensesOf(w).forEach((sense, i) => {
-    const zh = bare(sense);
-    const at = zh.indexOf(q);
-    if (at < 0) return;
-    let score = zh === q ? 900 : at === 0 ? 700 : 450 - Math.min(100, at);
-    score -= i * 30;
-    score -= Math.min(60, zh.length * 0.8);
-    if (!best || score > best.score) best = { sense, score };
-  });
-  return best;
+export function matchSense(w: WordRef, raw: string): { sense: string; score: number } | null {
+  const q = normalizeQuery(raw);
+  if (!q) return null;
+  if (isChinese(q)) {
+    let best: { sense: string; score: number } | null = null;
+    sensesOf(w).forEach((sense, i) => {
+      const zh = stripPos(sense);
+      const at = zh.indexOf(q);
+      if (at < 0) return;
+      let score = zh === q ? 900 : at === 0 ? 700 : 450 - Math.min(100, at);
+      score -= i * 30;
+      score -= Math.min(60, zh.length * 0.8);
+      if (!best || score > best.score) best = { sense, score };
+    });
+    return best;
+  }
+  if (getLang() === "zh") return null;
+  const senses = prepareSenses(w);
+  return senses ? matchPreparedSenses(senses, q) : null;
+}
+
+/** The gloss to display next to a search result: matched sense if meaning matched, else first sense. */
+export function matchedGloss(w: WordRef, raw: string): string {
+  const q = normalizeQuery(raw);
+  if (!q) return w.zh;
+  if (isChinese(q)) return matchSense(w, q)?.sense ?? w.zh;
+  if (getLang() === "zh") return w.zh;
+  const hwScore = matchHeadword(w.word.toLowerCase(), q);
+  const meaning = matchSense(w, q);
+  if (meaning && meaning.score > hwScore) return meaning.sense;
+  return w.zh;
 }
 
 let row0 = new Uint16Array(64);
@@ -118,36 +236,44 @@ export function damerauLevenshtein(a: string, b: string, maxDist: number): numbe
 }
 
 export function searchAtlas(atlas: Atlas, raw: string, limit = 40): WordRef[] {
-  const q = raw.trim().toLowerCase();
+  const q = normalizeQuery(raw);
   if (!q) return [];
   const zh = isChinese(q);
   const hits: [number, WordRef][] = [];
-  for (const w of atlas.words) {
-    let score = 0;
-    if (zh) {
-      score = matchSense(w, q)?.score ?? 0;
-    } else {
-      const word = w.word.toLowerCase();
-      if (word === q) score = 1000;
-      else if (word.startsWith(q)) score = 500 - word.length;
-      else if (word.includes(q)) score = 200 - word.indexOf(q) - word.length;
-    }
-    if (score > 0) hits.push([score, w]);
-  }
-  if (!zh && q.length >= 3 && hits.length < 5) {
-    const maxDist = q.length <= 5 ? 1 : 2;
-    const seen = hits.length > 0 ? new Set(hits.map((h) => h[1].id)) : null;
+
+  if (zh) {
     for (const w of atlas.words) {
-      const lenDiff = Math.abs(w.word.length - q.length);
-      if (lenDiff > maxDist || seen?.has(w.id)) continue;
-      const word = w.word.toLowerCase();
-      const dist = damerauLevenshtein(q, word, maxDist);
-      if (dist <= maxDist) {
-        const score = 120 - dist * 40 - lenDiff;
-        if (score > 0) hits.push([score, w]);
+      const score = matchSense(w, q)?.score ?? 0;
+      if (score > 0) hits.push([score, w]);
+    }
+  } else {
+    const searchMeanings = getLang() !== "zh";
+    const rows = getPrepared(atlas);
+    for (let i = 0; i < rows.length; i++) {
+      const row = rows[i];
+      let score = matchHeadword(row.wordLower, q);
+      if (searchMeanings && row.senses) {
+        const mScore = matchPreparedSenses(row.senses, q)?.score ?? 0;
+        if (mScore > score) score = mScore;
+      }
+      if (score > 0) hits.push([score, row.ref]);
+    }
+    if (q.length >= 3 && hits.length < 5) {
+      const maxDist = q.length <= 5 ? 1 : 2;
+      const seen = hits.length > 0 ? new Set(hits.map((h) => h[1].id)) : null;
+      for (let i = 0; i < rows.length; i++) {
+        const row = rows[i];
+        const lenDiff = Math.abs(row.wordLower.length - q.length);
+        if (lenDiff > maxDist || seen?.has(row.ref.id)) continue;
+        const dist = damerauLevenshtein(q, row.wordLower, maxDist);
+        if (dist <= maxDist) {
+          const score = 120 - dist * 40 - lenDiff;
+          if (score > 0) hits.push([score, row.ref]);
+        }
       }
     }
   }
+
   hits.sort((a, b) => b[0] - a[0] || a[1].order - b[1].order);
   return hits.slice(0, limit).map((h) => h[1]);
 }

@@ -1,5 +1,6 @@
 import type { Atlas, WordRef } from "../atlas/types";
 import { MEDIA } from "../atlas/types";
+import { posOf, stripPos } from "../lib/pos";
 import { hashSeed, normalize, shuffle } from "../lib/text";
 import { isMastered, review, Rating, type Grade } from "./srs";
 import { bumpDay, dayKey, REVLOG_MAX, store, type ActiveSession, type Progress, type QuizKind, type Settings, type Step } from "./store";
@@ -53,43 +54,116 @@ function quizKind(ref: WordRef, p: Progress, s: Settings, salt: number): QuizKin
   return roll < 50 ? "listen" : hasImg ? "picture" : "meaning";
 }
 
-/** Distinct meaning segments of a zh gloss (senses and sub-meanings), with pos tags stripped. */
-function senses(zh: string): Set<string> {
-  return new Set(zh.split(/[｜|；;，,]/).map((s) => normalize(s.trim().replace(/^[a-z.]+\s*/, ""))).filter(Boolean));
+const HAN_RE = /[\u3400-\u9fff]/;
+
+const SENSE_CACHE = new WeakMap<WordRef, Set<string>>();
+
+/** Distinct meaning segments of a word (senses and sub-meanings), with known pos tags stripped at sense start. */
+function senses(ref: WordRef): Set<string> {
+  const cached = SENSE_CACHE.get(ref);
+  if (cached) return cached;
+  const out = new Set<string>();
+  const raw = ref.more ? `${ref.zh}|${ref.more}` : ref.zh;
+  if (raw.trim()) {
+    for (const part of raw.split(/[｜|]/)) {
+      const body = stripPos(part);
+      if (!body) continue;
+      if (ref.translated === false) {
+        const norm = normalize(body);
+        if (norm) out.add(norm);
+        continue;
+      }
+      if (HAN_RE.test(body)) {
+        for (const seg of body.split(/[；;，,]/)) {
+          const norm = normalize(seg);
+          if (norm) out.add(norm);
+        }
+        continue;
+      }
+      for (const seg of body.replace(/\([^)]*\)/g, "").split(";")) {
+        const norm = normalize(seg);
+        if (norm) out.add(norm);
+      }
+    }
+  }
+  SENSE_CACHE.set(ref, out);
+  return out;
+}
+
+const isTranslated = (ref: WordRef) => ref.translated !== false;
+
+function sharesAny(a: Set<string>, b: Set<string>): boolean {
+  for (const s of a) if (b.has(s)) return true;
+  return false;
 }
 
 /** Distractors that look plausible: same level, similar spelling or length, different meaning. */
 export function distractors(atlas: Atlas, ref: WordRef, kind: QuizKind, seed: number) {
+  if (kind === "meaning" && !ref.zh.trim()) return [ref.id];
   const target = normalize(ref.word);
-  const refSenses = senses(ref.zh);
-  const scored: [number, WordRef][] = [];
+  const refSenses = senses(ref);
+  const refTranslated = isTranslated(ref);
+  const refPos = kind === "meaning" ? posOf(ref.zh) : "";
   const pool = atlas.words;
-  const start = Math.max(0, ref.order - 400);
-  for (let i = start; i < Math.min(pool.length, ref.order + 400); i++) {
-    const w = pool[i];
-    if (w.id === ref.id || normalize(w.word) === target) continue;
-    if ([...senses(w.zh)].some((s) => refSenses.has(s))) continue; // shares a meaning with the answer
-    let score = hashSeed(w.id + seed) % 100;
-    if (kind === "listen" || kind === "picture") {
-      if (w.word[0]?.toLowerCase() === target[0]) score += 120;
-      score += Math.max(0, 60 - Math.abs(w.word.length - target.length) * 20);
-    } else {
-      if (w.cefr === ref.cefr) score += 40;
-      if (w.zh.split(" ")[0] === ref.zh.split(" ")[0]) score += 60; // same part of speech
-    }
-    scored.push([score, w]);
-  }
-  scored.sort((a, b) => b[0] - a[0]);
   const seen = new Set<string>();
   const picks: string[] = [];
-  for (const [, w] of scored) {
-    const keys = kind === "meaning" ? [...senses(w.zh)] : [normalize(w.word)];
-    if (keys.some((k) => seen.has(k))) continue;
-    keys.forEach((k) => seen.add(k));
-    picks.push(w.id);
-    if (picks.length === 3) break;
+
+  const collect = (from: number, to: number) => {
+    const scored: [number, WordRef, Set<string>][] = [];
+    for (let i = from; i < to; i++) {
+      const w = pool[i];
+      if (w.id === ref.id || normalize(w.word) === target) continue;
+      if (kind === "meaning") {
+        if (isTranslated(w) !== refTranslated || !w.zh.trim()) continue;
+      }
+      const wSenses = senses(w);
+      if (kind === "meaning" && wSenses.size === 0) continue;
+      if (sharesAny(wSenses, refSenses)) continue; // shares a meaning with the answer
+      let score = hashSeed(w.id + seed) % 100;
+      if (kind === "listen" || kind === "picture") {
+        if (w.word[0]?.toLowerCase() === target[0]) score += 120;
+        score += Math.max(0, 60 - Math.abs(w.word.length - target.length) * 20);
+      } else {
+        if (w.cefr === ref.cefr) score += 40;
+        if (refPos && posOf(w.zh) === refPos) score += 60; // same part of speech
+      }
+      scored.push([score, w, wSenses]);
+    }
+    scored.sort((a, b) => b[0] - a[0]);
+    for (const [, w, wSenses] of scored) {
+      if (picks.length === 3) break;
+      const keys = kind === "meaning" ? [...wSenses] : [normalize(w.word)];
+      if (keys.some((k) => seen.has(k))) continue;
+      keys.forEach((k) => seen.add(k));
+      picks.push(w.id);
+    }
+  };
+
+  const start = Math.max(0, Math.min(pool.length, ref.order - 400));
+  const end = Math.max(start, Math.min(pool.length, ref.order + 400));
+  collect(start, end);
+  if (picks.length < 3 && (start > 0 || end < pool.length)) {
+    if (start > 0) collect(0, start);
+    if (picks.length < 3 && end < pool.length) collect(end, pool.length);
   }
   return shuffle([ref.id, ...picks], seed);
+}
+
+function fallbackKind(ref: WordRef): QuizKind {
+  return ref.media & MEDIA.img ? "picture" : "listen";
+}
+
+function makeQuiz(atlas: Atlas, ref: WordRef, preferred: QuizKind, seed: number): { kind: QuizKind; options?: string[] } {
+  if (preferred === "spell") return { kind: "spell" };
+  if (preferred === "meaning") {
+    if (ref.zh.trim()) {
+      const options = distractors(atlas, ref, "meaning", seed);
+      if (options.length === 4) return { kind: "meaning", options };
+    }
+    const kind = fallbackKind(ref);
+    return { kind, options: distractors(atlas, ref, kind, seed) };
+  }
+  return { kind: preferred, options: distractors(atlas, ref, preferred, seed) };
 }
 
 export function buildSession(
@@ -106,8 +180,8 @@ export function buildSession(
   const steps: Step[] = [];
   const quiz = (id: string, salt: number): Step => {
     const ref = atlas.byId.get(id)!;
-    const kind = quizKind(ref, p, s, seed + salt);
-    return { id, kind, options: kind === "spell" ? undefined : distractors(atlas, ref, kind, seed + salt) };
+    const preferred = quizKind(ref, p, s, seed + salt);
+    return { id, ...makeQuiz(atlas, ref, preferred, seed + salt) };
   };
   // Reviews first while attention is fresh, then new words in small groups:
   // meet five, then recall those five in a different order.
@@ -118,6 +192,24 @@ export function buildSession(
     shuffle(group, seed + g).forEach((id, i) => steps.push(quiz(id, 1000 + g + i)));
   }
   return { id: `s${seed}`, started: seed, steps, index: 0, graded: {}, newIds, reviewIds };
+}
+
+function quizStep(id: string, q: { kind: QuizKind; options?: string[] }, retry?: boolean): Step {
+  return retry ? { id, ...q, retry: true } : { id, ...q };
+}
+
+function validMeaningOptions(atlas: Atlas, ref: WordRef, options?: string[]): boolean {
+  if (!options || options.length !== 4 || !options.includes(ref.id) || !ref.zh.trim()) return false;
+  const refTranslated = isTranslated(ref);
+  const seenSenses: Set<string>[] = [];
+  for (const id of options) {
+    const w = atlas.byId.get(id);
+    if (!w || isTranslated(w) !== refTranslated || !w.zh.trim()) return false;
+    const ws = senses(w);
+    if (ws.size === 0 || seenSenses.some((prev) => sharesAny(prev, ws))) return false;
+    seenSenses.push(ws);
+  }
+  return true;
 }
 
 /**
@@ -135,23 +227,33 @@ export function applySpellSetting(atlas: Atlas, p: Progress, s: Settings): Progr
     if (!ref) return step;
     changed = true;
     const seed = sess.started + i + 7919;
-    const kind = quizKind(ref, p, { ...s, spell: false }, seed);
-    return step.retry
-      ? { id: step.id, kind, retry: true, options: distractors(atlas, ref, kind, seed) }
-      : { id: step.id, kind, options: distractors(atlas, ref, kind, seed) };
+    const preferred = quizKind(ref, p, { ...s, spell: false }, seed);
+    const q = makeQuiz(atlas, ref, preferred, seed);
+    return quizStep(step.id, q, step.retry);
   });
   return changed ? { ...p, session: { ...sess, steps } } : p;
 }
 
 /**
  * Drop steps referencing words removed from the atlas and keep session indices valid.
+ * Rebuilds unanswered meaning steps whose options became invalid (e.g. after a language switch).
  * Returns null when no valid steps remain.
  */
 export function sanitizeSession(atlas: Atlas, sess: ActiveSession): ActiveSession | null {
   if (!sess.steps.length) return null;
   const origIndex = Math.max(0, Math.min(sess.index, sess.steps.length));
+  const unansweredFrom = sess.pending ? origIndex + 1 : origIndex;
+  const needsRebuild = (step: Step, i: number) => {
+    if (step.kind === "intro") return false;
+    if (step.options?.some((id) => !atlas.byId.has(id))) return true;
+    if (i >= unansweredFrom && step.kind === "meaning") {
+      const ref = atlas.byId.get(step.id);
+      if (ref && !validMeaningOptions(atlas, ref, step.options)) return true;
+    }
+    return false;
+  };
   const hasInvalidStep = sess.steps.some((step) => !atlas.byId.has(step.id));
-  const hasInvalidOption = sess.steps.some((step) => step.kind !== "intro" && step.options?.some((id) => !atlas.byId.has(id)));
+  const hasInvalidOption = sess.steps.some(needsRebuild);
   if (!hasInvalidStep && !hasInvalidOption) {
     return origIndex === sess.index ? sess : { ...sess, index: origIndex };
   }
@@ -164,8 +266,9 @@ export function sanitizeSession(atlas: Atlas, sess: ActiveSession): ActiveSessio
     const ref = atlas.byId.get(step.id);
     if (!ref) continue;
     if (i < origIndex) index++;
-    if (step.kind !== "intro" && step.options && step.options.some((id) => !atlas.byId.has(id))) {
-      steps.push({ ...step, options: distractors(atlas, ref, step.kind, sess.started + i) });
+    if (step.kind !== "intro" && needsRebuild(step, i)) {
+      const q = makeQuiz(atlas, ref, step.kind, sess.started + i);
+      steps.push(quizStep(step.id, q, step.retry));
     } else {
       steps.push(step);
     }
@@ -215,9 +318,10 @@ export function answer(atlas: Atlas, step: Step & { kind: QuizKind }, correct: b
       const retries = steps.filter((x) => x.id === step.id && "retry" in x && x.retry).length;
       if (retries < 2) {
         const ref = atlas.byId.get(step.id)!;
-        const kind: QuizKind = step.kind === "meaning" ? (ref.media & MEDIA.img ? "picture" : "listen") : "meaning";
+        const preferred: QuizKind = step.kind === "meaning" ? fallbackKind(ref) : "meaning";
+        const q = makeQuiz(atlas, ref, preferred, Date.now());
         const at = Math.min(steps.length, sess.index + 4);
-        steps.splice(at, 0, { id: step.id, kind, retry: true, options: distractors(atlas, ref, kind, Date.now()) });
+        steps.splice(at, 0, { id: step.id, ...q, retry: true });
         next = { ...next, session: { ...next.session!, steps } };
       }
     }

@@ -11,6 +11,7 @@ import {
 import { createPortal } from "react-dom";
 import { useAtlas } from "../atlas/context";
 import type { Atlas, WordRef } from "../atlas/types";
+import { t } from "../lib/i18n";
 import { openWord } from "../lib/router";
 import { BASE_FORM, splitHighlight } from "../lib/text";
 import { useStore } from "../store/store";
@@ -240,7 +241,7 @@ function WordLookupPopover({
       ref={popRef}
       className="lookup-pop"
       role="dialog"
-      aria-label={`${refw.word} 速查`}
+      aria-label={t("{word} 速查", { word: refw.word })}
       style={
         pos
           ? { top: pos.top, left: pos.left }
@@ -256,8 +257,8 @@ function WordLookupPopover({
           type="button"
           className="lookup-pop-close"
           onClick={onClose}
-          aria-label="关闭速查"
-          title="关闭"
+          aria-label={t("关闭速查")}
+          title={t("关闭")}
         >
           <X size={15} />
         </button>
@@ -271,7 +272,7 @@ function WordLookupPopover({
           size="sm"
         />
       </div>
-      <p className="lookup-pop-zh">{refw.zh}</p>
+      {refw.zh && <p className="lookup-pop-zh">{refw.zh}</p>}
       <div className="lookup-pop-foot">
         <button
           type="button"
@@ -281,7 +282,7 @@ function WordLookupPopover({
             openWord(refw.id);
           }}
         >
-          打开完整词卡 →
+          {t("打开完整词卡 →")}
         </button>
       </div>
     </div>

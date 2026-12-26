@@ -1,3 +1,5 @@
+import { t } from "./i18n";
+
 /**
  * Sound design: short UI cues and looping ambience, played through Web Audio so
  * loops are gapless and the ambience can duck under pronunciations.
@@ -6,13 +8,13 @@ const BASE = `${import.meta.env.BASE_URL}sfx/`;
 
 export type Cue = "correct" | "wrong" | "flip" | "page" | "complete" | "streak" | "start" | "tap" | "key" | "twinkle" | "fly" | "ignite";
 export const AMBIENCE = [
-  { id: "stars", label: "星空音乐" },
-  { id: "rain", label: "雨天图书馆" },
-  { id: "sea", label: "清晨海岸" },
-  { id: "forest", label: "林间早晨" },
-  { id: "fire", label: "夜晚壁炉" },
-  { id: "voyage", label: "远航船舱" },
-  { id: "cafe", label: "安静咖啡馆" },
+  { id: "stars", label: t("星空音乐") },
+  { id: "rain", label: t("雨天图书馆") },
+  { id: "sea", label: t("清晨海岸") },
+  { id: "forest", label: t("林间早晨") },
+  { id: "fire", label: t("夜晚壁炉") },
+  { id: "voyage", label: t("远航船舱") },
+  { id: "cafe", label: t("安静咖啡馆") },
 ] as const;
 export type AmbienceId = (typeof AMBIENCE)[number]["id"];
 

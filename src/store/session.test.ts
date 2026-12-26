@@ -3,18 +3,20 @@ import { test } from "node:test";
 import type { Atlas, WordRef } from "../atlas/types";
 import { answer, applySpellSetting, buildSession, distractors, dueIds, nextNew, sanitizeSession, todayPlan } from "./session";
 import { Rating, type CardState, type Grade } from "./srs";
-import { defaultSettings, emptyProgress, REVLOG_MAX, store, type ActiveSession, type Progress } from "./store";
+import { defaultSettings, emptyProgress, REVLOG_MAX, store, type ActiveSession, type Progress, type Step } from "./store";
 
 let n = 0;
-const w = (word: string, zh: string, media = 0): WordRef => ({
+const w = (word: string, zh: string, media = 0, extra?: Partial<Pick<WordRef, "more" | "translated" | "cefr">>): WordRef => ({
   id: `w${++n}`,
   word,
   zh,
   ipa: "",
-  cefr: 2,
+  cefr: extra?.cefr ?? 2,
   topic: 0,
   media,
   order: n,
+  ...(extra?.more !== undefined ? { more: extra.more } : {}),
+  ...(extra?.translated !== undefined ? { translated: extra.translated } : {}),
 });
 
 const atlasOf = (words: WordRef[]) =>
@@ -317,5 +319,242 @@ test("answer records first-attempt grades into revlog, skips retries, and caps a
   assert.equal(capped[0].id, "old1", "oldest entry evicted when cap exceeded");
   assert.equal(capped[REVLOG_MAX - 1].id, c.id);
   assert.equal(capped[REVLOG_MAX - 1].g, Rating.Easy);
+});
+
+test("Indonesian multi-word meaning 'rumah sakit' stays whole and does not collide with 'sakit'", () => {
+  const clinic = w("clinic", "n. klinik; rumah sakit", 0, { translated: true });
+  const sick = w("sick", "n. sakit", 0, { translated: true });
+  const school = w("school", "n. sekolah", 0, { translated: true });
+  const market = w("market", "n. pasar", 0, { translated: true });
+  const atlas = atlasOf([clinic, sick, school, market]);
+  const options = distractors(atlas, clinic, "meaning", 1);
+  assert.equal(options.length, 4, "all 3 distinct Indonesian words should be eligible distractors");
+  assert.ok(options.includes(sick.id), "'rumah sakit' must not strip 'rumah' and collide with 'sakit'");
+});
+
+test("Indonesian single-word meanings are kept and still detect duplicates", () => {
+  const chair = w("chair", "n. kursi", 0, { translated: true });
+  const seat = w("seat", "kursi", 0, { translated: true });
+  const table = w("table", "n. meja", 0, { translated: true });
+  const lamp = w("lamp", "n. lampu", 0, { translated: true });
+  const atlas = atlasOf([chair, seat, table, lamp]);
+  const options = distractors(atlas, chair, "meaning", 1);
+  assert.ok(!options.includes(seat.id), "single-word meaning 'kursi' without POS must not be stripped to empty");
+});
+
+test("Indonesian shared second equivalent after semicolon excludes distractor, while comma does not split", () => {
+  const car = w("car", "n. mobil; kendaraan", 0, { translated: true });
+  const vehicle = w("vehicle", "n. kendaraan", 0, { translated: true });
+  const quick = w("quick", "adj. cepat, tangkas", 0, { translated: true });
+  const agile = w("agile", "adj. tangkas", 0, { translated: true });
+  const atlas = atlasOf([car, vehicle, quick, agile]);
+  const carOpts = distractors(atlas, car, "meaning", 1);
+  assert.ok(!carOpts.includes(vehicle.id), "shared second equivalent 'kendaraan' must exclude vehicle");
+
+  const quickOpts = distractors(atlas, quick, "meaning", 1);
+  assert.ok(quickOpts.includes(agile.id), "comma inside Indonesian meaning must not split equivalents");
+});
+
+test("Indonesian text in parentheses is ignored when comparing meanings", () => {
+  const bank = w("bank", "n. bank (lembaga keuangan); tepi sungai", 0, { translated: true });
+  const vault = w("vault", "n. bank", 0, { translated: true });
+  const river = w("river", "n. sungai", 0, { translated: true });
+  const bridge = w("bridge", "n. jembatan", 0, { translated: true });
+  const atlas = atlasOf([bank, vault, river, bridge]);
+  const options = distractors(atlas, bank, "meaning", 1);
+  assert.ok(!options.includes(vault.id), "parenthetical note '(lembaga keuangan)' must be ignored when comparing");
+});
+
+test("untranslated English definitions are treated as one segment per sense without splitting on semicolon or comma", () => {
+  const hospital = w("hospital", "n. a large building; a place for treatment, esp. surgery", 0, { translated: false });
+  const building = w("building", "n. a large building", 0, { translated: false });
+  const school = w("school", "n. a place where children are educated", 0, { translated: false });
+  const park = w("park", "n. an area of public land", 0, { translated: false });
+  const atlas = atlasOf([hospital, building, school, park]);
+  const options = distractors(atlas, hospital, "meaning", 1);
+  assert.equal(options.length, 4);
+  assert.ok(options.includes(building.id), "untranslated English definition must not split on ';'");
+});
+
+test("shared second sense in WordRef.more excludes distractor in either direction", () => {
+  const spring = w("spring", "n. musim semi; pegas", 0, { more: "n. mata air", translated: true });
+  const fountain = w("fountain", "n. air mancur", 0, { more: "n. mata air", translated: true });
+  const well = w("well", "n. sumur", 0, { more: "n. musim semi", translated: true });
+  const autumn = w("autumn", "n. musim gugur", 0, { translated: true });
+  const winter = w("winter", "n. musim dingin", 0, { translated: true });
+  const atlas = atlasOf([spring, fountain, well, autumn, winter]);
+  const options = distractors(atlas, spring, "meaning", 1);
+  assert.ok(!options.includes(fountain.id), "fountain shares 'mata air' via more with spring.more");
+  assert.ok(!options.includes(well.id), "well shares 'musim semi' via more with spring.zh");
+  assert.ok(options.includes(autumn.id));
+  assert.ok(options.includes(winter.id));
+});
+
+test("mixed translated/untranslated pool only picks same translated state and never empty text for meaning quizzes", () => {
+  const tr1 = w("library", "n. perpustakaan", 0, { translated: true });
+  const tr2 = w("hospital", "n. rumah sakit", 0, { translated: true });
+  const tr3 = w("market", "n. pasar", 0, { translated: true });
+  const tr4 = w("school", "n. sekolah", 0, { translated: true });
+  const trEmpty = w("ghost", "", 0, { translated: true });
+  const en1 = w("bridge", "n. a structure built over a river", 0, { translated: false });
+  const en2 = w("tunnel", "n. an underground passage", 0, { translated: false });
+  const en3 = w("tower", "n. a tall narrow building", 0, { translated: false });
+  const en4 = w("castle", "n. a large strong building", 0, { translated: false });
+  const enEmpty = w("void", "   ", 0, { translated: false });
+  const atlas = atlasOf([tr1, tr2, tr3, tr4, trEmpty, en1, en2, en3, en4, enEmpty]);
+
+  const trOpts = distractors(atlas, tr1, "meaning", 1);
+  assert.equal(trOpts.length, 4);
+  for (const id of trOpts) {
+    const item = atlas.byId.get(id)!;
+    assert.equal(item.translated, true, "translated meaning quiz must only include translated options");
+    assert.ok(item.zh.trim().length > 0, "meaning options must never be empty");
+  }
+
+  const enOpts = distractors(atlas, en1, "meaning", 1);
+  assert.equal(enOpts.length, 4);
+  for (const id of enOpts) {
+    const item = atlas.byId.get(id)!;
+    assert.equal(item.translated, false, "untranslated meaning quiz must only include untranslated options");
+    assert.ok(item.zh.trim().length > 0, "meaning options must never be empty");
+  }
+});
+
+test("buildSession and applySpellSetting fall back from meaning to picture/listen when <3 distractors or empty meaning", () => {
+  // Pool with only 2 translated words (fewer than 3 distractors) and 4 untranslated words,
+  // plus empty-meaning words (simulating failed i18n index load).
+  const trNoImg = w("alpha", "n. alfa", 0, { translated: true });
+  const trWithImg = w("beta", "n. beta", 1, { translated: true });
+  const emptyWords = Array.from({ length: 12 }, (_, i) =>
+    w(`empty${i}`, "", i % 2 === 0 ? 1 : 0, { translated: false }),
+  );
+  const atlas = atlasOf([trNoImg, trWithImg, ...emptyWords]);
+  const p = emptyProgress("test");
+  const s = { ...defaultSettings, dailyNew: 20, spell: false };
+
+  const sess = buildSession(atlas, p, s, { ids: [trNoImg.id, trWithImg.id, ...emptyWords.map((x) => x.id)] });
+  const quizSteps = sess.steps.filter((st): st is Extract<typeof st, { kind: "meaning" | "picture" | "listen" | "spell" }> => st.kind !== "intro");
+  assert.ok(quizSteps.length > 0);
+  for (const st of quizSteps) {
+    assert.notEqual(st.kind, "meaning", `step for ${st.id} must not be meaning when <3 distractors or empty meaning`);
+    assert.equal(st.options?.length, 4, `fallback step for ${st.id} should have 4 word options`);
+    const ref = atlas.byId.get(st.id)!;
+    if (!(ref.media & 1)) {
+      assert.equal(st.kind, "listen", "word without image must fall back to listen");
+    } else {
+      assert.ok(st.kind === "picture" || st.kind === "listen", "word with image must fall back to picture or listen");
+    }
+  }
+
+  // applySpellSetting must also avoid meaning when rewriting spell steps
+  const spellSess: ActiveSession = {
+    id: "s-spell-fallback",
+    started: 12345,
+    index: 0,
+    graded: {},
+    newIds: [],
+    reviewIds: [trNoImg.id, trWithImg.id, ...emptyWords.map((x) => x.id)],
+    steps: [trNoImg, trWithImg, ...emptyWords].map((x) => ({ id: x.id, kind: "spell" as const })),
+  };
+  const rewritten = applySpellSetting(atlas, { ...p, session: spellSess }, { ...defaultSettings, spell: false });
+  assert.ok(rewritten.session);
+  for (const st of rewritten.session.steps) {
+    assert.notEqual(st.kind, "spell");
+    assert.notEqual(st.kind, "meaning", `rewritten step for ${st.id} must not be meaning`);
+    if (st.kind !== "intro") {
+      assert.equal(st.options?.length, 4);
+    }
+  }
+});
+
+test("sanitizeSession rebuilds unanswered meaning steps with mixed translated, empty, or duplicate meanings and keeps valid sessions identical", () => {
+  const tr1 = w("apple", "n. apel", 0, { translated: true });
+  const tr2 = w("banana", "n. pisang", 0, { translated: true });
+  const tr3 = w("mango", "n. mangga", 0, { translated: true });
+  const tr4 = w("orange", "n. jeruk", 0, { translated: true });
+  const trDup = w("pomelo", "n. jeruk", 0, { translated: true });
+  const trEmpty = w("ghost", "   ", 0, { translated: true });
+  const en1 = w("cherry", "n. a small round red fruit", 0, { translated: false });
+  const en2 = w("date", "n. a sweet brown fruit", 0, { translated: false });
+  const atlas = atlasOf([tr1, tr2, tr3, tr4, trDup, trEmpty, en1, en2]);
+
+  // 1. Valid session returns the exact same object reference
+  const valid: ActiveSession = {
+    id: "s-valid",
+    started: 1000,
+    index: 0,
+    graded: {},
+    newIds: [tr1.id],
+    reviewIds: [],
+    steps: [{ id: tr1.id, kind: "meaning", options: [tr1.id, tr2.id, tr3.id, tr4.id] }],
+  };
+  assert.equal(sanitizeSession(atlas, valid), valid, "valid session must return the same object");
+
+  // 2. Mixed translated, empty meaning, and shared meaning on unanswered steps are rebuilt;
+  //    answered step (< index) and active pending step (=== index) stay untouched.
+  const mixedSess: ActiveSession = {
+    id: "s-lang-switch",
+    started: 2000,
+    index: 1,
+    graded: { [tr1.id]: Rating.Good },
+    newIds: [tr1.id, tr2.id, tr3.id, tr4.id],
+    reviewIds: [],
+    pending: { correct: true, value: tr2.id },
+    steps: [
+      { id: tr1.id, kind: "meaning", options: [tr1.id, tr2.id, en1.id, en2.id] }, // answered (i=0 < index): untouched
+      { id: tr2.id, kind: "meaning", options: [tr2.id, trEmpty.id, en1.id, tr3.id] }, // pending (i=1 === index): untouched
+      { id: tr3.id, kind: "meaning", options: [tr3.id, tr1.id, en1.id, en2.id] }, // unanswered mixed translated -> rebuilt
+      { id: tr4.id, kind: "meaning", retry: true, options: [tr4.id, tr1.id, tr2.id, trEmpty.id] }, // unanswered empty -> rebuilt, retry kept
+      { id: tr1.id, kind: "meaning", options: [tr1.id, tr4.id, trDup.id, tr2.id] }, // unanswered duplicate meaning (jeruk) -> rebuilt
+    ],
+  };
+
+  const clean = sanitizeSession(atlas, mixedSess);
+  assert.ok(clean);
+  assert.equal(clean.index, 1);
+  assert.deepEqual(clean.graded, mixedSess.graded);
+  assert.deepEqual(clean.pending, mixedSess.pending);
+  assert.deepEqual(
+    clean.steps.map((s) => s.id),
+    mixedSess.steps.map((s) => s.id),
+    "step order and word IDs must stay unchanged",
+  );
+  // Answered and pending steps stay untouched
+  assert.deepEqual(clean.steps[0], mixedSess.steps[0]);
+  assert.deepEqual(clean.steps[1], mixedSess.steps[1]);
+
+  // Rebuilt unanswered steps must have valid uniform translated non-empty distinct meanings
+  for (const idx of [2, 3, 4]) {
+    const st: Step = clean.steps[idx];
+    if (st.kind !== "meaning") assert.fail(`step ${idx} should rebuild as valid meaning quiz`);
+    assert.equal(st.options?.length, 4);
+    assert.ok(st.options?.includes(st.id));
+    for (const optId of st.options ?? []) {
+      const ref = atlas.byId.get(optId)!;
+      assert.equal(ref.translated, true, `step ${idx} option ${optId} must match translated state`);
+      assert.ok(ref.zh.trim().length > 0, `step ${idx} option ${optId} must not be empty`);
+    }
+    assert.ok(
+      !(st.options?.includes(tr4.id) && st.options?.includes(trDup.id)),
+      `step ${idx} must not include both words meaning jeruk`,
+    );
+  }
+  assert.equal(clean.steps[3].kind !== "intro" && clean.steps[3].retry, true, "retry flag must be preserved");
+  assert.equal(clean.steps[2].kind !== "intro" && clean.steps[2].retry, undefined);
+
+  // 3. When pool cannot supply 3 valid meaning distractors, unanswered meaning step falls back cleanly
+  const tinyAtlas = atlasOf([tr1, tr2, en1, en2]);
+  const fallbackSess: ActiveSession = {
+    id: "s-legacy",
+    started: 1000,
+    index: 0,
+    graded: {},
+    newIds: [tr1.id],
+    reviewIds: [],
+    steps: [{ id: tr1.id, kind: "meaning", options: [tr1.id, tr2.id, en1.id, en2.id] }],
+  };
+  const rebuilt = sanitizeSession(tinyAtlas, fallbackSess);
+  assert.ok(rebuilt);
+  assert.notEqual(rebuilt.steps[0].kind, "meaning", "falls back when fewer than 3 same-language distractors exist");
 });
 

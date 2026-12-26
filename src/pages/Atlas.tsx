@@ -32,9 +32,10 @@ import {
   type PlaylistState,
   type PlaylistTrack,
 } from "../lib/audio";
+import { fmtNum, t } from "../lib/i18n";
 import { morphFrom } from "../lib/motion";
 import { go, openWord, type Route } from "../lib/router";
-import { isChinese, matchSense, searchAtlas } from "../lib/search";
+import { matchedGloss, searchAtlas } from "../lib/search";
 import { cue } from "../lib/sound";
 import { buildSession } from "../store/session";
 import { isMastered } from "../store/srs";
@@ -48,14 +49,23 @@ const Galaxy = lazy(() =>
 );
 
 type Status = "all" | "new" | "learning" | "mastered" | "saved" | "mistakes";
-const STATUS: [Status, string][] = [
-  ["all", "全部"],
-  ["new", "未学"],
-  ["learning", "学习中"],
-  ["mastered", "已掌握"],
-  ["saved", "收藏"],
-  ["mistakes", "错词本"],
-];
+const STATUS: Status[] = ["all", "new", "learning", "mastered", "saved", "mistakes"];
+function statusLabel(s: Status): string {
+  switch (s) {
+    case "all":
+      return t("全部");
+    case "new":
+      return t("未学");
+    case "learning":
+      return t("学习中");
+    case "mastered":
+      return t("已掌握");
+    case "saved":
+      return t("收藏");
+    case "mistakes":
+      return t("错词本");
+  }
+}
 
 type View = "grid" | "list" | "galaxy";
 function readView(): View {
@@ -280,15 +290,13 @@ export function AtlasPage({
     <div className={`page atlas ${view === "galaxy" ? "is-galaxy" : ""}`}>
       <header className="atlas-head">
         <div>
-          <p className="eyebrow">图鉴 · {atlas.count.toLocaleString()} 词</p>
-          <h1 className="display">
-            每个词，
-            <br className="br-sm" />
-            都有一幅画。
-          </h1>
+          <p className="eyebrow">{t("图鉴 · {count} 词", { count: fmtNum(atlas.count) })}</p>
+          <h1 className="display">{t("每个词，都有一幅画。")}</h1>
           <p className="lede">
-            {atlas.examples.toLocaleString()} 条原创例句 · 英美发音 · 按难度和{" "}
-            {atlas.topics.length} 个雅思话题整理
+            {t("{examples} 条原创例句 · 英美发音 · 按难度和 {topics} 个雅思话题整理", {
+              examples: fmtNum(atlas.examples),
+              topics: fmtNum(atlas.topics.length),
+            })}
           </p>
         </div>
         <label className="search">
@@ -296,7 +304,7 @@ export function AtlasPage({
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder="搜索单词或中文释义"
+            placeholder={t("搜索单词或中文释义")}
             spellCheck={false}
             autoComplete="off"
           />
@@ -304,7 +312,7 @@ export function AtlasPage({
             <button
               className="icon-btn"
               onClick={() => setQ("")}
-              aria-label="清空搜索"
+              aria-label={t("清空搜索")}
             >
               <X size={16} />
             </button>
@@ -315,12 +323,12 @@ export function AtlasPage({
       <div className="filters">
         {view !== "galaxy" && (
           <>
-            <div className="chips chips-scroll" role="group" aria-label="难度">
+            <div className="chips chips-scroll" role="group" aria-label={t("难度")}>
               <button
                 className={`chip-btn ${!level ? "is-on" : ""}`}
                 onClick={() => setFilter({ level: undefined })}
               >
-                所有难度
+                {t("所有难度")}
               </button>
               {atlas.cefr.map((l) => (
                 <button
@@ -334,12 +342,12 @@ export function AtlasPage({
                 </button>
               ))}
             </div>
-            <div className="chips" role="group" aria-label="主题">
+            <div className="chips" role="group" aria-label={t("主题")}>
               <button
                 className={`chip-btn ${!topic ? "is-on" : ""}`}
                 onClick={() => setFilter({ topic: undefined })}
               >
-                所有主题
+                {t("所有主题")}
               </button>
               {atlas.topics.map(([k, name]) => (
                 <button
@@ -360,9 +368,9 @@ export function AtlasPage({
             <div
               className="segmented status-segmented"
               role="group"
-              aria-label="学习状态"
+              aria-label={t("学习状态")}
             >
-              {STATUS.map(([k, label]) => {
+              {STATUS.map((k) => {
                 const count =
                   k === "saved"
                     ? savedSet.size
@@ -377,14 +385,14 @@ export function AtlasPage({
                     onClick={() => setStatus(k)}
                     aria-pressed={status === k}
                   >
-                    <span>{label}</span>
+                    <span>{statusLabel(k)}</span>
                     {count !== null && (
                       <span
                         className={`status-count ${
                           k === "mistakes" && count > 0 ? "is-alert" : ""
                         }`}
                       >
-                        {count}
+                        {fmtNum(count)}
                       </span>
                     )}
                   </button>
@@ -395,9 +403,9 @@ export function AtlasPage({
           <span className="result-count">
             {view === "galaxy"
               ? hasQuery
-                ? `找到 ${list.length.toLocaleString()} 颗星`
-                : "搜索一个词，星图会带你飞过去"
-              : `${list.length.toLocaleString()} 个结果`}
+                ? t("找到 {count} 颗星", { count: fmtNum(list.length) })
+                : t("搜索一个词，星图会带你飞过去")
+              : t("{count} 个结果", { count: fmtNum(list.length) })}
           </span>
           <button
             type="button"
@@ -405,24 +413,24 @@ export function AtlasPage({
             onClick={toggleListenLoop}
             disabled={!listenOpen && list.length === 0}
             aria-pressed={listenOpen && !!listenState?.playing}
-            title="按当前筛选词表后台连播单词发音"
+            title={t("按当前筛选词表后台连播单词发音")}
           >
             {listenOpen && listenState?.playing ? (
               <span className="listen-dot" aria-hidden="true" />
             ) : (
               <Headphones size={16} />
             )}
-            <span>磨耳朵连播</span>
+            <span>{t("磨耳朵连播")}</span>
           </button>
           <div
             className="segmented segmented-icons"
             role="group"
-            aria-label="视图"
+            aria-label={t("视图")}
           >
             <button
               className={view === "grid" ? "is-on" : ""}
               onClick={() => setView("grid")}
-              aria-label="图片视图"
+              aria-label={t("图片视图")}
               aria-pressed={view === "grid"}
             >
               <Grid3x3 size={17} />
@@ -430,7 +438,7 @@ export function AtlasPage({
             <button
               className={view === "list" ? "is-on" : ""}
               onClick={() => setView("list")}
-              aria-label="列表视图"
+              aria-label={t("列表视图")}
               aria-pressed={view === "list"}
             >
               <List size={17} />
@@ -438,7 +446,7 @@ export function AtlasPage({
             <button
               className={view === "galaxy" ? "is-on" : ""}
               onClick={() => setView("galaxy")}
-              aria-label="星图视图"
+              aria-label={t("星图视图")}
               aria-pressed={view === "galaxy"}
             >
               <Sparkles size={17} />
@@ -448,13 +456,13 @@ export function AtlasPage({
         {view !== "galaxy" &&
           status === "mistakes" &&
           validMistakes.length > 0 && (
-            <div className="mistakes-bar" role="region" aria-label="错词突击复习">
+            <div className="mistakes-bar" role="region" aria-label={t("错词突击复习")}>
               <div className="mistakes-bar-copy">
-                <strong>错词本 · {validMistakes.length} 词</strong>
+                <strong>{t("错词本 · {count} 词", { count: fmtNum(validMistakes.length) })}</strong>
                 <span>
                   {validMistakes.length > 30
-                    ? "优先攻克最近答错的 30 个词"
-                    : "把容易忘的词集中过一遍，彻底点亮它们"}
+                    ? t("优先攻克最近答错的 30 个词")
+                    : t("把容易忘的词集中过一遍，彻底点亮它们")}
                 </span>
               </div>
               <button
@@ -463,7 +471,7 @@ export function AtlasPage({
                 onClick={startMistakesReview}
               >
                 <RotateCcw size={15} />
-                <span>错词突击复习 ({mistakeBatch.length} 词)</span>
+                <span>{t("错词突击复习 ({count} 词)", { count: fmtNum(mistakeBatch.length) })}</span>
               </button>
             </div>
           )}
@@ -477,21 +485,21 @@ export function AtlasPage({
             <Galaxy mode="full" focus={galaxyFocusId} />
           </Suspense>
           {hasQuery && (
-            <aside className="galaxy-matches" aria-label="星图搜索匹配">
+            <aside className="galaxy-matches" aria-label={t("星图搜索匹配")}>
               <div className="galaxy-matches-head">
                 <span>
                   {list.length > 0
-                    ? `匹配 ${list.length.toLocaleString()} 词`
-                    : "无匹配星标"}
+                    ? t("匹配 {count} 词", { count: fmtNum(list.length) })
+                    : t("无匹配星标")}
                 </span>
                 {list.length > 0 && (
                   <span>
-                    {list.length > 5 ? "显示前 5 项" : "点击飞往星标"}
+                    {list.length > 5 ? t("显示前 5 项") : t("点击飞往星标")}
                   </span>
                 )}
               </div>
               {galaxyMatches.length === 0 ? (
-                <p className="galaxy-matches-empty">换个关键词试试看。</p>
+                <p className="galaxy-matches-empty">{t("换个关键词试试看。")}</p>
               ) : (
                 <ul className="galaxy-matches-list">
                   {galaxyMatches.map((w) => {
@@ -509,8 +517,8 @@ export function AtlasPage({
                           }
                           title={
                             focused
-                              ? `打开 ${w.word} 词卡`
-                              : `在星图中聚焦 ${w.word}`
+                              ? t("打开 {word} 词卡", { word: w.word })
+                              : t("在星图中聚焦 {word}", { word: w.word })
                           }
                         >
                           <span
@@ -528,8 +536,8 @@ export function AtlasPage({
                           type="button"
                           className="galaxy-match-card"
                           onClick={() => openWord(w.id)}
-                          aria-label={`打开 ${w.word} 词卡`}
-                          title="查看词卡"
+                          aria-label={t("打开 {word} 词卡", { word: w.word })}
+                          title={t("查看词卡")}
                         >
                           <ArrowUpRight size={15} />
                         </button>
@@ -546,10 +554,10 @@ export function AtlasPage({
           <img src={`${import.meta.env.BASE_URL}brand/empty.webp`} alt="" />
           <p>
             {status === "mistakes" && validMistakes.length === 0
-              ? "错词本还是空的，做题答错的词会自动收录在这里。"
+              ? t("错词本还是空的，做题答错的词会自动收录在这里。")
               : status === "saved" && savedSet.size === 0
-                ? "还没有收藏词汇，打开任意词卡点击右上角书签即可收藏。"
-                : "这片星域还没有词。换个筛选条件试试。"}
+                ? t("还没有收藏词汇，打开任意词卡点击右上角书签即可收藏。")
+                : t("这片星域还没有词。换个筛选条件试试。")}
           </p>
         </div>
       ) : view === "grid" ? (
@@ -569,7 +577,7 @@ export function AtlasPage({
       )}
 
       {listenOpen && listenState && currentTrack && (
-        <div className="listen-bar" role="region" aria-label="磨耳朵连播控制器">
+        <div className="listen-bar" role="region" aria-label={t("磨耳朵连播控制器")}>
           <div className="listen-progress" aria-hidden="true">
             <i
               style={{
@@ -583,7 +591,7 @@ export function AtlasPage({
                 {currentTrack.title}
               </span>
               <span className="listen-idx">
-                {listenState.index + 1} / {listenState.tracks.length}
+                {fmtNum(listenState.index + 1)} / {fmtNum(listenState.tracks.length)}
               </span>
             </div>
             <span className="listen-zh">
@@ -595,8 +603,8 @@ export function AtlasPage({
               type="button"
               className="listen-btn"
               onClick={() => playlistRef.current?.prev()}
-              aria-label="上一个词"
-              title="上一个词"
+              aria-label={t("上一个词")}
+              title={t("上一个词")}
             >
               <SkipBack size={16} />
             </button>
@@ -604,8 +612,8 @@ export function AtlasPage({
               type="button"
               className="listen-btn listen-btn-play"
               onClick={() => playlistRef.current?.toggle()}
-              aria-label={listenState.playing ? "暂停连播" : "继续连播"}
-              title={listenState.playing ? "暂停" : "播放"}
+              aria-label={listenState.playing ? t("暂停连播") : t("继续连播")}
+              title={listenState.playing ? t("暂停") : t("播放")}
             >
               {listenState.playing ? <Pause size={17} /> : <Play size={17} />}
             </button>
@@ -613,8 +621,8 @@ export function AtlasPage({
               type="button"
               className="listen-btn"
               onClick={() => playlistRef.current?.next()}
-              aria-label="下一个词"
-              title="下一个词"
+              aria-label={t("下一个词")}
+              title={t("下一个词")}
             >
               <SkipForward size={16} />
             </button>
@@ -628,12 +636,12 @@ export function AtlasPage({
               }
               aria-pressed={listenState.repeat === "one"}
               aria-label={
-                listenState.repeat === "one" ? "单曲循环" : "列表循环"
+                listenState.repeat === "one" ? t("单曲循环") : t("列表循环")
               }
               title={
                 listenState.repeat === "one"
-                  ? "单曲循环（点击切回列表循环）"
-                  : "列表循环（点击切换单曲循环）"
+                  ? t("单曲循环（点击切回列表循环）")
+                  : t("列表循环（点击切换单曲循环）")
               }
             >
               {listenState.repeat === "one" ? (
@@ -647,15 +655,15 @@ export function AtlasPage({
               className="listen-open"
               onClick={() => openWord(currentTrack.id)}
             >
-              <span>查看词卡</span>
+              <span>{t("查看词卡")}</span>
               <ArrowUpRight size={14} />
             </button>
             <button
               type="button"
               className="listen-btn"
               onClick={closeListenLoop}
-              aria-label="关闭磨耳朵连播"
-              title="关闭"
+              aria-label={t("关闭磨耳朵连播")}
+              title={t("关闭")}
             >
               <X size={16} />
             </button>
@@ -715,10 +723,9 @@ function useWidth(ref: React.RefObject<HTMLDivElement | null>) {
   return w;
 }
 
-/** The gloss under a headword: whichever sense the Chinese query hit, else the first. */
+/** The gloss under a headword: whichever sense the query hit, else the first. */
 function glossFor(w: WordRef, query: string) {
-  const term = query.trim();
-  return term && isChinese(term) ? (matchSense(w, term)?.sense ?? w.zh) : w.zh;
+  return matchedGloss(w, query);
 }
 
 function VirtualGrid({
@@ -788,7 +795,7 @@ function VirtualGrid({
               <span className={`tile-lv lv-${atlas.cefr[w.cefr]}`}>
                 {atlas.cefr[w.cefr]}
               </span>
-              <span className="tile-zh">{glossFor(w, query)}</span>
+              {glossFor(w, query) && <span className="tile-zh">{glossFor(w, query)}</span>}
             </span>
           </button>,
         );
@@ -846,7 +853,7 @@ function VirtualList({
               {w.word}
             </span>
             <span className="row-ipa ipa">{w.ipa}</span>
-            <span className="row-zh">{glossFor(w, query)}</span>
+            {glossFor(w, query) && <span className="row-zh">{glossFor(w, query)}</span>}
             <span className={`row-dot ${dotState}`} />
             <Speak
               url={atlas.audio(w, accent)}

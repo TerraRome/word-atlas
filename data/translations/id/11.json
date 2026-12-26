@@ -1,0 +1,1742 @@
+{
+  "visitor": {
+    "src": "a989fdedf741",
+    "senses": [
+      "pengunjung; tamu"
+    ],
+    "ex": [
+      "Seorang tamu meninggalkan payungnya di samping pintu depan rumah kami.",
+      "Museum tersebut menarik pengunjung internasional dengan menyelenggarakan pameran yang mengeksplorasi sejarah dan budaya setempat."
+    ],
+    "col": [
+      "menarik pengunjung",
+      "pengunjung luar negeri",
+      "pusat informasi pengunjung"
+    ],
+    "tip": "visitor adalah kata benda untuk orangnya ('pengunjung'), sedangkan visit bisa berfungsi sebagai kata kerja maupun kata benda."
+  },
+  "kilometer": {
+    "src": "ca9c700c726b",
+    "senses": [
+      "kilometer"
+    ],
+    "ex": [
+      "Toko roti terdekat jaraknya sekitar satu kilometer dari sini.",
+      "Menyediakan transportasi umum yang andal dalam jarak satu kilometer dari kawasan permukiman dapat mengurangi ketergantungan pada mobil pribadi."
+    ],
+    "col": [
+      "satu kilometer persegi",
+      "kilometer per jam",
+      "berjarak satu kilometer"
+    ],
+    "tip": "kilometer adalah ejaan Amerika, sedangkan ejaan Britania adalah kilometre. Singkatan km tidak pernah ditambah huruf s."
+  },
+  "death": {
+    "src": "58d022c12c6d",
+    "senses": [
+      "kematian"
+    ],
+    "ex": [
+      "Kematian anjing tua itu membuat seluruh keluarga sangat sedih.",
+      "Akses yang lebih baik terhadap air minum bersih telah mengurangi kematian akibat penyakit yang dapat dicegah di banyak masyarakat."
+    ],
+    "col": [
+      "penyebab kematian",
+      "kematian dini",
+      "mencegah kematian",
+      "angka kematian"
+    ],
+    "tip": "die adalah kata kerja, dead adalah kata sifat, dan death adalah kata benda."
+  },
+  "pop": {
+    "src": "19c01874d21a",
+    "senses": [
+      "musik pop",
+      "meletus; meletup",
+      "mampir sebentar; menaruh dengan cepat"
+    ],
+    "ex": [
+      "Kakak perempuanku mendengarkan musik pop sambil memasak makan malam.",
+      "Musik pop dapat memperkenalkan pendengar muda pada budaya lain, terutama ketika para musisi memadukan berbagai tradisi musik."
+    ],
+    "col": [
+      "musik pop",
+      "meletuskan balon",
+      "mampir sebentar ke toko",
+      "muncul tiba-tiba"
+    ],
+    "tip": "Makna 'mampir sebentar' atau 'menaruh dengan cepat' bersifat informal dan biasa dipakai dalam percakapan sehari-hari."
+  },
+  "cupboard": {
+    "src": "2d78d02ca581",
+    "senses": [
+      "lemari"
+    ],
+    "ex": [
+      "Mangkuk-mangkuk bersih ada di dalam lemari di atas wastafel.",
+      "Lemari yang dirancang dengan baik dapat memaksimalkan ruang penyimpanan di apartemen kecil tanpa membuat ruang keluarga terasa sempit."
+    ],
+    "col": [
+      "lemari dapur",
+      "lemari tanam",
+      "pintu lemari"
+    ],
+    "tip": "Huruf p pada cupboard tidak dilafalkan; kata ini umumnya merujuk pada lemari berpintu untuk menyimpan barang."
+  },
+  "worse": {
+    "src": "fcd7247fd6bd",
+    "senses": [
+      "lebih buruk; lebih parah",
+      "dengan lebih buruk"
+    ],
+    "ex": [
+      "Cuaca menjadi lebih buruk saat kami mendaki bukit.",
+      "Kemacetan lalu lintas dapat menjadi lebih parah kecuali kota-kota berinvestasi pada transportasi umum yang andal dan terjangkau."
+    ],
+    "col": [
+      "memburuk",
+      "lebih buruk lagi",
+      "memperburuk keadaan"
+    ],
+    "tip": "Bentuk komparatif dari bad dan badly; bentuk superlatifnya adalah worst."
+  },
+  "document": {
+    "src": "c84269273dcf",
+    "senses": [
+      "dokumen; berkas",
+      "mendokumentasikan; mencatat"
+    ],
+    "ex": [
+      "Tolong simpan dokumennya sebelum kamu menutup laptopmu.",
+      "Peneliti sebaiknya mendokumentasikan perubahan satwa liar setempat untuk menilai dampak lingkungan dari pembangunan perkotaan."
+    ],
+    "col": [
+      "dokumen resmi",
+      "dokumen perjalanan",
+      "menyimpan dokumen",
+      "mendokumentasikan perubahan"
+    ],
+    "tip": "Sebagai kata kerja, akhiran -ment dilafalkan /ment/, sedangkan sebagai kata benda dilafalkan /mənt/."
+  },
+  "cricket": {
+    "src": "f5ff64cb245e",
+    "senses": [
+      "kriket",
+      "jangkrik"
+    ],
+    "ex": [
+      "Kami bermain kriket di taman setelah makan siang.",
+      "Olahraga tim seperti kriket dapat membantu generasi muda mengembangkan keterampilan kerja sama dan membangun persahabatan yang langgeng."
+    ],
+    "col": [
+      "bermain kriket",
+      "pertandingan kriket",
+      "pemukul kriket",
+      "jangkrik mengerik"
+    ],
+    "tip": "Saat berarti olahraga 'kriket', kata ini tidak dapat dihitung; saat berarti 'jangkrik', kata ini dapat dihitung."
+  },
+  "shark": {
+    "src": "27ab082a4463",
+    "senses": [
+      "hiu",
+      "penipu; pemeras"
+    ],
+    "ex": [
+      "Kami melihat seekor hiu berenang pelan di balik kaca akuarium.",
+      "Melindungi populasi hiu membantu menjaga keseimbangan ekosistem laut karena banyak spesies hiu mengatur jumlah hewan lain."
+    ],
+    "col": [
+      "sirip hiu",
+      "hiu paus",
+      "konservasi hiu",
+      "rentenir"
+    ],
+    "tip": "Frasa loan shark berarti 'rentenir', bukan jenis ikan hiu."
+  },
+  "cancel": {
+    "src": "e426db28eb84",
+    "senses": [
+      "membatalkan",
+      "meniadakan; mengimbangi"
+    ],
+    "ex": [
+      "Kami harus membatalkan piknik kami karena hujan deras.",
+      "Peningkatan efisiensi energi dapat meniadakan sebagian manfaat lingkungan jika hal itu mendorong orang untuk mengonsumsi lebih banyak."
+    ],
+    "col": [
+      "membatalkan pemesanan",
+      "membatalkan penerbangan",
+      "saling meniadakan"
+    ],
+    "tip": "Bentuk lampau dalam bahasa Inggris UK adalah cancelled, sedangkan US umumnya canceled; untuk arti 'meniadakan', gunakan cancel out."
+  },
+  "quality": {
+    "src": "23f2c196b234",
+    "senses": [
+      "kualitas; mutu",
+      "sifat; ciri khas",
+      "berkualitas; bermutu"
+    ],
+    "ex": [
+      "Kualitas sepatu ini mengejutkanku kalau melihat harganya.",
+      "Pemerintah perlu meningkatkan kualitas transportasi umum sebelum mendorong masyarakat untuk berhenti mengemudi."
+    ],
+    "col": [
+      "kualitas tinggi",
+      "kualitas hidup",
+      "sifat kepemimpinan",
+      "pengendalian mutu"
+    ],
+    "tip": "quality umumnya tidak dapat dihitung saat berarti 'mutu', tetapi dapat dihitung saat berarti 'sifat' atau 'ciri khas'."
+  },
+  "international": {
+    "src": "3b568ee3c3ea",
+    "senses": [
+      "internasional; antarbangsa",
+      "pertandingan internasional; pemain tim nasional"
+    ],
+    "ex": [
+      "Kakak perempuanku akan naik penerbangan internasional besok pagi.",
+      "Kerja sama internasional sangat penting untuk mengatasi masalah lingkungan yang melampaui batas masing-masing negara."
+    ],
+    "col": [
+      "perdagangan internasional",
+      "kerja sama internasional",
+      "penerbangan internasional",
+      "pelajar internasional"
+    ],
+    "tip": "international melibatkan lebih dari satu negara, sedangkan lawannya adalah domestic yang berarti 'dalam negeri'."
+  },
+  "event": {
+    "src": "9c044e5c5dd3",
+    "senses": [
+      "acara; peristiwa",
+      "nomor pertandingan; cabang lomba"
+    ],
+    "ex": [
+      "Konser luar ruangan itu adalah acara musim panas terbesar di kota kami.",
+      "Menyelenggarakan acara budaya besar dapat meningkatkan pariwisata lokal, meskipun manfaat finansialnya mungkin tidak terdistribusi secara merata."
+    ],
+    "col": [
+      "menyelenggarakan acara",
+      "acara besar",
+      "ajang olahraga",
+      "apabila terjadi"
+    ],
+    "tip": "Frasa in the event of diikuti kata benda dan berarti 'apabila terjadi'."
+  },
+  "however": {
+    "src": "954341c57c02",
+    "senses": [
+      "namun; akan tetapi",
+      "betapapun; seberapa pun",
+      "dengan cara apa pun"
+    ],
+    "ex": [
+      "Jaket itu kelihatan hangat; namun, rasanya ternyata tipis sekali.",
+      "Kursus daring menawarkan fleksibilitas yang lebih besar; namun, sebagian pembelajar memperoleh manfaat lebih banyak dari interaksi langsung dengan pengajar."
+    ],
+    "col": [
+      "betapapun sulitnya",
+      "seberapa pun banyaknya",
+      "sekeras apa pun kamu berusaha"
+    ],
+    "tip": "Saat menyatakan pertentangan, however bukan kata hubung setara; gunakan titik atau titik koma sebelum however, jangan hanya koma."
+  },
+  "present": {
+    "src": "8306604c47ec",
+    "senses": [
+      "hadir; saat ini",
+      "menyajikan; memaparkan; menyerahkan",
+      "hadiah; masa kini"
+    ],
+    "ex": [
+      "Semua anak hadir saat foto kelas.",
+      "Peneliti sebaiknya memaparkan temuan mereka secara jelas agar pembuat kebijakan dapat mengambil keputusan yang tepat mengenai kesehatan masyarakat."
+    ],
+    "col": [
+      "hadir di",
+      "saat ini",
+      "menyajikan bukti",
+      "hadiah ulang tahun"
+    ],
+    "tip": "Sebagai kata benda dan kata sifat, tekanan pelafalan ada di suku kata pertama (PRE-sent); sebagai kata kerja, di suku kata kedua (pre-SENT)."
+  },
+  "asian": {
+    "src": "76fc26cca491",
+    "senses": [
+      "Asia",
+      "orang Asia"
+    ],
+    "ex": [
+      "Museum itu memamerkan tembikar dari beberapa negara Asia.",
+      "Banyak kota di Asia sedang memperluas jaringan transportasi umum untuk mengurangi kemacetan lalu lintas dan meningkatkan kualitas udara perkotaan."
+    ],
+    "col": [
+      "negara-negara Asia",
+      "budaya Asia",
+      "perekonomian Asia"
+    ],
+    "tip": "Huruf awalnya harus selalu kapital. Asia adalah nama benua, sedangkan Asian dipakai sebagai kata sifat atau untuk menyebut 'orang Asia'."
+  },
+  "shape": {
+    "src": "7535ff19d596",
+    "senses": [
+      "bentuk",
+      "membentuk (sikap atau perkembangan); memengaruhi",
+      "membentuk (secara fisik)"
+    ],
+    "ex": [
+      "Dia memotong adonan biskuit menjadi bentuk bintang.",
+      "Pengalaman masa kanak-kanak dini dapat membentuk sikap terhadap belajar dan memengaruhi pencapaian pendidikan di masa depan."
+    ],
+    "col": [
+      "berbentuk",
+      "mulai terbentuk",
+      "membentuk sikap",
+      "menjaga kebugaran"
+    ],
+    "tip": "Frasa in shape dapat berarti 'bugar' atau 'dalam kondisi fisik yang baik', tidak hanya berkaitan dengan bentuk."
+  },
+  "washroom": {
+    "src": "9eeb034b1156",
+    "senses": [
+      "kamar kecil; toilet"
+    ],
+    "ex": [
+      "Ada kamar kecil tepat di sebelah lift.",
+      "Setiap perpustakaan umum sebaiknya menyediakan toilet yang mudah diakses untuk mengakomodasi pengunjung dengan berbagai kebutuhan mobilitas."
+    ],
+    "col": [
+      "toilet umum",
+      "toilet ramah disabilitas",
+      "fasilitas toilet"
+    ],
+    "tip": "Kata ini banyak dipakai di Amerika Utara, terutama Kanada; di Inggris lebih umum digunakan toilet."
+  },
+  "surprising": {
+    "src": "bcf60e2e761f",
+    "senses": [
+      "mengejutkan; tidak terduga"
+    ],
+    "ex": [
+      "Toko roti mungil itu menawarkan beragam roti segar yang mengejutkan.",
+      "Survei tersebut mengungkap penurunan kepemilikan mobil yang mengejutkan di kalangan dewasa muda yang tinggal di kota-kota besar."
+    ],
+    "col": [
+      "hasil yang mengejutkan",
+      "jumlah yang sangat mengejutkan",
+      "tidak mengherankan"
+    ],
+    "tip": "surprising menjelaskan hal atau kejadian yang 'mengejutkan', sedangkan surprised menjelaskan perasaan orang yang 'terkejut'."
+  },
+  "snowy": {
+    "src": "280f7066ccd7",
+    "senses": [
+      "bersalju",
+      "tertutup salju"
+    ],
+    "ex": [
+      "Kami tetap di dalam rumah dan memanggang roti pada sore yang bersalju itu.",
+      "Di wilayah bersalju, transportasi umum yang andal memerlukan pemeliharaan jalan secara rutin dan kendaraan yang dirancang untuk kondisi musim dingin."
+    ],
+    "col": [
+      "cuaca bersalju",
+      "pegunungan tertutup salju",
+      "musim dingin bersalju"
+    ],
+    "tip": "snowy dapat menggambarkan cuaca yang sering turun salju maupun permukaan yang tertutup salju."
+  },
+  "soda": {
+    "src": "6d1f9d4eaadd",
+    "senses": [
+      "minuman bersoda",
+      "air soda"
+    ],
+    "ex": [
+      "Aku menumpahkan minuman bersoda rasa jeruk ke seluruh lantai dapur.",
+      "Mengganti minuman bersoda bergula dengan air putih dapat membantu mengurangi asupan gula harian dan menjaga kesehatan gigi yang lebih baik."
+    ],
+    "col": [
+      "sekaleng minuman bersoda",
+      "air soda",
+      "minuman bersoda bergula"
+    ],
+    "tip": "Dalam bahasa Inggris US, soda umumnya berarti 'minuman bersoda'; untuk 'soda kue', gunakan baking soda."
+  },
+  "anybody": {
+    "src": "836f9eebebe4",
+    "senses": [
+      "siapa saja; seseorang"
+    ],
+    "ex": [
+      "Apakah ada seseorang yang tahu di mana aku meninggalkan payung biruku?",
+      "Perpustakaan umum sebaiknya dapat diakses oleh siapa saja yang ingin belajar, tanpa memandang pendapatan atau latar belakang mereka."
+    ],
+    "col": [
+      "orang lain",
+      "hampir tidak ada orang",
+      "siapa pun"
+    ],
+    "tip": "Saat menjadi subjek kalimat, anybody selalu diikuti kata kerja bentuk tunggal."
+  },
+  "ping-pong": {
+    "src": "af88cbf867b5",
+    "senses": [
+      "pingpong; tenis meja",
+      "bergerak bolak-balik; berpindah-pindah"
+    ],
+    "ex": [
+      "Kami bermain pingpong bersama sambil menunggu makan malam.",
+      "Pusat komunitas dapat menawarkan kegiatan berbiaya rendah seperti pingpong untuk mendorong interaksi sosial di kalangan warga lanjut usia."
+    ],
+    "col": [
+      "bermain pingpong",
+      "meja pingpong",
+      "bola pingpong",
+      "bet pingpong"
+    ],
+    "tip": "ping-pong lebih bersifat percakapan; dalam pertandingan resmi dan tulisan formal seperti IELTS, lebih umum digunakan table tennis."
+  },
+  "rent": {
+    "src": "f8e17c2ae49e",
+    "senses": [
+      "uang sewa; biaya sewa",
+      "menyewa",
+      "menyewakan"
+    ],
+    "ex": [
+      "Uang sewa bulananku sudah termasuk air, tetapi belum termasuk listrik.",
+      "Kenaikan uang sewa di kawasan perkotaan dapat memaksa pekerja sektor esensial tinggal lebih jauh dari tempat kerja mereka."
+    ],
+    "col": [
+      "membayar uang sewa",
+      "menyewa apartemen",
+      "menyewakan kamar",
+      "uang sewa bulanan"
+    ],
+    "tip": "rent bisa berarti 'menyewa' maupun 'menyewakan'; tambahkan out pada rent out agar jelas bermakna 'menyewakan'."
+  },
+  "nephew": {
+    "src": "1331004ea411",
+    "senses": [
+      "keponakan laki-laki"
+    ],
+    "ex": [
+      "Keponakan laki-lakiku dengan bangga menunjukkan sepeda barunya kepadaku.",
+      "Mengasuh keponakan laki-laki atau perempuan dapat membantu orang dewasa muda memahami tanggung jawab membesarkan anak."
+    ],
+    "col": [
+      "keponakan laki-laki yang masih kecil",
+      "keponakan perempuan dan laki-laki"
+    ],
+    "tip": "nephew khusus untuk keponakan laki-laki, sedangkan keponakan perempuan disebut niece."
+  },
+  "fight": {
+    "src": "b72cf571f51a",
+    "senses": [
+      "berkelahi; bertarung",
+      "memerangi; memperjuangkan",
+      "perkelahian; perjuangan"
+    ],
+    "ex": [
+      "Kedua kucing itu berkelahi memperebutkan tempat duduk di dekat jendela yang terkena sinar matahari.",
+      "Pemerintah seharusnya memerangi kemiskinan dengan meningkatkan akses terhadap pendidikan, layanan kesehatan, dan peluang kerja yang stabil."
+    ],
+    "col": [
+      "memerangi kemiskinan",
+      "memperjuangkan kesetaraan",
+      "melawan diskriminasi",
+      "terlibat perkelahian"
+    ],
+    "tip": "Bentuk lampau dan partisipel lampaunya sama-sama fought. Gunakan fight for untuk 'memperjuangkan' dan fight against untuk 'melawan'."
+  },
+  "extremely": {
+    "src": "ef8923657dda",
+    "senses": [
+      "sangat; amat"
+    ],
+    "ex": [
+      "Supnya sangat panas, jadi aku menunggu.",
+      "Akses terhadap internet yang andal sangat penting bagi siswa yang bergantung pada pembelajaran daring."
+    ],
+    "col": [
+      "sangat penting",
+      "sangat sulit",
+      "sangat berguna"
+    ],
+    "tip": "extremely dipakai untuk menguatkan kata sifat atau kata keterangan bertingkat, dengan penekanan lebih kuat daripada very."
+  },
+  "skateboarding": {
+    "src": "afb4580764e6",
+    "senses": [
+      "olahraga papan luncur"
+    ],
+    "ex": [
+      "Kami pergi bermain papan luncur di taman setelah makan siang.",
+      "Fasilitas khusus olahraga papan luncur memberi anak muda ruang aman untuk berolahraga serta melatih keseimbangan dan koordinasi mereka."
+    ],
+    "col": [
+      "pergi bermain papan luncur",
+      "keterampilan bermain papan luncur",
+      "fasilitas olahraga papan luncur"
+    ],
+    "tip": "skateboarding merujuk pada aktivitas atau olahraganya, sedangkan skateboard adalah papannya."
+  },
+  "lettuce": {
+    "src": "3a61bf9bd37d",
+    "senses": [
+      "selada"
+    ],
+    "ex": [
+      "Cuci seladanya sebelum memasukkannya ke roti lapismu.",
+      "Menanam selada di kebun kota dapat memberi warga akses terhadap makanan segar di dekat rumah mereka."
+    ],
+    "col": [
+      "daun selada",
+      "satu bonggol selada",
+      "selada renyah"
+    ],
+    "tip": "Sebagai bahan makanan, lettuce biasanya tidak dapat dihitung; untuk menyebut satu bonggol, gunakan a head of lettuce."
+  },
+  "ugly": {
+    "src": "6f986dd1fb9d",
+    "senses": [
+      "jelek; buruk rupa",
+      "tidak menyenangkan; mencekam"
+    ],
+    "ex": [
+      "Kami menyembunyikan pipa-pipa yang jelek itu di balik sekat kayu.",
+      "Pembangunan yang tidak direncanakan dengan baik dapat menciptakan lanskap perkotaan yang jelek sehingga mengurangi kepuasan warga terhadap lingkungan tempat tinggal mereka."
+    ],
+    "col": [
+      "bangunan jelek",
+      "pemandangan buruk",
+      "berubah menjadi buruk",
+      "konfrontasi sengit"
+    ],
+    "tip": "Bentuk komparatifnya uglier dan superlatifnya ugliest. Hindari memakai ugly untuk menilai penampilan seseorang karena terdengar kasar."
+  },
+  "success": {
+    "src": "9f82c06153a2",
+    "senses": [
+      "keberhasilan; kesuksesan",
+      "orang yang sukses; hal yang berhasil"
+    ],
+    "ex": [
+      "Konser sekolah itu sukses meskipun hujan.",
+      "Keberhasilan jangka panjang dalam pendidikan tidak hanya bergantung pada pendanaan, tetapi juga pada kualitas pengajaran."
+    ],
+    "col": [
+      "meraih keberhasilan",
+      "keberhasilan besar",
+      "kunci keberhasilan",
+      "tingkat keberhasilan"
+    ],
+    "tip": "Jika bermakna 'keberhasilan' secara umum, success tidak dapat dihitung; a success berarti orang atau hal yang berhasil."
+  },
+  "jumper": {
+    "src": "5ca91445d520",
+    "senses": [
+      "sweter",
+      "pelompat",
+      "gaun tanpa lengan"
+    ],
+    "ex": [
+      "Aku mengemas sweter hangat untuk perjalanan berkemah.",
+      "Mengenakan sweter di dalam ruangan dapat mengurangi kebutuhan pemanas selama bulan-bulan yang lebih dingin."
+    ],
+    "col": [
+      "sweter wol",
+      "memakai sweter",
+      "pelompat tinggi"
+    ],
+    "tip": "Dalam bahasa Inggris UK, jumper berarti 'sweter'; bahasa Inggris US umumnya memakai sweater, sedangkan jumper merujuk pada gaun tanpa lengan."
+  },
+  "period": {
+    "src": "9b8871935fd6",
+    "senses": [
+      "periode; jangka waktu; masa",
+      "jam pelajaran",
+      "menstruasi; haid"
+    ],
+    "ex": [
+      "Kami tetap di dalam ruangan selama periode singkat hujan deras.",
+      "Periode pengangguran yang berkepanjangan dapat memengaruhi keamanan finansial sekaligus kesehatan mental."
+    ],
+    "col": [
+      "suatu jangka waktu",
+      "masa transisi",
+      "periode sejarah",
+      "haid yang deras"
+    ],
+    "tip": "Untuk menyatakan rentang waktu, gunakan pola a period of. Dalam bahasa Inggris Amerika, period juga berarti tanda titik."
+  },
+  "sheet": {
+    "src": "0cbb3464d2b9",
+    "senses": [
+      "seprai",
+      "lembar; lembaran"
+    ],
+    "ex": [
+      "Aku membentangkan seprai bersih di atas kasur.",
+      "Sekolah dapat mengurangi limbah kertas dengan mendorong siswa menggunakan kedua sisi setiap lembar kertas."
+    ],
+    "col": [
+      "seprai",
+      "selembar kertas",
+      "selembar kaca",
+      "lembaran logam"
+    ],
+    "tip": "sheet adalah kata benda yang dapat dihitung. Karena paper tidak dapat dihitung, gunakan a sheet of paper untuk 'selembar kertas'."
+  },
+  "liter": {
+    "src": "d2bea5947ab7",
+    "senses": [
+      "liter"
+    ],
+    "ex": [
+      "Botol ini menampung tepat satu liter susu segar.",
+      "Mengukur konsumsi air rumah tangga dalam satuan liter dapat membantu warga memahami seberapa banyak air yang mereka gunakan setiap hari."
+    ],
+    "col": [
+      "satu liter air",
+      "per liter",
+      "setengah liter"
+    ],
+    "tip": "liter adalah ejaan Inggris Amerika, sedangkan ejaan Inggris Britania adalah litre; satu liter sama dengan seribu mililiter."
+  },
+  "lie": {
+    "src": "cc43b07080aa",
+    "senses": [
+      "berbaring; terletak",
+      "berbohong; berdusta",
+      "kebohongan; dusta"
+    ],
+    "ex": [
+      "Aku suka berbaring di atas rumput setelah makan siang.",
+      "Iklan yang berbohong tentang manfaat lingkungan dapat merusak kepercayaan publik dan menghambat keputusan pembelian yang benar-benar berkelanjutan."
+    ],
+    "col": [
+      "berbaring",
+      "berbaring terjaga",
+      "berbohong kepada seseorang",
+      "berbohong"
+    ],
+    "tip": "Perhatikan perubahan bentuknya: untuk 'berbaring' adalah lie–lay–lain, sedangkan untuk 'berbohong' adalah lie–lied–lied."
+  },
+  "tower": {
+    "src": "575a3d47e734",
+    "senses": [
+      "menara",
+      "menjulang"
+    ],
+    "ex": [
+      "Kami menaiki menara itu dan melihat perahu-perahu melintasi teluk.",
+      "Menara bersejarah tersebut menarik pengunjung sepanjang tahun sehingga memberikan pendapatan berharga bagi toko dan restoran di sekitarnya."
+    ],
+    "col": [
+      "menara jam",
+      "menara pengawas",
+      "menjulang di atas",
+      "menjulang jauh di atas"
+    ],
+    "tip": "Sebagai kata kerja, tower sering diikuti preposisi over atau above untuk menyatakan sesuatu yang menjulang jauh lebih tinggi di sekitarnya."
+  },
+  "stupid": {
+    "src": "155e698e7038",
+    "senses": [
+      "bodoh; konyol"
+    ],
+    "ex": [
+      "Bodoh sekali aku meninggalkan payungku di rumah.",
+      "Menyebut siswa bodoh dapat merusak rasa percaya diri mereka dan membuat mereka enggan bertanya di kelas."
+    ],
+    "col": [
+      "kesalahan bodoh",
+      "ide konyol",
+      "merasa bodoh"
+    ],
+    "tip": "Menyebut seseorang stupid bersifat menghina, jadi hindari memakainya untuk menilai orang lain secara langsung."
+  },
+  "ever": {
+    "src": "c1c2c1551320",
+    "senses": [
+      "pernah; kapan pun",
+      "terus-menerus; senantiasa",
+      "sebenarnya; gerangan"
+    ],
+    "ex": [
+      "Pernahkah kamu melihat matahari terbit dari gunung?",
+      "Transportasi umum kini lebih penting dari kapan pun sebelumnya seiring kota-kota yang terus berkembang menghadapi kemacetan dan polusi udara."
+    ],
+    "col": [
+      "sejak saat itu",
+      "hampir tidak pernah",
+      "lebih dari sebelumnya",
+      "permintaan yang terus meningkat"
+    ],
+    "tip": "Untuk menanyakan pengalaman, gunakan pola Have you ever…. Jangan mengganti always dengan ever dalam kalimat positif biasa."
+  },
+  "happiness": {
+    "src": "a32dbf484f8c",
+    "senses": [
+      "kebahagiaan"
+    ],
+    "ex": [
+      "Wajahnya berseri penuh kebahagiaan saat anak anjing itu tiba.",
+      "Hubungan sosial yang kuat sering kali lebih berkontribusi pada kebahagiaan jangka panjang dibandingkan pembelian barang-barang mahal."
+    ],
+    "col": [
+      "kebahagiaan yang langgeng",
+      "kebahagiaan pribadi",
+      "membawa kebahagiaan",
+      "rasa bahagia"
+    ],
+    "tip": "happiness adalah kata benda yang tidak dapat dihitung, jadi jangan tambahkan a di depannya."
+  },
+  "granddaughter": {
+    "src": "9be28098a141",
+    "senses": [
+      "cucu perempuan"
+    ],
+    "ex": [
+      "Cucu perempuannya membawa bunga segar saat berkunjung pada hari Minggu.",
+      "Kontak rutin dengan cucu perempuan atau cucu laki-laki dapat membantu lansia merasa lebih terhubung dengan kehidupan keluarga."
+    ],
+    "col": [
+      "cucu perempuan bungsu",
+      "ulang tahun cucu perempuan"
+    ],
+    "tip": "granddaughter berarti 'cucu perempuan', baik dari pihak anak laki-laki maupun anak perempuan; padanan laki-lakinya adalah grandson."
+  },
+  "passenger": {
+    "src": "46437738cab9",
+    "senses": [
+      "penumpang"
+    ],
+    "ex": [
+      "Seorang penumpang meninggalkan payung biru di dalam bus.",
+      "Peningkatan layanan kereta api dapat menambah jumlah penumpang dan mengurangi ketergantungan pada mobil pribadi."
+    ],
+    "col": [
+      "kereta penumpang",
+      "kursi penumpang",
+      "jumlah penumpang"
+    ],
+    "tip": "passenger hanya merujuk pada orang yang menumpang kendaraan, tidak termasuk pengemudi atau awak kendaraan."
+  },
+  "article": {
+    "src": "793e8eb36d21",
+    "senses": [
+      "artikel; tulisan",
+      "barang; benda",
+      "kata sandang; artikula"
+    ],
+    "ex": [
+      "Aku membaca artikel menarik tentang menanam tomat di dalam ruangan.",
+      "Artikel tersebut mengkaji bagaimana akses terhadap ruang terbuka hijau memengaruhi kesehatan mental di kota-kota berpenduduk padat."
+    ],
+    "col": [
+      "artikel koran",
+      "menulis artikel",
+      "sepotong pakaian",
+      "kata sandang tentu"
+    ],
+    "tip": "Selain berarti 'artikel', article juga dipakai untuk menyebut satuan barang, misalnya an article of clothing untuk 'sepotong pakaian'."
+  },
+  "homepage": {
+    "src": "dced20f01330",
+    "senses": [
+      "beranda; halaman utama"
+    ],
+    "ex": [
+      "Halaman utama situs perpustakaan itu menampilkan foto ruang baca barunya.",
+      "Halaman utama universitas sebaiknya menyediakan akses yang jelas ke informasi mata kuliah, panduan pendaftaran, dan layanan dukungan bagi mahasiswa internasional."
+    ],
+    "col": [
+      "beranda situs web",
+      "desain halaman utama",
+      "mengunjungi beranda"
+    ],
+    "tip": "homepage juga dapat ditulis terpisah sebagai home page, dan hanya merujuk pada halaman utama, bukan sembarang halaman di sebuah situs web."
+  },
+  "percent": {
+    "src": "252ea971ea45",
+    "senses": [
+      "persen"
+    ],
+    "ex": [
+      "Aku menghemat dua puluh persen saat membeli mantel musim dingin baruku.",
+      "Hampir empat puluh persen warga yang disurvei mendukung pengalokasian lebih banyak dana publik untuk infrastruktur bersepeda."
+    ],
+    "col": [
+      "sepuluh persen dari",
+      "kenaikan lima persen",
+      "seratus persen"
+    ],
+    "tip": "Dalam bahasa Inggris UK juga ditulis per cent; gunakan percent untuk menyatakan persentase spesifik."
+  },
+  "teenager": {
+    "src": "314f825ef80b",
+    "senses": [
+      "remaja"
+    ],
+    "ex": [
+      "Saat remaja, aku bersepeda ke sekolah setiap hari.",
+      "Sekolah sebaiknya menyediakan ruang bagi para remaja untuk membahas kekhawatiran mereka dan menerima dukungan dari staf terlatih."
+    ],
+    "col": [
+      "remaja awal",
+      "saat remaja",
+      "kebutuhan remaja"
+    ],
+    "tip": "Merujuk khusus pada orang berusia 13 hingga 19 tahun, bukan semua anak di bawah umur."
+  },
+  "direction": {
+    "src": "f387967e1700",
+    "senses": [
+      "arah; arah perkembangan",
+      "petunjuk arah; petunjuk penggunaan",
+      "arahan; bimbingan"
+    ],
+    "ex": [
+      "Anjing itu tiba-tiba berlari ke arah yang berlawanan.",
+      "Investasi pemerintah dapat memengaruhi arah perkembangan teknologi dengan mendukung penelitian sumber energi yang lebih bersih."
+    ],
+    "col": [
+      "ke arah yang berlawanan",
+      "bertanya arah",
+      "mengikuti petunjuk",
+      "di bawah arahan"
+    ],
+    "tip": "Untuk arti 'petunjuk arah' atau 'petunjuk penggunaan', biasanya digunakan bentuk jamak directions."
+  },
+  "instead": {
+    "src": "2c2af513b1b1",
+    "senses": [
+      "sebagai gantinya; sebaliknya"
+    ],
+    "ex": [
+      "Kafenya tutup, jadi kami pulang saja sebagai gantinya.",
+      "Alih-alih memperlebar jalan, kota-kota sebaiknya berinvestasi pada transportasi umum untuk mengurangi kemacetan dan polusi."
+    ],
+    "col": [
+      "alih-alih; bukan",
+      "pergi sebagai gantinya",
+      "menggunakan sesuatu sebagai gantinya"
+    ],
+    "tip": "instead dapat berdiri sendiri sebagai kata keterangan; instead of diikuti kata benda atau verb-ing."
+  },
+  "amazing": {
+    "src": "aac933180c02",
+    "senses": [
+      "menakjubkan; luar biasa"
+    ],
+    "ex": [
+      "Pemandangan dari gunung itu benar-benar menakjubkan.",
+      "Penelitian medis terkini telah menghasilkan capaian yang luar biasa, memberi harapan baru bagi pasien dengan penyakit yang sebelumnya tidak dapat disembuhkan."
+    ],
+    "col": [
+      "benar-benar menakjubkan",
+      "hasil yang menakjubkan",
+      "pengalaman yang luar biasa"
+    ],
+    "tip": "amazing menggambarkan sesuatu yang menakjubkan, sedangkan amazed menggambarkan perasaan seseorang."
+  },
+  "housewife": {
+    "src": "b99353992afc",
+    "senses": [
+      "ibu rumah tangga"
+    ],
+    "ex": [
+      "Sebagai ibu rumah tangga, dia mengurus rumah tangga yang sibuk.",
+      "Pekerjaan tak berbayar seorang ibu rumah tangga berkontribusi pada kesejahteraan keluarga, tetapi sering tidak dimasukkan dalam statistik ekonomi."
+    ],
+    "col": [
+      "ibu rumah tangga penuh waktu",
+      "menjadi ibu rumah tangga"
+    ],
+    "tip": "Bentuk jamaknya adalah housewives. Istilah homemaker bersifat netral gender."
+  },
+  "owner": {
+    "src": "71acae4c7dea",
+    "senses": [
+      "pemilik"
+    ],
+    "ex": [
+      "Pemilik toko roti itu menyapa kami setiap pagi.",
+      "Pemilik properti sebaiknya merawat bangunan mereka untuk memastikan keselamatan penyewa dan warga sekitar."
+    ],
+    "col": [
+      "pemilik usaha",
+      "pemilik properti",
+      "pemilik sah"
+    ],
+    "tip": "Untuk menyatakan pemilik sesuatu, gunakan pola the owner of diikuti kata benda."
+  },
+  "dish": {
+    "src": "ba89c5f1c26b",
+    "senses": [
+      "piring; wadah saji",
+      "hidangan; masakan",
+      "peralatan makan (jamak)"
+    ],
+    "ex": [
+      "Tolong taruh stroberi itu di piring biru itu.",
+      "Hidangan tradisional dapat menarik wisatawan mancanegara sekaligus membantu masyarakat setempat melestarikan budaya kuliner khas mereka."
+    ],
+    "col": [
+      "piring saji",
+      "hidangan tradisional",
+      "mencuci piring",
+      "hidangan utama"
+    ],
+    "tip": "a dish dapat berarti 'hidangan', sedangkan do the dishes berarti 'mencuci piring dan peralatan makan'."
+  },
+  "quite": {
+    "src": "1e64bca84b49",
+    "senses": [
+      "cukup; lumayan",
+      "benar-benar; sepenuhnya"
+    ],
+    "ex": [
+      "Supnya cukup pedas, tapi aku suka.",
+      "Meskipun bersepeda cukup populer di kalangan pelajar, infrastruktur yang kurang memadai menghalangi banyak komuter memilih moda berkelanjutan ini."
+    ],
+    "col": [
+      "cukup bagus",
+      "cukup banyak",
+      "benar-benar berbeda",
+      "tidak sepenuhnya; belum sepenuhnya"
+    ],
+    "tip": "Maknanya bergantung pada kata sifat setelahnya: quite good berarti 'cukup bagus', sedangkan quite impossible berarti 'benar-benar mustahil'."
+  },
+  "gram": {
+    "src": "71ccc0a157b7",
+    "senses": [
+      "gram"
+    ],
+    "ex": [
+      "Tambahkan satu gram garam lalu aduk supnya.",
+      "Membandingkan kandungan gizi per gram dapat membantu konsumen membuat pilihan yang lebih bijak terhadap makanan kemasan."
+    ],
+    "col": [
+      "satu gram garam",
+      "per gram",
+      "menimbang dalam satuan gram"
+    ],
+    "tip": "Simbolnya adalah g dan bentuk jamaknya grams. Dalam bahasa Inggris UK, kata ini kadang dieja gramme."
+  },
+  "cookie": {
+    "src": "698d05025256",
+    "senses": [
+      "kue kering; kukis",
+      "kuki; cookie (data situs web)"
+    ],
+    "ex": [
+      "Masih tersisa satu kue kering cokelat di stoples.",
+      "Situs web sering menggunakan cookie untuk mengingat preferensi pengguna, tetapi sebagian juga melacak perilaku penelusuran."
+    ],
+    "col": [
+      "kue kering cokelat cip",
+      "stoples kue kering",
+      "menerima cookie",
+      "menghapus cookie"
+    ],
+    "tip": "Dalam bahasa Inggris US, cookie merujuk pada kue kering (di UK umumnya disebut biscuit). Pada situs web, cookie berbeda dari berkas cache."
+  },
+  "missing": {
+    "src": "fa0f9be8fe6b",
+    "senses": [
+      "hilang; tidak ditemukan",
+      "kurang; hilang (bagian atau data)"
+    ],
+    "ex": [
+      "Kami menemukan anak kucing yang hilang itu tertidur di belakang sofa.",
+      "Data yang hilang dapat melemahkan keandalan temuan penelitian dan menyebabkan pembuat kebijakan menarik kesimpulan yang tidak akurat."
+    ],
+    "col": [
+      "menghilang",
+      "orang hilang",
+      "data yang hilang",
+      "bagian yang hilang"
+    ],
+    "tip": "missing adalah kata sifat yang berarti 'hilang' atau 'kurang'; gunakan be missing from untuk menyatakan sesuatu tidak ada di suatu tempat."
+  },
+  "left-hand": {
+    "src": "a91ca91e7fb6",
+    "senses": [
+      "sebelah kiri; sisi kiri"
+    ],
+    "ex": [
+      "Simpan tiketmu di saku sebelah kiri jaketmu.",
+      "Memisahkan pesepeda dari kendaraan di lajur sebelah kiri dapat membuat jalan yang ramai ini lebih aman bagi semua orang."
+    ],
+    "col": [
+      "sisi kiri",
+      "sudut sebelah kiri",
+      "lajur sebelah kiri"
+    ],
+    "tip": "left-hand berarti 'sebelah kiri', sedangkan left-handed berarti 'kidal'."
+  },
+  "pocket": {
+    "src": "7af0df17380c",
+    "senses": [
+      "saku; kantong",
+      "mengantongi; menggelapkan (uang)",
+      "berukuran saku"
+    ],
+    "ex": [
+      "Aku menemukan kunciku yang hilang di saku mantelku.",
+      "Kamus saku tetap berguna bagi pembelajar bahasa ketika akses internet tidak tersedia atau tidak stabil."
+    ],
+    "col": [
+      "saku mantel",
+      "uang saku",
+      "merugi; keluar biaya sendiri",
+      "kamus saku"
+    ],
+    "tip": "pocket money berarti 'uang saku' dan umum dipakai dalam bahasa Inggris UK."
+  },
+  "total": {
+    "src": "97f832ccb41f",
+    "senses": [
+      "keseluruhan; total; sepenuhnya",
+      "jumlah total; keseluruhan",
+      "berjumlah; menjumlahkan"
+    ],
+    "ex": [
+      "Total biaya sudah termasuk sarapan dan tiket bus.",
+      "Meningkatkan insulasi rumah dapat mengurangi konsumsi energi keseluruhan sekaligus membuat hunian lebih nyaman sepanjang tahun."
+    ],
+    "col": [
+      "biaya total",
+      "secara keseluruhan; totalnya",
+      "sejumlah; total sebesar",
+      "konsumsi energi total"
+    ],
+    "tip": "in total berarti 'secara keseluruhan', sedangkan kata keterangan totally berarti 'sepenuhnya'."
+  },
+  "soldier": {
+    "src": "dd596e2f4908",
+    "senses": [
+      "prajurit; tentara"
+    ],
+    "ex": [
+      "Prajurit itu membantu mengangkut pasokan melintasi jalan yang tergenang banjir.",
+      "Para prajurit dapat mendukung layanan darurat dengan menyalurkan makanan dan menyelamatkan warga setelah bencana alam besar."
+    ],
+    "col": [
+      "bertugas sebagai prajurit",
+      "prajurit profesional",
+      "melatih prajurit"
+    ],
+    "tip": "Umumnya merujuk pada anggota angkatan darat; anggota angkatan laut disebut sailor dan angkatan udara disebut airman."
+  },
+  "biscuit": {
+    "src": "6b60cec83d5d",
+    "senses": [
+      "biskuit (Inggris UK)",
+      "roti bundar lembut (Inggris US)"
+    ],
+    "ex": [
+      "Dia mencelupkan biskuit ke dalam teh hangatnya.",
+      "Mengganti biskuit tinggi gula dengan buah segar dapat membantu anak-anak membentuk kebiasaan makan yang lebih sehat seiring waktu."
+    ],
+    "col": [
+      "biskuit cokelat",
+      "sebungkus biskuit",
+      "kaleng biskuit"
+    ],
+    "tip": "Di UK, biscuit berarti 'biskuit' (padanan cookie di US), sedangkan di US, biscuit merujuk pada roti bundar lembut tanpa ragi."
+  },
+  "african": {
+    "src": "765a49349c5b",
+    "senses": [
+      "Afrika; berasal dari Afrika",
+      "orang Afrika"
+    ],
+    "ex": [
+      "Kami melihat beberapa gajah Afrika di tepi kubangan air yang berlumpur.",
+      "Banyak negara Afrika berinvestasi pada energi surya untuk meningkatkan akses listrik di komunitas pedesaan terpencil."
+    ],
+    "col": [
+      "negara-negara Afrika",
+      "satwa liar Afrika",
+      "bahasa-bahasa Afrika"
+    ],
+    "tip": "Huruf pertamanya selalu ditulis kapital. Kata ini merujuk pada asal geografis dari benua Afrika, bukan warna kulit."
+  },
+  "gallery": {
+    "src": "1137f86cccc0",
+    "senses": [
+      "galeri seni; ruang pamer",
+      "balkon penonton; ruang pengunjung",
+      "galeri foto; kumpulan gambar"
+    ],
+    "ex": [
+      "Kami menghabiskan sore yang hujan dengan menjelajahi galeri seni setempat.",
+      "Akses gratis ke galeri seni publik dapat membuat seni rupa lebih terjangkau bagi masyarakat dari berbagai latar belakang ekonomi."
+    ],
+    "col": [
+      "galeri seni",
+      "galeri publik; ruang pengunjung",
+      "galeri foto"
+    ],
+    "tip": "gallery berfokus pada pameran karya seni, sedangkan museum memamerkan benda yang lebih beragam seperti sejarah dan sains."
+  },
+  "fat": {
+    "src": "8c0375e350c8",
+    "senses": [
+      "lemak; minyak",
+      "gemuk; berlemak"
+    ],
+    "ex": [
+      "Biarkan supnya dingin dulu, lalu buang lemaknya.",
+      "Meskipun tubuh membutuhkan sejumlah lemak, konsumsi berlebihan dapat meningkatkan risiko gangguan kesehatan tertentu."
+    ],
+    "col": [
+      "lemak tubuh",
+      "lemak jenuh",
+      "rendah lemak"
+    ],
+    "tip": "Menyebut seseorang fat bisa terasa menyinggung; dalam konteks kesehatan, lebih sopan menggunakan overweight."
+  },
+  "sale": {
+    "src": "099c9903e44b",
+    "senses": [
+      "penjualan",
+      "obral; diskon",
+      "hasil penjualan; volume penjualan"
+    ],
+    "ex": [
+      "Aku membeli sepatu bot ini saat obral musim dingin.",
+      "Penjualan pangan produksi lokal dapat mendukung petani sekaligus mengurangi emisi yang berkaitan dengan transportasi jarak jauh."
+    ],
+    "col": [
+      "dijual",
+      "sedang dijual; sedang obral",
+      "angka penjualan",
+      "obral cuci gudang"
+    ],
+    "tip": "Gunakan for sale untuk barang yang dijual, sedangkan on sale sering berarti sedang diskon atau obral. Untuk hasil atau angka penjualan, biasanya dipakai bentuk jamak sales."
+  },
+  "skiing": {
+    "src": "48473e8ccdff",
+    "senses": [
+      "ski; olahraga ski"
+    ],
+    "ex": [
+      "Kami bermain ski bersama selama liburan musim dingin.",
+      "Olahraga ski menarik wisatawan musim dingin ke kawasan pegunungan, menciptakan lapangan kerja musiman tetapi meningkatkan kebutuhan air."
+    ],
+    "col": [
+      "pergi bermain ski",
+      "ski lintas alam",
+      "ski lereng",
+      "kursus ski"
+    ],
+    "tip": "Aktivitas bermain ski menggunakan frasa go skiing. Untuk ski air, gunakan water skiing."
+  },
+  "password": {
+    "src": "2241e88d0afa",
+    "senses": [
+      "kata sandi"
+    ],
+    "ex": [
+      "Aku lupa kata sandiku sehingga tidak bisa membuka akunku.",
+      "Menggunakan kata sandi yang berbeda untuk setiap akun dapat mengurangi risiko pencurian informasi pribadi."
+    ],
+    "col": [
+      "kata sandi yang kuat",
+      "mengatur ulang kata sandi",
+      "memasukkan kata sandi",
+      "perlindungan kata sandi"
+    ],
+    "tip": "password berarti 'kata sandi' berupa huruf atau campuran karakter, sedangkan passcode umumnya merujuk pada kode angka."
+  },
+  "postbox": {
+    "src": "e42e0a49d8da",
+    "senses": [
+      "kotak pos; bis surat"
+    ],
+    "ex": [
+      "Aku memasukkan kartu ulang tahun itu ke kotak pos di luar.",
+      "Menyediakan kotak pos dalam jarak berjalan kaki membantu warga tanpa akses internet tetap terhubung dengan layanan penting."
+    ],
+    "col": [
+      "kotak pos terdekat",
+      "memasukkan sesuatu ke kotak pos"
+    ],
+    "tip": "Dalam bahasa Inggris Britania, kotak surat umum disebut postbox, sedangkan dalam bahasa Inggris Amerika umumnya disebut mailbox."
+  },
+  "ending": {
+    "src": "6f19136e4469",
+    "senses": [
+      "bagian akhir; akhir cerita; penutup",
+      "akhiran kata"
+    ],
+    "ex": [
+      "Film itu punya akhir cerita yang ternyata ceria bagi semua orang.",
+      "Bagian akhir yang ambigu dapat mendorong pembaca mempertanyakan asumsi mereka dan mempertimbangkan penafsiran lain dari sebuah novel."
+    ],
+    "col": [
+      "akhir yang bahagia",
+      "akhir yang mengejutkan",
+      "akhiran kata kerja"
+    ],
+    "tip": "Gunakan ending untuk akhir sebuah cerita atau film, sedangkan frasa at the end berarti 'di bagian akhir' atau 'pada akhirnya'."
+  },
+  "support": {
+    "src": "d0cc0aa7d025",
+    "senses": [
+      "mendukung; membantu; menafkahi",
+      "menopang; menyangga",
+      "dukungan; bantuan; penopang"
+    ],
+    "ex": [
+      "Saudara perempuanku mendukungku setiap kali aku mencoba hal baru.",
+      "Pemerintah sebaiknya memberikan dukungan finansial bagi usaha kecil yang menciptakan lapangan kerja di komunitas kurang mampu secara ekonomi."
+    ],
+    "col": [
+      "dukungan finansial",
+      "menafkahi keluarga",
+      "mendukung sebuah argumen",
+      "dukungan emosional"
+    ],
+    "tip": "Sebagai kata kerja, support langsung diikuti objek tanpa preposisi. Sebagai kata benda, sering diikuti preposisi for, seperti support for."
+  },
+  "helicopter": {
+    "src": "6111c215ce73",
+    "senses": [
+      "helikopter"
+    ],
+    "ex": [
+      "Sebuah helikopter mendarat di lapangan di belakang rumah kami.",
+      "Helikopter penyelamat dapat menjangkau komunitas terisolasi ketika banjir membuat jalan tidak aman bagi kendaraan darurat."
+    ],
+    "col": [
+      "helikopter penyelamat",
+      "pilot helikopter",
+      "naik helikopter; dengan helikopter"
+    ],
+    "tip": "Untuk menyatakan 'naik helikopter', gunakan by helicopter tanpa kata sandang a atau the di tengahnya."
+  },
+  "untidy": {
+    "src": "b3f0fd8105be",
+    "senses": [
+      "berantakan; tidak rapi",
+      "tidak teratur (tentang orang); kurang rapi"
+    ],
+    "ex": [
+      "Mejanya yang berantakan penuh dengan cangkir dan buku catatan.",
+      "Ruang kerja bersama dapat cepat menjadi berantakan kecuali karyawan bertanggung jawab menjaga area bersama tetap bersih dan teratur."
+    ],
+    "col": [
+      "kamar yang berantakan",
+      "meja yang berantakan",
+      "tulisan tangan yang tidak rapi"
+    ],
+    "tip": "untidy menekankan kondisi tidak rapi atau berantakan, bukan berarti 'kotor' seperti dirty."
+  },
+  "soccer": {
+    "src": "0d35a4eddf62",
+    "senses": [
+      "sepak bola"
+    ],
+    "ex": [
+      "Kami bermain sepak bola di taman setiap Sabtu pagi.",
+      "Klub sepak bola komunitas menyediakan olahraga yang terjangkau dan membantu kaum muda mengembangkan keterampilan kerja sama tim di luar kelas."
+    ],
+    "col": [
+      "bermain sepak bola",
+      "tim sepak bola",
+      "lapangan sepak bola",
+      "pertandingan sepak bola"
+    ],
+    "tip": "Dalam bahasa Inggris Amerika dipakai soccer, sedangkan dalam bahasa Inggris Britania umumnya disebut football."
+  },
+  "boot": {
+    "src": "7d942d5811b6",
+    "senses": [
+      "sepatu bot",
+      "bagasi mobil",
+      "menyalakan (komputer); memulai sistem"
+    ],
+    "ex": [
+      "Sepatu botku membuat kakiku tetap kering saat hujan.",
+      "Sepatu bot pelindung sangat penting bagi pekerja konstruksi karena dapat mengurangi risiko cedera kaki yang serius."
+    ],
+    "col": [
+      "sepasang sepatu bot",
+      "sepatu bot jalan kaki",
+      "bagasi mobil",
+      "menyalakan komputer"
+    ],
+    "tip": "Untuk arti 'bagasi mobil', bahasa Inggris Britania memakai boot, sedangkan bahasa Inggris Amerika memakai trunk."
+  },
+  "ring": {
+    "src": "bea8a2b8f797",
+    "senses": [
+      "cincin; lingkaran",
+      "berdering; membunyikan bel",
+      "menelepon"
+    ],
+    "ex": [
+      "Dia menyelipkan cincin perak itu ke jarinya.",
+      "Penumpang sebaiknya membisukan ponsel mereka karena perangkat yang berdering berulang kali dapat mengganggu orang lain di transportasi umum."
+    ],
+    "col": [
+      "cincin kawin",
+      "membunyikan bel pintu",
+      "menelepon seseorang",
+      "lingkaran pepohonan"
+    ],
+    "tip": "Sebagai kata kerja berarti 'berdering' atau 'menelepon', bentuk lampau ring adalah rang dan bentuk ketiganya rung."
+  },
+  "heating": {
+    "src": "26e92da2a348",
+    "senses": [
+      "pemanas ruangan; sistem pemanas",
+      "pemanasan"
+    ],
+    "ex": [
+      "Kami menyalakan pemanas ruangan saat malam mulai dingin.",
+      "Meningkatkan insulasi rumah dapat mengurangi biaya pemanas ruangan dan menurunkan dampak lingkungan dari konsumsi energi rumah tangga."
+    ],
+    "col": [
+      "pemanas terpusat",
+      "pemanas bawah lantai",
+      "tagihan pemanas",
+      "sistem pemanas"
+    ],
+    "tip": "Dalam arti sistem pemanas ruangan, heating tidak dapat dihitung, misalnya turn on the heating."
+  },
+  "smoke": {
+    "src": "4dc68ba69b47",
+    "senses": [
+      "asap",
+      "merokok",
+      "berasap; mengeluarkan asap"
+    ],
+    "ex": [
+      "Asap hitam mengepul dari roti panggang di dapur.",
+      "Asap dari kebakaran hutan dapat menurunkan kualitas udara di kota-kota yang berjarak ratusan kilometer."
+    ],
+    "col": [
+      "asap tebal",
+      "alarm asap",
+      "mengisap rokok",
+      "mengeluarkan asap"
+    ],
+    "tip": "Sebagai kata benda berarti 'asap', smoke tidak dapat dihitung. Bentuk kata sifatnya adalah smoky yang berarti 'penuh asap' atau 'berasap'."
+  },
+  "recording": {
+    "src": "9f92614d6019",
+    "senses": [
+      "rekaman",
+      "perekaman; pencatatan"
+    ],
+    "ex": [
+      "Kami mendengarkan rekaman suara burung saat sarapan.",
+      "Akses terhadap rekaman kuliah memungkinkan mahasiswa meninjau kembali konsep yang sulit sesuai kecepatan mereka sendiri."
+    ],
+    "col": [
+      "membuat rekaman",
+      "studio rekaman",
+      "rekaman audio",
+      "pencatatan yang akurat"
+    ],
+    "tip": "recording dapat dihitung saat berarti hasil 'rekaman' (a recording), tetapi tidak dapat dihitung saat merujuk pada proses 'perekaman'."
+  },
+  "non-smoking": {
+    "src": "b5ad172bc40a",
+    "senses": [
+      "bebas rokok; dilarang merokok",
+      "tidak merokok"
+    ],
+    "ex": [
+      "Kami meminta kamar bebas rokok di bagian resepsionis.",
+      "Area bebas rokok di gedung-gedung publik membantu melindungi pengunjung dan karyawan dari paparan asap rokok."
+    ],
+    "col": [
+      "kamar bebas rokok",
+      "area bebas rokok",
+      "keluarga yang tidak merokok"
+    ],
+    "tip": "non-smoking dapat dipakai untuk tempat yang bebas rokok maupun orang yang tidak merokok."
+  },
+  "postcode": {
+    "src": "fe9e2c912019",
+    "senses": [
+      "kode pos"
+    ],
+    "ex": [
+      "Tolong sertakan kode posmu saat mengisi formulir itu.",
+      "Para peneliti menggunakan data kode pos untuk membandingkan akses transportasi umum di berbagai kawasan permukiman."
+    ],
+    "col": [
+      "memasukkan kode pos",
+      "wilayah kode pos",
+      "pencarian kode pos"
+    ],
+    "tip": "Dalam bahasa Inggris Britania digunakan postcode, sedangkan dalam bahasa Inggris Amerika umumnya disebut ZIP code."
+  },
+  "blonde": {
+    "src": "7acaba9b41dc",
+    "senses": [
+      "berambut pirang; pirang",
+      "perempuan berambut pirang"
+    ],
+    "ex": [
+      "Rambut pirangnya berkilau terang di bawah sinar matahari sore.",
+      "Film yang berulang kali mengaitkan rambut pirang dengan kepribadian tertentu dapat memperkuat stereotip yang tidak adil tentang penampilan."
+    ],
+    "col": [
+      "rambut pirang",
+      "berambut pirang alami",
+      "pirang platina"
+    ],
+    "tip": "Ejaan blonde umumnya dipakai untuk perempuan, sedangkan blond lebih sering dipakai untuk laki-laki."
+  },
+  "lend": {
+    "src": "7415194128f6",
+    "senses": [
+      "meminjamkan",
+      "memberikan; menambah"
+    ],
+    "ex": [
+      "Bolehkah kamu meminjamkan payungmu sampai besok?",
+      "Bank lokal dapat meminjamkan uang kepada usaha kecil untuk berinvestasi dalam metode produksi yang lebih bersih."
+    ],
+    "col": [
+      "meminjamkan sesuatu kepada seseorang",
+      "meminjamkan uang kepada",
+      "memberikan dukungan kepada",
+      "membantu; mengulurkan tangan"
+    ],
+    "tip": "Jangan tertukar dengan borrow: lend berarti 'meminjamkan', sedangkan borrow berarti 'meminjam'. Bentuk lampau dan ketiganya adalah lent."
+  },
+  "sandal": {
+    "src": "be06ea9f17f2",
+    "senses": [
+      "sandal"
+    ],
+    "ex": [
+      "Sebuah batu kecil terselip di dalam sandalku.",
+      "Di daerah beriklim hangat, sandal populer karena desainnya yang terbuka memungkinkan udara bersirkulasi di sekitar kaki."
+    ],
+    "col": [
+      "sepasang sandal",
+      "sandal kulit",
+      "sandal datar"
+    ],
+    "tip": "sandal merujuk pada satu buah sandal; untuk sepasang, gunakan bentuk jamak sandals atau a pair of sandals."
+  },
+  "interest": {
+    "src": "35a42baf41f3",
+    "senses": [
+      "minat; ketertarikan",
+      "bunga (keuangan)",
+      "menarik minat; membuat tertarik"
+    ],
+    "ex": [
+      "Minatku pada memasak berawal dari dapur nenekku.",
+      "Sekolah dapat menumbuhkan minat terhadap sains dengan memberi siswa kesempatan melakukan eksperimen dan mengeksplorasi masalah praktis."
+    ],
+    "col": [
+      "menaruh minat pada",
+      "menumbuhkan minat",
+      "suku bunga",
+      "membayar bunga"
+    ],
+    "tip": "Untuk menyatakan minat pada sesuatu, gunakan preposisi in (interest in). Bentuk jamak interests dipakai untuk berbagai hobi atau kepentingan."
+  },
+  "dead": {
+    "src": "f55afcb1ab4f",
+    "senses": [
+      "mati; tak bernyawa",
+      "habis daya; tidak berfungsi",
+      "sepenuhnya; tepat"
+    ],
+    "ex": [
+      "Kami membuang bunga-bunga yang mati dari pot di balkon.",
+      "Membiarkan pohon mati di hutan dapat mendukung keanekaragaman hayati dengan menyediakan habitat bagi serangga dan hewan kecil."
+    ],
+    "col": [
+      "daun kering",
+      "baterai habis",
+      "kesunyian total",
+      "tepat di tengah"
+    ],
+    "tip": "dead adalah kata sifat untuk keadaan, die adalah kata kerja, sedangkan death adalah kata benda."
+  },
+  "duck": {
+    "src": "470eaf222a28",
+    "senses": [
+      "bebek; itik; daging bebek",
+      "menunduk; merunduk",
+      "menghindari; mengelak"
+    ],
+    "ex": [
+      "Seekor bebek berenang melewati kami bersama beberapa anak bebek yang mungil.",
+      "Taman kota dengan kolam yang terjaga menyediakan habitat berharga bagi bebek dan satwa liar lainnya sepanjang tahun."
+    ],
+    "col": [
+      "bebek liar",
+      "bebek panggang",
+      "menundukkan kepala dengan cepat",
+      "menghindari pertanyaan"
+    ],
+    "tip": "duck dapat dihitung saat berarti 'bebek' sebagai hewan, tetapi tidak dapat dihitung saat berarti 'daging bebek'."
+  },
+  "mean": {
+    "src": "439ddcfbcc31",
+    "senses": [
+      "berarti; bermaksud; menandakan",
+      "jahat; pelit; kikir",
+      "rata-rata; rerata"
+    ],
+    "ex": [
+      "Aku tidak bermaksud membiarkanmu menunggu di luar.",
+      "Harga energi yang lebih tinggi dapat berarti bahwa rumah tangga berpenghasilan rendah memiliki lebih sedikit uang untuk kebutuhan pokok lainnya."
+    ],
+    "col": [
+      "bermaksud melakukan sesuatu",
+      "berarti melakukan sesuatu",
+      "nilai rata-rata",
+      "bersikap jahat kepada seseorang"
+    ],
+    "tip": "mean to do berarti 'bermaksud melakukan', sedangkan mean doing berarti 'berarti melakukan'."
+  },
+  "dream": {
+    "src": "01b8711df0f6",
+    "senses": [
+      "mimpi",
+      "impian; cita-cita",
+      "bermimpi; mengimpikan"
+    ],
+    "ex": [
+      "Semalam aku bermimpi terbang melintasi pegunungan.",
+      "Akses terhadap pendidikan yang terjangkau memungkinkan lebih banyak anak muda mengejar impian mereka untuk memasuki profesi terampil."
+    ],
+    "col": [
+      "bermimpi",
+      "mengejar impian",
+      "bermimpi menjadi",
+      "impian yang menjadi kenyataan"
+    ],
+    "tip": "dream of dan dream about diikuti kata benda atau verb-ing. Bentuk lampaunya bisa dreamt atau dreamed."
+  },
+  "regular": {
+    "src": "414a603667fc",
+    "senses": [
+      "teratur; rutin; berkala",
+      "beraturan; merata",
+      "pelanggan tetap; pengunjung tetap"
+    ],
+    "ex": [
+      "Anjing kami perlu jalan-jalan secara teratur agar tetap senang dan sehat.",
+      "Olahraga teratur dapat mengurangi risiko penyakit kronis dan meningkatkan kesejahteraan secara keseluruhan pada lansia."
+    ],
+    "col": [
+      "olahraga teratur",
+      "secara berkala",
+      "pelanggan tetap",
+      "pola beraturan"
+    ],
+    "tip": "regular menekankan sesuatu yang teratur atau rutin, berbeda dengan continuous yang berarti berlangsung terus-menerus tanpa henti."
+  },
+  "stairs": {
+    "src": "4ab2f7f6e1e7",
+    "senses": [
+      "tangga; anak tangga"
+    ],
+    "ex": [
+      "Kami mengangkat koper berat itu menaiki tangga yang sempit.",
+      "Gedung publik sebaiknya menyediakan lift di samping tangga untuk memastikan akses yang setara bagi penyandang keterbatasan mobilitas."
+    ],
+    "col": [
+      "menaiki tangga",
+      "satu deret tangga",
+      "menggunakan tangga"
+    ],
+    "tip": "stairs selalu berbentuk jamak dan memakai kata kerja jamak. Untuk menyebut satu deret tangga, gunakan a flight of stairs."
+  },
+  "accept": {
+    "src": "905d53670e04",
+    "senses": [
+      "menerima; menyetujui",
+      "mengakui; menerima (kenyataan)",
+      "memikul; menerima (keadaan)"
+    ],
+    "ex": [
+      "Aku dengan senang hati menerima undangannya untuk makan malam pada hari Sabtu.",
+      "Pemerintah harus memikul tanggung jawab untuk memastikan semua anak memperoleh akses pendidikan dasar."
+    ],
+    "col": [
+      "menerima tawaran",
+      "memikul tanggung jawab",
+      "menerima undangan",
+      "mengakui bahwa"
+    ],
+    "tip": "accept berarti bersedia menerima sesuatu, berbeda dengan receive yang hanya berarti sekadar menerima atau mendapatkan."
+  },
+  "abroad": {
+    "src": "c92a57b1a944",
+    "senses": [
+      "di luar negeri; ke luar negeri"
+    ],
+    "ex": [
+      "Kakak perempuanku pindah ke luar negeri dan sekarang tinggal dekat laut.",
+      "Belajar di luar negeri dapat membantu mahasiswa mengembangkan kemandirian dan memahami budaya lain dengan lebih baik."
+    ],
+    "col": [
+      "belajar di luar negeri",
+      "pergi ke luar negeri",
+      "tinggal di luar negeri",
+      "bepergian ke luar negeri"
+    ],
+    "tip": "abroad adalah kata keterangan, jadi jangan tambahkan preposisi to: gunakan go abroad, bukan go to abroad."
+  },
+  "attend": {
+    "src": "d9fa42709901",
+    "senses": [
+      "menghadiri; mengikuti; bersekolah",
+      "menangani; mengurus; merawat"
+    ],
+    "ex": [
+      "Kakak perempuanku mengikuti kelas tari setiap Sabtu pagi.",
+      "Mahasiswa yang menghadiri kuliah secara teratur lebih mungkin memahami konsep yang sulit dan menyelesaikan tugas dengan baik."
+    ],
+    "col": [
+      "menghadiri rapat",
+      "bersekolah",
+      "menangani masalah"
+    ],
+    "tip": "Saat berarti 'menghadiri', attend langsung diikuti objek tanpa to. Gunakan attend to jika berarti 'menangani' atau 'mengurus'."
+  },
+  "take-away": {
+    "src": "0f6104fbe2fa",
+    "senses": [
+      "membungkus (makanan); membawa pulang",
+      "mengambil; menyingkirkan; mencabut"
+    ],
+    "ex": [
+      "Boleh aku pesan satu roti lapis sayur untuk dibungkus?",
+      "Restoran sebaiknya menyediakan wadah pakai ulang bagi pelanggan yang membeli makanan untuk dibawa pulang guna mengurangi sampah kemasan."
+    ],
+    "col": [
+      "makanan untuk dibawa pulang",
+      "mengangkat piring",
+      "mencabut hak seseorang"
+    ],
+    "tip": "take away (dipisah) adalah frasa kerja, sedangkan takeaway (disambung) adalah kata benda untuk makanan bungkus atau restoran cepat saji."
+  },
+  "candy": {
+    "src": "654987ab19d7",
+    "senses": [
+      "permen; gula-gula"
+    ],
+    "ex": [
+      "Dia menawari setiap tamu sebutir permen kecil.",
+      "Membatasi iklan permen yang menyasar anak-anak dapat membantu keluarga membangun kebiasaan makan yang lebih sehat."
+    ],
+    "col": [
+      "sebutir permen",
+      "permen keras",
+      "sebatang cokelat",
+      "toko permen"
+    ],
+    "tip": "candy umum dipakai dalam bahasa Inggris AS, sedangkan Inggris UK memakai sweets. Gunakan a piece of candy untuk menyebut satu butir permen."
+  },
+  "basic": {
+    "src": "33e331f03ee3",
+    "senses": [
+      "dasar; pokok; mendasar",
+      "sederhana; standar"
+    ],
+    "ex": [
+      "Kursus ini mengajarkan keterampilan memasak dasar untuk pemula.",
+      "Pemerintah harus memastikan semua warga negara memiliki akses ke layanan kesehatan dasar tanpa memandang pendapatan mereka."
+    ],
+    "col": [
+      "keterampilan dasar",
+      "kebutuhan pokok",
+      "pengetahuan dasar",
+      "prinsip dasar"
+    ],
+    "tip": "Untuk menyebut 'hal-hal dasar' atau 'pengetahuan dasar' sebagai kata benda, gunakan bentuk jamak the basics."
+  },
+  "public": {
+    "src": "bcf04d451b44",
+    "senses": [
+      "umum; publik; terbuka",
+      "negeri; milik pemerintah",
+      "masyarakat; publik"
+    ],
+    "ex": [
+      "Taman umum itu tetap buka sampai matahari terbenam setiap hari.",
+      "Investasi pada transportasi umum dapat meningkatkan akses menuju lapangan kerja sekaligus mengurangi ketergantungan pada mobil pribadi."
+    ],
+    "col": [
+      "transportasi umum",
+      "layanan publik",
+      "masyarakat umum",
+      "di depan umum"
+    ],
+    "tip": "the public berarti 'masyarakat umum', sedangkan in public berarti 'di tempat umum' atau 'di depan umum'."
+  },
+  "boarding-card": {
+    "src": "2beb97aeab6a",
+    "senses": [
+      "kartu naik pesawat; pas naik"
+    ],
+    "ex": [
+      "Simpan kartu naik pesawatmu di tempat yang mudah dijangkau sampai kamu tiba di kursimu.",
+      "Penumpang kini dapat mengunduh kartu naik pesawat sehingga mengurangi penggunaan kertas dan waktu tunggu di konter bandara."
+    ],
+    "col": [
+      "menunjukkan kartu naik pesawat",
+      "mencetak kartu naik pesawat",
+      "kartu naik pesawat elektronik"
+    ],
+    "tip": "boarding card adalah kartu untuk naik pesawat, bukan tiket pesawat. Istilah boarding pass juga sangat umum digunakan."
+  },
+  "rubbish": {
+    "src": "736f150da2c8",
+    "senses": [
+      "sampah; barang bekas",
+      "omong kosong"
+    ],
+    "ex": [
+      "Tolong buang sampahmu ke tempat sampah di luar.",
+      "Mengurangi sampah rumah tangga memerlukan fasilitas daur ulang yang mudah diakses serta kesadaran masyarakat yang lebih tinggi terhadap kemasan berlebihan."
+    ],
+    "col": [
+      "sampah rumah tangga",
+      "tempat sampah",
+      "mengumpulkan sampah",
+      "berbicara omong kosong"
+    ],
+    "tip": "rubbish tidak dapat dihitung. Kata ini umum dalam bahasa Inggris UK, sedangkan bahasa Inggris AS lebih sering memakai garbage atau trash."
+  },
+  "restroom": {
+    "src": "ca3b73b4088d",
+    "senses": [
+      "toilet umum; kamar kecil"
+    ],
+    "ex": [
+      "Aku mampir ke kamar kecil sebelum naik bus.",
+      "Menyediakan toilet umum yang bersih di dekat pusat transportasi yang ramai meningkatkan kenyamanan bagi komuter maupun wisatawan."
+    ],
+    "col": [
+      "toilet umum",
+      "fasilitas toilet",
+      "toilet ramah disabilitas"
+    ],
+    "tip": "Dalam bahasa Inggris AS, restroom berarti 'toilet umum', bukan ruang istirahat."
+  }
+}

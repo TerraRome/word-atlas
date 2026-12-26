@@ -8,6 +8,7 @@ import {
 import { useEffect } from "react";
 import type { Entry, WordRef } from "../atlas/types";
 import { useAtlas } from "../atlas/context";
+import { fmtNum, t } from "../lib/i18n";
 import { splitHighlight, splitPair } from "../lib/text";
 import { formatInterval, isMastered } from "../store/srs";
 import { isKnown, toggleBookmark, toggleKnown, useStore } from "../store/store";
@@ -17,8 +18,6 @@ import { shareWord } from "./share";
 import { toast } from "./Toast";
 import { openWord } from "../lib/router";
 import { InteractiveSentence } from "./WordLookup";
-
-const DEFAULT_TITLE = "词光 Word Atlas · 一词一画，点亮雅思";
 
 export function Highlight({ text, word }: { text: string; word: string }) {
   const parts = splitHighlight(text, word);
@@ -44,10 +43,10 @@ export function Pronounce({
   const both = entry.uk && entry.us && entry.uk !== entry.us;
   const items: ["uk" | "us", string, string][] = both
     ? [
-        ["uk", "英", entry.uk],
-        ["us", "美", entry.us],
+        ["uk", t("英"), entry.uk],
+        ["us", t("美"), entry.us],
       ]
-    : [[accent, accent === "uk" ? "英" : "美", entry.uk || entry.us]];
+    : [[accent, accent === "uk" ? t("英") : t("美"), entry.uk || entry.us]];
   if (!both && items[0][2] === "") return null;
   return (
     <div className="pron">
@@ -92,10 +91,10 @@ export function EntryView({
   useEffect(() => {
     if (mode !== "detail" || typeof document === "undefined") return;
     document.title = firstZh
-      ? `${entry.w} (${firstZh}) · 词光 Word Atlas`
-      : `${entry.w} · 词光 Word Atlas`;
+      ? `${entry.w} (${firstZh}) · Word Atlas`
+      : `${entry.w} · Word Atlas`;
     return () => {
-      document.title = DEFAULT_TITLE;
+      document.title = t("Word Atlas · 一词一画，点亮雅思");
     };
   }, [mode, entry.w, firstZh]);
 
@@ -117,21 +116,29 @@ export function EntryView({
   const famLinks = entry.fam.map(lookupRelation);
   const synLinks = entry.syn.map(lookupRelation);
   const antLinks = entry.ant.map(lookupRelation);
-  const status = known
-    ? "已标熟"
+  const statusKey = known
+    ? "known"
     : card
       ? isMastered(card)
-        ? "已掌握"
-        : "学习中"
+        ? "mastered"
+        : "learning"
       : null;
+  const statusLabel =
+    statusKey === "known"
+      ? t("已标熟")
+      : statusKey === "mastered"
+        ? t("已掌握")
+        : statusKey === "learning"
+          ? t("学习中")
+          : null;
 
   const handleToggleKnown = () => {
     const next = !known;
     toggleKnown(entry.id);
     toast(
       next
-        ? `已标熟「${entry.w}」，后续学习将跳过`
-        : `已取消「${entry.w}」标熟`,
+        ? t("已标熟「{word}」，后续学习将跳过", { word: entry.w })
+        : t("已取消「{word}」标熟", { word: entry.w }),
       next ? "ok" : "info",
     );
   };
@@ -144,7 +151,7 @@ export function EntryView({
           word={entry.w}
           topic={topicIdx}
           eager={eager}
-          alt={`${entry.w} 插画`}
+          alt={t("{word} 插画", { word: entry.w })}
         />
       </div>
       <div className="entry-body">
@@ -154,17 +161,17 @@ export function EntryView({
               {entry.cefr}
             </span>
             {topic && <span className="chip">{topic[1]}</span>}
-            {status && (
+            {statusLabel && (
               <span
                 className={`chip chip-status ${
-                  status === "已标熟"
+                  statusKey === "known"
                     ? "is-known"
-                    : status === "已掌握"
+                    : statusKey === "mastered"
                       ? "is-done"
                       : ""
                 }`}
               >
-                {status}
+                {statusLabel}
               </span>
             )}
           </div>
@@ -175,8 +182,8 @@ export function EntryView({
                 className={`icon-btn known-btn ${known ? "is-on" : ""}`}
                 onClick={handleToggleKnown}
                 aria-pressed={known}
-                aria-label={known ? "取消标熟" : "标记为早就认识（跳过学习）"}
-                title={known ? "取消标熟" : "标记为早就认识（跳过学习）"}
+                aria-label={known ? t("取消标熟") : t("标记为早就认识（跳过学习）")}
+                title={known ? t("取消标熟") : t("标记为早就认识（跳过学习）")}
               >
                 <CheckCircle2 size={19} />
               </button>
@@ -185,8 +192,8 @@ export function EntryView({
                 className={`icon-btn ${saved ? "is-on" : ""}`}
                 onClick={() => toggleBookmark(entry.id)}
                 aria-pressed={saved}
-                aria-label={saved ? "取消收藏" : "收藏"}
-                title={saved ? "取消收藏" : "收藏"}
+                aria-label={saved ? t("取消收藏") : t("收藏词条")}
+                title={saved ? t("取消收藏") : t("收藏词条")}
               >
                 {saved ? <BookmarkCheck size={19} /> : <Bookmark size={19} />}
               </button>
@@ -194,8 +201,8 @@ export function EntryView({
                 type="button"
                 className="icon-btn"
                 onClick={() => shareWord(atlas, entry)}
-                aria-label="生成分享卡片"
-                title="生成分享卡片"
+                aria-label={t("生成分享卡片")}
+                title={t("生成分享卡片")}
               >
                 <Share2 size={19} />
               </button>
@@ -219,7 +226,7 @@ export function EntryView({
             <li key={i}>
               <span className="pos">{s.pos}</span>
               <span className="zh">{s.zh}</span>
-              {s.en && (
+              {s.en && s.en !== s.zh && (
                 <span className="en" lang="en">
                   {s.en}
                 </span>
@@ -230,13 +237,13 @@ export function EntryView({
 
         {entry.ex.length > 0 && (
           <section className="block">
-            <h3 className="eyebrow">例句</h3>
+            <h3 className="eyebrow">{t("例句")}</h3>
             <ul className="examples">
               {entry.ex.map((x, i) => (
                 <li key={i}>
                   {entry.ex.length > 1 && (
                     <span className={`ex-tag ${i ? "is-ielts" : ""}`}>
-                      {i ? "雅思语境" : "日常"}
+                      {i ? t("雅思语境") : t("日常")}
                     </span>
                   )}
                   <p className="ex-en" lang="en">
@@ -257,7 +264,7 @@ export function EntryView({
                       className="ex-speak"
                     />
                   </p>
-                  <p className="ex-zh">{x.zh}</p>
+                  {x.zh && <p className="ex-zh">{x.zh}</p>}
                 </li>
               ))}
             </ul>
@@ -266,7 +273,7 @@ export function EntryView({
 
         {entry.col.length > 0 && (
           <section className="block">
-            <h3 className="eyebrow">常用搭配</h3>
+            <h3 className="eyebrow">{t("常用搭配")}</h3>
             <ul className="collocations">
               {entry.col.map((c) => {
                 const { en, zh } = splitPair(c);
@@ -287,7 +294,7 @@ export function EntryView({
           <section className="block relations">
             {famLinks.length > 0 && (
               <div>
-                <h3 className="eyebrow">词族</h3>
+                <h3 className="eyebrow">{t("词族")}</h3>
                 <p>
                   {famLinks.map((f) =>
                     f.id && mode === "detail" ? (
@@ -308,7 +315,7 @@ export function EntryView({
             )}
             {synLinks.length > 0 && (
               <div>
-                <h3 className="eyebrow">近义</h3>
+                <h3 className="eyebrow">{t("近义")}</h3>
                 <p>
                   {synLinks.map((s) =>
                     s.id && mode === "detail" ? (
@@ -329,7 +336,7 @@ export function EntryView({
             )}
             {antLinks.length > 0 && (
               <div>
-                <h3 className="eyebrow">反义</h3>
+                <h3 className="eyebrow">{t("反义")}</h3>
                 <p>
                   {antLinks.map((a) =>
                     a.id && mode === "detail" ? (
@@ -358,15 +365,20 @@ export function EntryView({
           </aside>
         )}
 
-        {entry.note && <p className="usage-note">用法提醒：{entry.note}</p>}
+        {entry.note && <p className="usage-note">{t("用法提醒：{note}", { note: entry.note })}</p>}
 
         {mode === "detail" && card && (
           <p className="memory-note">
             {card.due <= Date.now()
-              ? "现在可以复习"
-              : `下次复习 ${formatInterval(card.due - Date.now())}后`}{" "}
-            · 记忆稳定度 {card.s < 1 ? "<1" : Math.round(card.s)} 天 · 已复习{" "}
-            {card.reps} 次
+              ? t("现在可以复习 · 记忆稳定度 {days} 天 · 已复习 {reps} 次", {
+                  days: card.s < 1 ? "<1" : fmtNum(Math.round(card.s)),
+                  reps: fmtNum(card.reps),
+                })
+              : t("下次复习 {interval}后 · 记忆稳定度 {days} 天 · 已复习 {reps} 次", {
+                  interval: formatInterval(card.due - Date.now()),
+                  days: card.s < 1 ? "<1" : fmtNum(Math.round(card.s)),
+                  reps: fmtNum(card.reps),
+                })}
           </p>
         )}
       </div>

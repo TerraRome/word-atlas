@@ -1,92 +1,47 @@
-import type { Atlas, Entry, IndexRow, WordRef } from "./types";
+import { getLang, t } from "../lib/i18n";
+import { localizeTopics } from "../lib/i18n/topics";
+import { createLocalizedAtlas, indexByWord, type IdChunkFile, type IdIndexFile } from "./localize";
+import type { Atlas, Entry, IndexFile, WordRef } from "./types";
 import { MEDIA } from "./types";
 
-const BASE = import.meta.env.BASE_URL.replace(/\/$/, "");
-const ATLAS_BASE = (import.meta.env.VITE_ATLAS_BASE_URL || `${BASE}/atlas`).replace(/\/$/, "");
+const BASE = (import.meta.env?.BASE_URL ?? "/").replace(/\/$/, "");
+const ATLAS_BASE = (import.meta.env?.VITE_ATLAS_BASE_URL || `${BASE}/atlas`).replace(/\/$/, "");
 const url = (p: string) => `${ATLAS_BASE}/${p}`;
 
-function indexByWord(words: WordRef[]) {
-  const map = new Map<string, WordRef>();
-  for (const w of words) {
-    const key = w.word.toLowerCase();
-    if (!map.has(key)) map.set(key, w);
-  }
-  return map;
-}
-
-interface IndexFile {
-  id: string;
-  name: string;
-  count: number;
-  examples: number;
-  illustrated: number;
-  chunk: number;
-  topics: [string, string][];
-  cefr: string[];
-  words: IndexRow[];
+async function fetchIdIndex(): Promise<IdIndexFile | null> {
+  const once = () =>
+    fetch(url("i18n/id/index.json"))
+      .then((r) => (r.ok ? (r.json() as Promise<IdIndexFile>) : null))
+      .catch(() => null);
+  return (await once()) ?? (await once());
 }
 
 export async function loadOpenAtlas(): Promise<Atlas> {
-  const res = await fetch(url("index.json"));
-  if (!res.ok) throw new Error(`词库索引加载失败（${res.status}）`);
+  const lang = getLang();
+  const [res, idIndex] = await Promise.all([
+    fetch(url("index.json")),
+    lang === "id" ? fetchIdIndex() : Promise.resolve(null),
+  ]);
+  if (!res.ok) throw new Error(t("词库索引加载失败（{status}）", { status: res.status }));
   const idx = (await res.json()) as IndexFile;
-  const words: WordRef[] = idx.words.map((r, order) => ({
-    id: r[0],
-    word: r[1],
-    zh: r[2],
-    more: r[7] || undefined,
-    ipa: r[3],
-    cefr: r[4],
-    topic: r[5],
-    media: r[6],
-    order,
-  }));
-  const byId = new Map(words.map((w) => [w.id, w]));
-  const byWord = indexByWord(words);
-  const cache = new Map<string, Entry>();
-  const pending = new Map<number, Promise<void>>();
 
-  const loadChunk = (n: number) => {
-    let p = pending.get(n);
-    if (!p) {
-      p = fetch(url(`entries/${n}.json`))
-        .then((r) => {
-          if (!r.ok) throw new Error(`词条加载失败（${r.status}）`);
-          return r.json() as Promise<Entry[]>;
-        })
-        .then((list) => list.forEach((e) => cache.set(e.id, e)))
-        .catch((e) => {
-          pending.delete(n);
-          throw e;
-        });
-      pending.set(n, p);
-    }
-    return p;
-  };
-
-  return {
-    id: idx.id,
-    name: idx.name,
-    kind: "open",
-    count: idx.count,
-    examples: idx.examples,
-    illustrated: idx.illustrated,
-    topics: idx.topics,
-    cefr: idx.cefr,
-    words,
-    byId,
-    byWord,
-    peek: (id) => cache.get(id),
-    async entry(id) {
-      const hit = cache.get(id);
-      if (hit) return hit;
-      const ref = byId.get(id);
-      if (!ref) throw new Error(`没有找到词条 ${id}`);
-      await loadChunk(Math.floor(ref.order / idx.chunk));
-      const e = cache.get(id);
-      if (!e) throw new Error(`没有找到词条 ${id}`);
-      return e;
-    },
+  return createLocalizedAtlas({
+    index: { ...idx, topics: localizeTopics(idx.topics) },
+    lang,
+    idIndex,
+    loadRawChunk: (n) =>
+      fetch(url(`entries/${n}.json`)).then((r) => {
+        if (!r.ok) throw new Error(t("词条加载失败（{status}）", { status: r.status }));
+        return r.json() as Promise<Entry[]>;
+      }),
+    loadTrChunk:
+      lang === "id"
+        ? (n) =>
+            fetch(url(`i18n/id/entries/${n}.json`)).then((r) => {
+              if (!r.ok) throw new Error(`i18n chunk ${n} failed (${r.status})`);
+              return r.json() as Promise<IdChunkFile>;
+            })
+        : undefined,
     img: (ref, size = "full") =>
       ("media" in ref && typeof ref.media === "number" ? ref.media : (ref as Entry).m) & MEDIA.img
         ? url(`${size === "thumb" ? "thumb" : "img"}/${ref.id}.webp`)
@@ -96,7 +51,8 @@ export async function loadOpenAtlas(): Promise<Atlas> {
       const bit = MEDIA[kind];
       return m & bit ? url(`audio/${kind}/${ref.id}.mp3`) : null;
     },
-  };
+    missingEntryError: (id) => t("没有找到词条 {id}", { id }),
+  });
 }
 
 /** Rows from the legacy private catalog served only by the local dev server. */
@@ -173,7 +129,7 @@ export async function loadPrivateAtlas(open: Atlas | null): Promise<Atlas | null
     count: words.length,
     examples: [...entries.values()].reduce((n, e) => n + e.ex.length, 0),
     illustrated: words.filter((w) => w.media & MEDIA.img).length,
-    topics: open?.topics ?? [["thinking", "综合"]],
+    topics: open?.topics ?? [["thinking", t("综合")]],
     cefr: open?.cefr ?? ["A1", "A2", "B1", "B2", "C1", "C2"],
     words,
     byId,
@@ -181,7 +137,7 @@ export async function loadPrivateAtlas(open: Atlas | null): Promise<Atlas | null
     peek: (id) => entries.get(id),
     entry: async (id) => {
       const e = entries.get(id);
-      if (!e) throw new Error(`没有找到词条 ${id}`);
+      if (!e) throw new Error(t("没有找到词条 {id}", { id }));
       return e;
     },
     img: (ref) => pick(ref)?.img ?? null,

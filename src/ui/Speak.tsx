@@ -1,6 +1,7 @@
 import { Volume2 } from "lucide-react";
 import { useState } from "react";
 import { play } from "../lib/audio";
+import { t } from "../lib/i18n";
 
 export function Speak({
   url,
@@ -39,8 +40,8 @@ export function Speak({
       type="button"
       className={`speak speak-${size} ${on ? "is-on" : ""} ${label ? "has-label" : ""} ${className}`}
       onClick={run}
-      aria-label={typeof label === "string" ? `朗读 ${label}` : `朗读 ${text}`}
-      title={kbd ? `朗读（${kbd}）` : "朗读"}
+      aria-label={t("朗读 {text}", { text: typeof label === "string" ? label : text })}
+      title={kbd ? t("朗读（{kbd}）", { kbd }) : t("朗读")}
     >
       <span className="speak-icon">
         <Volume2 size={size === "lg" ? 22 : size === "sm" ? 15 : 18} strokeWidth={1.8} />

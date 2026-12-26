@@ -5,6 +5,7 @@ import type { Entry, WordRef } from "../atlas/types";
 import { play, stopAudio } from "../lib/audio";
 import { burst } from "../lib/burst";
 import { diffSpelling } from "../lib/diff";
+import { fmtNum, getLang, t } from "../lib/i18n";
 import { cue } from "../lib/sound";
 import { go } from "../lib/router";
 import { accepts, spellingsOf } from "../lib/spelling";
@@ -25,15 +26,15 @@ const Galaxy = lazy(() => import("../galaxy/Galaxy").then((m) => ({ default: m.G
 function LoadError({ onRetry }: { onRetry: () => void }) {
   return (
     <div className="learn-error panel" role="alert">
-      <p className="eyebrow">加载失败</p>
-      <h2>词条暂时没加载出来</h2>
-      <p className="muted">请检查网络连接后重试，当前学习进度已安全保存。</p>
+      <p className="eyebrow">{t("加载失败")}</p>
+      <h2>{t("词条暂时没加载出来")}</h2>
+      <p className="muted">{t("请检查网络连接后重试，当前学习进度已安全保存。")}</p>
       <div className="learn-error-actions">
         <button className="btn btn-primary" onClick={onRetry}>
-          <RotateCcw size={17} /> 重试
+          <RotateCcw size={17} /> {t("重试")}
         </button>
         <button className="btn btn-ghost" onClick={() => go({ page: "today" })}>
-          返回今日
+          {t("返回今日")}
         </button>
       </div>
     </div>
@@ -143,15 +144,15 @@ function Runner({ session }: { session: ActiveSession }) {
   return (
     <div className="learn">
       <header className="learn-top">
-        <button className="icon-btn" onClick={exit} aria-label="暂停并返回">
+        <button className="icon-btn" onClick={exit} aria-label={t("暂停并返回")}>
           <X size={22} />
         </button>
         <div className="learn-progress" role="progressbar" aria-valuemin={0} aria-valuemax={total} aria-valuenow={session.index}>
           <span style={{ width: `${(session.index / total) * 100}%` }} />
         </div>
         <span className="learn-count">
-          {session.index + 1}
-          <small>/{total}</small>
+          {fmtNum(session.index + 1)}
+          <small>/{fmtNum(total)}</small>
         </span>
         <AmbiencePicker />
       </header>
@@ -190,27 +191,33 @@ function Intro({ step, onRetry }: { step: Step; onRetry: () => void }) {
   return (
     <div className="intro">
       <p className="stage-label">
-        <span className="dot dot-new" /> 初次见面
+        <span className="dot dot-new" /> {t("初次见面")}
       </p>
       <EntryView entry={entry} mode="intro" />
       <footer className="learn-actions">
         <button className="btn btn-primary btn-xl" onClick={next} autoFocus>
-          认识了 <ArrowRight size={20} />
+          {t("认识了")} <ArrowRight size={20} />
         </button>
         <span className="hint-keys">
-          <kbd>Enter</kbd> 继续
+          <kbd>Enter</kbd> {t("继续")}
         </span>
       </footer>
     </div>
   );
 }
 
-const KIND_LABEL: Record<QuizKind, string> = {
-  meaning: "它是什么意思？",
-  picture: "看图，补全这句话",
-  listen: "听，是哪个词？",
-  spell: "拼出这个词",
-};
+function kindLabel(kind: QuizKind): string {
+  switch (kind) {
+    case "meaning":
+      return t("它是什么意思？");
+    case "picture":
+      return t("看图，补全这句话");
+    case "listen":
+      return t("听，是哪个词？");
+    case "spell":
+      return t("拼出这个词");
+  }
+}
 
 function Quiz({ step, session, onRetry }: { step: Step & { kind: QuizKind }; session: ActiveSession; onRetry: () => void }) {
   const atlas = useAtlas();
@@ -266,12 +273,13 @@ function Quiz({ step, session, onRetry }: { step: Step & { kind: QuizKind }; ses
   if (!entry) return <span className="spinner" />;
   const sentence = entry.ex[0] ? gap(entry.ex[0].en, entry.w) : null;
 
+  const promptLabel = kindLabel(step.kind);
+
   return (
     <div className={`quiz quiz-${step.kind} ${pending ? (pending.correct ? "is-right" : "is-wrong") : ""}`}>
       <p className="stage-label">
         <span className={`dot ${step.retry ? "dot-retry" : "dot-review"}`} />
-        {step.retry ? "再见一面 · " : ""}
-        {KIND_LABEL[step.kind]}
+        {step.retry ? t("再见一面 · {prompt}", { prompt: promptLabel }) : promptLabel}
       </p>
 
       <section className="prompt">
@@ -297,17 +305,17 @@ function Quiz({ step, session, onRetry }: { step: Step & { kind: QuizKind }; ses
                 entry.senses[0].zh
               )}
             </p>
-            {sentence && pending && <p className="cloze-zh">{entry.ex[0].zh}</p>}
+            {sentence && pending && entry.ex[0].zh && <p className="cloze-zh">{entry.ex[0].zh}</p>}
           </div>
         )}
         {step.kind === "listen" && (
           <div className="prompt-listen">
-            <button className="listen-orb" onClick={() => play(atlas.audio(entry, settings.accent), entry.w, settings.accent)} aria-label="再听一遍">
+            <button className="listen-orb" onClick={() => play(atlas.audio(entry, settings.accent), entry.w, settings.accent)} aria-label={t("再听一遍")}>
               <Volume2 size={40} strokeWidth={1.6} />
               <span />
             </button>
             <button className="link" onClick={() => play(atlas.audio(entry, settings.accent), entry.w, settings.accent, 0.7)}>
-              慢速再听
+              {t("慢速再听")}
             </button>
           </div>
         )}
@@ -326,7 +334,7 @@ function Quiz({ step, session, onRetry }: { step: Step & { kind: QuizKind }; ses
               <li key={o.id}>
                 <button className={`option ${cls}`} data-option={o.id} onClick={() => submit(o.id, isAnswer)} disabled={!!pending}>
                   <kbd>{i + 1}</kbd>
-                  <span lang={step.kind === "meaning" ? "zh" : "en"}>{step.kind === "meaning" ? o.zh : o.word}</span>
+                  <span lang={step.kind === "meaning" ? getLang() : "en"}>{step.kind === "meaning" ? o.zh : o.word}</span>
                   {pending && isAnswer && <Check size={20} className="option-mark" />}
                   {pending && chosen && !isAnswer && <X size={20} className="option-mark" />}
                 </button>
@@ -360,7 +368,7 @@ function SpellPrompt({ entry, refw, hints, onSpeak }: { entry: Entry; refw: Word
             {sentence.after}
           </p>
         )}
-        <Speak url={atlas.audio(entry, accent)} text={entry.w} accent={accent} size="sm" label="听发音" onPlay={onSpeak} />
+        <Speak url={atlas.audio(entry, accent)} text={entry.w} accent={accent} size="sm" label={t("听发音")} onPlay={onSpeak} />
       </div>
     </div>
   );
@@ -369,9 +377,9 @@ function SpellPrompt({ entry, refw, hints, onSpeak }: { entry: Entry; refw: Word
 function SpellDiffView({ typed, expected }: { typed: string; expected: string }) {
   const diff = useMemo(() => diffSpelling(typed, expected), [typed, expected]);
   return (
-    <div className="spell-diff" aria-label="拼写对比">
+    <div className="spell-diff" aria-label={t("拼写对比")}>
       <div className="spell-diff-row">
-        <span className="spell-diff-label">你的拼写</span>
+        <span className="spell-diff-label">{t("你的拼写")}</span>
         <span className="spell-diff-word" lang="en">
           {diff.typed.length ? (
             diff.typed.map((tok, i) => (
@@ -380,12 +388,12 @@ function SpellDiffView({ typed, expected }: { typed: string; expected: string })
               </span>
             ))
           ) : (
-            <span className="muted">（未输入）</span>
+            <span className="muted">{t("（未输入）")}</span>
           )}
         </span>
       </div>
       <div className="spell-diff-row">
-        <span className="spell-diff-label">正确拼写</span>
+        <span className="spell-diff-label">{t("正确拼写")}</span>
         <span className="spell-diff-word" lang="en">
           {diff.expected.map((tok, i) => (
             <span key={i} className={`diff-ch diff-${tok.kind}`}>
@@ -453,16 +461,16 @@ function SpellInput({ entry, pending, hints, inputRef, onHint, onSubmit }: { ent
         autoComplete="off"
         spellCheck={false}
         enterKeyHint="done"
-        aria-label={`拼写，${target.length} 个字符`}
+        aria-label={t("拼写，{n} 个字符", { n: fmtNum(target.length) })}
         readOnly={!!pending}
       />
       {!pending && (
         <div className="spell-actions">
           <button type="button" className="btn btn-ghost" onClick={onHint} disabled={hints >= target.length - 1}>
-            <Lightbulb size={17} /> 提示字母
+            <Lightbulb size={17} /> {t("提示字母")}
           </button>
           <button type="submit" className="btn btn-primary" disabled={!value.trim()}>
-            确认 <kbd>Enter</kbd>
+            {t("确认")} <kbd>Enter</kbd>
           </button>
         </div>
       )}
@@ -472,14 +480,20 @@ function SpellInput({ entry, pending, hints, inputRef, onHint, onSubmit }: { ent
 
 function Feedback({ entry, refw, correct, onNext }: { entry: Entry; refw: WordRef; correct: boolean; onNext: () => void }) {
   const atlas = useAtlas();
+  const panel = useRef<HTMLDivElement>(null);
   const btn = useRef<HTMLButtonElement>(null);
-  useEffect(() => btn.current?.focus({ preventScroll: true }), []);
+  useEffect(() => {
+    btn.current?.focus({ preventScroll: true });
+    const reduced = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    panel.current?.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "nearest" });
+  }, []);
+  const senseSep = getLang() === "zh" ? "　" : " · ";
   return (
-    <div className={`feedback ${correct ? "is-right" : "is-wrong"}`} role="status">
+    <div ref={panel} className={`feedback ${correct ? "is-right" : "is-wrong"}`} role="status">
       <div className="feedback-inner">
         <Illustration src={atlas.img(entry, "thumb")} word={entry.w} topic={refw.topic} className="feedback-art" />
         <div className="feedback-text">
-          <p className="feedback-verdict">{correct ? "答对了" : "没关系，记住它"}</p>
+          <p className="feedback-verdict">{correct ? t("答对了") : t("没关系，记住它")}</p>
           <p className="feedback-word">
             <b lang="en">{entry.w}</b>
             <span className="ipa">{entry.uk || entry.us}</span>
@@ -488,7 +502,7 @@ function Feedback({ entry, refw, correct, onNext }: { entry: Entry; refw: WordRe
             {entry.senses
               .slice(0, 2)
               .map((s) => `${s.pos} ${s.zh}`)
-              .join("　")}
+              .join(senseSep)}
           </p>
           {entry.ex[0] && (
             <p className="feedback-ex" lang="en">
@@ -497,7 +511,7 @@ function Feedback({ entry, refw, correct, onNext }: { entry: Entry; refw: WordRe
           )}
         </div>
         <button ref={btn} className={`btn btn-xl ${correct ? "btn-sage" : "btn-terra"}`} onClick={onNext}>
-          继续 <ArrowRight size={20} />
+          {t("继续")} <ArrowRight size={20} />
         </button>
       </div>
     </div>
@@ -528,29 +542,29 @@ function Summary({ session }: { session: ActiveSession }) {
           <Suspense fallback={<div className="galaxy galaxy-mini" aria-hidden="true" />}>
             <Galaxy mode="mini" highlight={words.map((w) => w.id)} ignite />
           </Suspense>
-          <p>今天点亮了 {words.length} 颗星</p>
+          <p>{t("今天点亮了 {n} 颗星", { n: fmtNum(words.length) })}</p>
         </div>
-        <p className="eyebrow">这一程结束了</p>
-        <h1 className="display">{stats.accuracy >= 90 ? "漂亮的一程。" : stats.accuracy >= 60 ? "稳稳向前。" : "错过的，会再相遇。"}</h1>
+        <p className="eyebrow">{t("这一程结束了")}</p>
+        <h1 className="display">{stats.accuracy >= 90 ? t("漂亮的一程。") : stats.accuracy >= 60 ? t("稳稳向前。") : t("错过的，会再相遇。")}</h1>
         <div className="summary-stats">
           <Ring value={stats.accuracy / 100} size={128} tone={stats.accuracy >= 60 ? "sage" : "terra"}>
-            <b>{stats.accuracy}%</b>
-            <small>首次正确</small>
+            <b>{fmtNum(stats.accuracy)}%</b>
+            <small>{t("首次正确")}</small>
           </Ring>
           <dl>
             <div>
-              <dt>新词</dt>
-              <dd>{session.newIds.length}</dd>
+              <dt>{t("新词")}</dt>
+              <dd>{fmtNum(session.newIds.length)}</dd>
             </div>
             <div>
-              <dt>复习</dt>
-              <dd>{session.reviewIds.length}</dd>
+              <dt>{t("复习")}</dt>
+              <dd>{fmtNum(session.reviewIds.length)}</dd>
             </div>
             <div>
-              <dt>用时</dt>
+              <dt>{t("用时")}</dt>
               <dd>
-                {minutes}
-                <small>分钟</small>
+                {fmtNum(minutes)}
+                <small>{t("分钟")}</small>
               </dd>
             </div>
           </dl>
@@ -560,22 +574,22 @@ function Summary({ session }: { session: ActiveSession }) {
             <li key={w.id} className={session.graded[w.id] === Rating.Again ? "is-wrong" : ""}>
               <Illustration src={atlas.img(w, "thumb")} word={w.word} topic={w.topic} />
               <span lang="en">{w.word}</span>
-              <small>{w.zh}</small>
+              {w.zh && <small>{w.zh}</small>}
             </li>
           ))}
         </ul>
-        <p className="summary-note">FSRS 已为每个词排好下次相遇的时间。答错的词，会更早回来。</p>
+        <p className="summary-note">{t("FSRS 已为每个词排好下次相遇的时间。答错的词，会更早回来。")}</p>
         <div className="summary-actions">
           {wrong.length > 0 && (
             <button className="btn btn-ghost" onClick={again}>
-              <RotateCcw size={18} /> 再练 {wrong.length} 个错词
+              <RotateCcw size={18} /> {t("再练 {n} 个错词", { n: fmtNum(wrong.length) })}
             </button>
           )}
           <button className="btn btn-ghost" onClick={() => shareSession(atlas, session)}>
-            <Share2 size={18} /> 分享成绩卡
+            <Share2 size={18} /> {t("分享成绩卡")}
           </button>
           <button className="btn btn-primary btn-xl" onClick={done} ref={(b) => b?.focus({ preventScroll: true })}>
-            完成 <ArrowRight size={20} />
+            {t("完成")} <ArrowRight size={20} />
           </button>
         </div>
       </div>

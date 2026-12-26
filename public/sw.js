@@ -1,10 +1,10 @@
 /* Word Atlas offline cache:
  * - Navigate: Network-First (only navigate falls back to app shell `./`)
- * - Dataset JSON (index.json & entries/*.json): Stale-While-Revalidate
+ * - Dataset & translation JSON (index.json, entries/*.json, i18n/<lang>/*): Stale-While-Revalidate
  * - Hashed assets & media (/assets/*, /atlas/(img|thumb|audio)/*): Cache-First
  * - Same-origin audio Range requests: cached full response -> 206 Partial Content
  */
-const VERSION = "atlas-v2";
+const VERSION = "atlas-v3";
 const PREFIX = "atlas-";
 const SHELL = `${VERSION}-shell`;
 const DATA = `${VERSION}-data`;
@@ -56,6 +56,11 @@ async function putSafe(name, req, res) {
     // QuotaExceededError or private-mode cache failure: shed oldest media entries if needed.
     if (name === MEDIA) await trim(MEDIA, Math.floor(MAX_MEDIA * 0.75));
   }
+}
+
+function isJsonResponse(res) {
+  const ct = (res.headers.get("content-type") || "").toLowerCase();
+  return ct.includes("json") && !ct.includes("html");
 }
 
 function parseRange(header, size) {
@@ -160,15 +165,16 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // 2. Dataset JSON (index.json & entries/*.json): Stale-While-Revalidate; never return HTML.
-  const isData = /\/atlas\/(index\.json|entries\/[^/]+\.json)$/.test(url.pathname);
+  // 2. Dataset & translation JSON: Stale-While-Revalidate; never store HTML as data.
+  const isData = /\/atlas\/(?:i18n\/[^/]+\/)?(index\.json|entries\/[^/]+\.json)$/.test(url.pathname);
   if (isData) {
     event.respondWith(
       caches.open(DATA).then(async (cache) => {
-        const cached = await cache.match(req);
+        const cacheReq = new Request(req.url, { method: "GET" });
+        const cached = await cache.match(cacheReq, { ignoreVary: true });
         const network = fetch(req).then((res) => {
-          if (res.ok && res.type === "basic") {
-            event.waitUntil(putSafe(DATA, req, res.clone()));
+          if (res.ok && res.type === "basic" && isJsonResponse(res)) {
+            event.waitUntil(putSafe(DATA, cacheReq, res.clone()));
           }
           return res;
         });

@@ -4,6 +4,7 @@ import { AtlasContext, useAtlas, useEntry } from "./atlas/context";
 import { loadOpenAtlas, loadPrivateAtlas } from "./atlas/data";
 import type { Atlas } from "./atlas/types";
 import { REPO_URL } from "./config";
+import { fmtNum, getLang, t } from "./lib/i18n";
 import { closeWord, currentLocation, go, openWord, useLocation, type Route } from "./lib/router";
 import { Today } from "./pages/Today";
 import { cue } from "./lib/sound";
@@ -25,10 +26,10 @@ const Practice = lazy(() => import("./pages/Practice").then((m) => ({ default: m
 const Splash = lazy(() => import("./ui/Splash").then((m) => ({ default: m.Splash })));
 
 const NAV: { page: Route["page"]; label: string; icon: typeof Compass }[] = [
-  { page: "today", label: "今日", icon: Compass },
-  { page: "atlas", label: "图鉴", icon: BookOpen },
-  { page: "practice", label: "练习", icon: Keyboard },
-  { page: "me", label: "我的", icon: User },
+  { page: "today", label: t("今日"), icon: Compass },
+  { page: "atlas", label: t("图鉴"), icon: BookOpen },
+  { page: "practice", label: t("练习"), icon: Keyboard },
+  { page: "me", label: t("我的"), icon: User },
 ];
 
 function useTheme() {
@@ -50,6 +51,11 @@ export default function App() {
   const [error, setError] = useState<string | null>(null);
   const dataset = useStore((s) => s.settings.dataset);
   useTheme();
+
+  useEffect(() => {
+    document.documentElement.lang = getLang() === "zh" ? "zh-CN" : "id";
+    document.title = t("Word Atlas · 一词一画，点亮雅思");
+  }, []);
 
   useEffect(() => {
     loadOpenAtlas().then(
@@ -75,7 +81,7 @@ export default function App() {
         <Logo />
         <p>{error}</p>
         <button className="btn btn-primary" onClick={() => location.reload()}>
-          重新加载
+          {t("重新加载")}
         </button>
       </div>
     );
@@ -127,10 +133,10 @@ function Shell({ privateAvailable }: { privateAvailable: boolean }) {
     <div className={`app ${focus ? "is-focus" : ""}`}>
       {!focus && (
         <header className="topbar">
-          <a className="topbar-logo" href="#/" aria-label="词光 Word Atlas 首页">
+          <a className="topbar-logo" href="#/" aria-label={t("Word Atlas 首页")}>
             <Logo />
           </a>
-          <nav className="topnav" aria-label="主导航">
+          <nav className="topnav" aria-label={t("主导航")}>
             {NAV.map(({ page, label }) => (
               <a key={page} href={page === "today" ? "#/" : `#/${page}`} className={route.page === page ? "is-on" : ""} aria-current={route.page === page ? "page" : undefined}>
                 {label}
@@ -138,16 +144,16 @@ function Shell({ privateAvailable }: { privateAvailable: boolean }) {
             ))}
           </nav>
           <div className="topbar-tools">
-            <button className="search-pill" onClick={() => setPalette(true)} aria-label="搜索单词">
+            <button className="search-pill" onClick={() => setPalette(true)} aria-label={t("搜索单词")}>
               <Search size={17} />
-              <span>搜索单词</span>
+              <span>{t("搜索单词")}</span>
               <kbd>⌘K</kbd>
             </button>
             <AmbiencePicker />
-            <button className="icon-btn" onClick={() => store.settings({ theme: dark ? "light" : "dark" })} aria-label={dark ? "切换到浅色" : "切换到深色"}>
+            <button className="icon-btn" onClick={() => store.settings({ theme: dark ? "light" : "dark" })} aria-label={dark ? t("切换到浅色") : t("切换到深色")}>
               {dark ? <Sun size={19} /> : <Moon size={19} />}
             </button>
-            <a className="icon-btn hide-sm" href="#/about" aria-label="关于与开源" title="关于与开源">
+            <a className="icon-btn hide-sm" href="#/about" aria-label={t("关于与开源")} title={t("关于与开源")}>
               <Github size={19} />
             </a>
           </div>
@@ -173,19 +179,19 @@ function Shell({ privateAvailable }: { privateAvailable: boolean }) {
 
       {!focus && (
         <footer className="footer">
-          <Logo compact />
+          <Logo />
           <p>
-            一词一画，点亮雅思 · 免费开源 ·{" "}
+            {t("一词一画，点亮雅思")} · {t("免费开源")} ·{" "}
             <a href={REPO_URL} target="_blank" rel="noreferrer">
               GitHub
             </a>{" "}
-            · <a href="#/about">关于</a>
+            · <a href="#/about">{t("关于")}</a>
           </p>
         </footer>
       )}
 
       {!focus && (
-        <nav className="tabbar" aria-label="主导航">
+        <nav className="tabbar" aria-label={t("主导航")}>
           {NAV.map(({ page, label, icon: Icon }) => (
             <a key={page} href={page === "today" ? "#/" : `#/${page}`} className={route.page === page ? "is-on" : ""} aria-current={route.page === page ? "page" : undefined}>
               <Icon size={22} strokeWidth={route.page === page ? 2.1 : 1.7} />
@@ -240,7 +246,7 @@ function WordSheet({ id }: { id: string | null }) {
     return () => window.removeEventListener("keydown", on);
   }, [id, neighbor]);
   return (
-    <Sheet open={!!id} onClose={closeWord} label={ref ? `${ref.word} 词条` : "词条"} wide>
+    <Sheet open={!!id} onClose={closeWord} label={ref ? t("{word} 词条", { word: ref.word }) : t("词条")} wide>
       {entry ? (
         <EntryView key={entry.id} entry={entry} />
       ) : error ? (
@@ -249,14 +255,14 @@ function WordSheet({ id }: { id: string | null }) {
         <span className="spinner" />
       )}
       {ref && (
-        <nav className="sheet-nav" aria-label="切换词条">
-          <button className="icon-btn" onClick={() => neighbor(-1)} disabled={ref.order === 0} aria-label="上一个">
+        <nav className="sheet-nav" aria-label={t("切换词条")}>
+          <button className="icon-btn" onClick={() => neighbor(-1)} disabled={ref.order === 0} aria-label={t("上一个")}>
             <ChevronLeft size={20} />
           </button>
           <span>
-            {(ref.order + 1).toLocaleString()} / {atlas.count.toLocaleString()}
+            {fmtNum(ref.order + 1)} / {fmtNum(atlas.count)}
           </span>
-          <button className="icon-btn" onClick={() => neighbor(1)} disabled={ref.order >= atlas.count - 1} aria-label="下一个">
+          <button className="icon-btn" onClick={() => neighbor(1)} disabled={ref.order >= atlas.count - 1} aria-label={t("下一个")}>
             <ChevronRight size={20} />
           </button>
         </nav>

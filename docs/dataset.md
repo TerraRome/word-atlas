@@ -32,6 +32,10 @@
 
 媒体覆盖情况以 `index.json` 的位标记为准，不要假设每个词都有全部文件。
 
+## 印尼语翻译 `data/translations/id/`
+
+每个 `N.json` 对应 `public/atlas/entries/N.json`，以词条 `id` 为键，字段为 `src`（原文指纹）、`senses`、`ex`、`col`、`tip`，以及可选的 `note` 与 `flag`；数组长度与原词条一致。`npm run build:i18n-data` 据此生成网页使用的 `public/atlas/i18n/id/`。原文改动后指纹不再匹配，该词会回退为英文释义，直到重新翻译。
+
 ## 授权
 
 CC BY 4.0，署名 “Word Atlas contributors”。见 [CONTENT_LICENSE.md](../CONTENT_LICENSE.md)。

@@ -2,7 +2,8 @@ import { CornerDownLeft, Search } from "lucide-react";
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import type { WordRef } from "../atlas/types";
 import { useAtlas } from "../atlas/context";
-import { isChinese, matchSense, searchAtlas } from "../lib/search";
+import { fmtNum, t } from "../lib/i18n";
+import { matchedGloss, searchAtlas } from "../lib/search";
 import { openWord } from "../lib/router";
 import { Illustration } from "./Illustration";
 
@@ -13,10 +14,9 @@ export function Palette({ open, onClose }: { open: boolean; onClose: () => void 
   const [sel, setSel] = useState(0);
   const input = useRef<HTMLInputElement>(null);
   const results = useMemo(() => searchAtlas(atlas, deferredQ, 30), [atlas, deferredQ]);
-  // When a hit comes from a later sense (缠绕 on `wind`), show that sense, not
-  // the first one — otherwise the result looks unrelated to what was typed.
-  const term = deferredQ.trim();
-  const gloss = (w: WordRef) => (isChinese(term) ? (matchSense(w, term)?.sense ?? w.zh) : w.zh);
+  // When a hit comes from a later sense (e.g. 缠绕 on `wind` or pustaka on `library`),
+  // show that sense, not the first one — otherwise the result looks unrelated to what was typed.
+  const gloss = (w: WordRef) => matchedGloss(w, deferredQ);
   useEffect(() => {
     if (open) {
       setQ("");
@@ -32,13 +32,13 @@ export function Palette({ open, onClose }: { open: boolean; onClose: () => void 
   };
   return (
     <div className="palette-root" onMouseDown={(e) => e.target === e.currentTarget && onClose()}>
-      <div className="palette" role="dialog" aria-modal="true" aria-label="搜索单词">
+      <div className="palette" role="dialog" aria-modal="true" aria-label={t("搜索单词")}>
         <label className="palette-input">
           <Search size={20} />
           <input
             ref={input}
             value={q}
-            placeholder="搜索英文或中文，例如 serendipity / 环境"
+            placeholder={t("搜索英文或中文，例如 serendipity / 环境")}
             onChange={(e) => setQ(e.target.value)}
             onKeyDown={(e) => {
               if (e.key === "Escape") onClose();
@@ -74,15 +74,15 @@ export function Palette({ open, onClose }: { open: boolean; onClose: () => void 
               <span className="palette-word" lang="en">
                 {w.word}
               </span>
-              <span className="palette-zh">{gloss(w)}</span>
+              {gloss(w) && <span className="palette-zh">{gloss(w)}</span>}
               {i === sel && <CornerDownLeft size={15} className="palette-enter" />}
             </li>
           ))}
-          {deferredQ && !results.length && <li className="palette-empty">没有找到「{deferredQ}」</li>}
+          {deferredQ && !results.length && <li className="palette-empty">{t("没有找到「{q}」", { q: deferredQ })}</li>}
           {!q && (
             <li className="palette-hint">
-              {atlas.count.toLocaleString()} 个词条 · 支持英文前缀与全部中文义项搜索 · <kbd>↑</kbd>
-              <kbd>↓</kbd> 选择 <kbd>↵</kbd> 打开
+              {t("{count} 个词条 · 支持英文前缀与全部中文义项搜索", { count: fmtNum(atlas.count) })} · <kbd>↑</kbd>
+              <kbd>↓</kbd> {t("选择")} <kbd>↵</kbd> {t("打开")}
             </li>
           )}
         </ul>
