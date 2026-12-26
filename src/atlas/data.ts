@@ -4,19 +4,23 @@ import { createLocalizedAtlas, indexByWord, type IdChunkFile, type IdIndexFile }
 import type { Atlas, Entry, IndexFile, WordRef } from "./types";
 import { MEDIA } from "./types";
 
-const BASE = import.meta.env.BASE_URL.replace(/\/$/, "");
-const ATLAS_BASE = (import.meta.env.VITE_ATLAS_BASE_URL || `${BASE}/atlas`).replace(/\/$/, "");
+const BASE = (import.meta.env?.BASE_URL ?? "/").replace(/\/$/, "");
+const ATLAS_BASE = (import.meta.env?.VITE_ATLAS_BASE_URL || `${BASE}/atlas`).replace(/\/$/, "");
 const url = (p: string) => `${ATLAS_BASE}/${p}`;
+
+async function fetchIdIndex(): Promise<IdIndexFile | null> {
+  const once = () =>
+    fetch(url("i18n/id/index.json"))
+      .then((r) => (r.ok ? (r.json() as Promise<IdIndexFile>) : null))
+      .catch(() => null);
+  return (await once()) ?? (await once());
+}
 
 export async function loadOpenAtlas(): Promise<Atlas> {
   const lang = getLang();
   const [res, idIndex] = await Promise.all([
     fetch(url("index.json")),
-    lang === "id"
-      ? fetch(url("i18n/id/index.json"))
-          .then((r) => (r.ok ? (r.json() as Promise<IdIndexFile>) : null))
-          .catch(() => null)
-      : Promise.resolve(null),
+    lang === "id" ? fetchIdIndex() : Promise.resolve(null),
   ]);
   if (!res.ok) throw new Error(t("词库索引加载失败（{status}）", { status: res.status }));
   const idx = (await res.json()) as IndexFile;
