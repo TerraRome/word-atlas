@@ -147,7 +147,7 @@
       "manfaat; nilai guna"
     ],
     "ex": [
-      "Mobil bekas ini jarak tempuhnya rendah sekali untuk usianya.",
+      "Mobil bekas ini jarak tempuhnya ternyata rendah sekali untuk usianya.",
       "Kendaraan dengan efisiensi bahan bakar yang lebih baik dapat menurunkan biaya transportasi rumah tangga dan mengurangi permintaan bahan bakar fosil."
     ],
     "col": [
@@ -446,7 +446,7 @@
       "sebagian besar; terutama"
     ],
     "ex": [
-      "Pantai itu sebagian besar sepi saat kami tiba.",
+      "Sebagian besar pantai itu kosong saat kami tiba.",
       "Keberhasilan kampanye kesehatan masyarakat sebagian besar bergantung pada komunikasi yang jelas dan kepercayaan masyarakat yang luas."
     ],
     "col": [
@@ -481,7 +481,7 @@
       "energik; berenergi; penuh semangat"
     ],
     "ex": [
-      "Anak anjing kami yang energik mengejar bola di sekitar taman.",
+      "Anak anjing kami yang energik mengejar bola ke sana kemari di halaman.",
       "Aktivitas fisik secara teratur dapat membantu pekerja kantor merasa lebih berenergi dan menjaga konsentrasi sepanjang hari."
     ],
     "col": [
@@ -772,7 +772,7 @@
     "src": "11b6f8fe4e44",
     "senses": [
       "sangat penting; krusial",
-      "kritis; mengecam",
+      "kritis; bersifat mengkritik",
       "kritis (kondisi gawat); gawat"
     ],
     "ex": [
@@ -1098,7 +1098,7 @@
   "literacy": {
     "src": "816422ab8743",
     "senses": [
-      "kemampuan baca tulis; melek huruf",
+      "kemampuan baca tulis; keaksaraan",
       "literasi"
     ],
     "ex": [
@@ -1303,10 +1303,10 @@
     "src": "779744265b55",
     "senses": [
       "secara efektif",
-      "pada praktiknya; sebenarnya"
+      "pada praktiknya; pada dasarnya"
     ],
     "ex": [
-      "Sikat sederhana ini membersihkan sepatu berlumpur secara sangat efektif.",
+      "Di luar dugaan, sikat sederhana ini membersihkan sepatu berlumpur dengan efektif.",
       "Sekolah dapat mengurangi sampah secara efektif dengan mendorong siswa menggunakan kembali bahan selama kegiatan di kelas."
     ],
     "col": [
@@ -1319,7 +1319,7 @@
   "enlarge": {
     "src": "7aef5007b3c2",
     "senses": [
-      "memperbesar; memperluas"
+      "memperbesar; memperluas; membesar"
     ],
     "ex": [
       "Bisakah kamu memperbesar foto ini supaya bisa kita bingkai?",
@@ -1516,7 +1516,7 @@
     "col": [
       "kementerian pendidikan",
       "kementerian luar negeri",
-      "kementerian kesehatan"
+      "Kementerian Kesehatan"
     ],
     "tip": "Nama kementerian dalam bahasa Inggris sering menggunakan pola Ministry of diikuti bidangnya, seperti Ministry of Health."
   },
@@ -1598,7 +1598,7 @@
       "vital (bagi kehidupan)"
     ],
     "ex": [
-      "Mantel hangat sangat penting pada pagi-pagi yang sangat dingin ini.",
+      "Mantel hangat sangat penting pada pagi yang sangat dingin seperti sekarang ini.",
       "Transportasi umum yang andal memainkan peran sangat penting dalam mengurangi kemacetan perkotaan dan meningkatkan akses terhadap pekerjaan."
     ],
     "col": [
@@ -1615,7 +1615,7 @@
       "lewat jatuh tempo; menunggak"
     ],
     "ex": [
-      "Akhirnya aku melunasi tagihan yang sudah lewat jatuh tempo pagi ini.",
+      "Pagi ini akhirnya aku melunasi tagihan yang sudah lewat jatuh tempo.",
       "Konseling keuangan dapat membantu rumah tangga mengelola pembayaran yang lewat jatuh tempo dan menghindari utang yang semakin menumpuk."
     ],
     "col": [

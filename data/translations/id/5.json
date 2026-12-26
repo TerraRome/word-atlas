@@ -48,7 +48,7 @@
       "pada bulan Juli",
       "awal Juli",
       "akhir Juli",
-      "menjelang akhir Juli"
+      "paling lambat akhir Juli"
     ],
     "tip": "Nama bulan dalam bahasa Inggris selalu diawali huruf kapital. Gunakan preposisi in untuk bulan, seperti in July."
   },
@@ -145,7 +145,7 @@
     ],
     "ex": [
       "Seekor monyet kecil berayun di antara dahan-dahan di atas kepala kami.",
-      "Melindungi hutan tropis membantu melestarikan populasi monyet dan ekosistem kompleks yang menjadi tempat bergantungnya."
+      "Melindungi hutan tropis membantu melestarikan populasi monyet dan ekosistem kompleks yang menjadi tumpuan hidupnya."
     ],
     "col": [
       "sekawanan monyet",
@@ -163,7 +163,7 @@
     ],
     "ex": [
       "Sini, duduk di sebelahku di bangku taman.",
-      "Siswa yang duduk dalam waktu lama sebaiknya mengambil istirahat secara teratur untuk menjaga kesehatan fisik mereka."
+      "Siswa yang duduk dalam waktu lama sebaiknya beristirahat secara teratur untuk menjaga kesehatan fisik mereka."
     ],
     "col": [
       "duduk",
@@ -177,7 +177,7 @@
     "src": "f494022014bc",
     "senses": [
       "tempat duduk; kursi",
-      "mendudukkan; menampung (tempat duduk)",
+      "mendudukkan; menampung (sejumlah orang duduk)",
       "kursi (parlemen)"
     ],
     "ex": [
@@ -200,7 +200,7 @@
       "menangkupkan (tangan)"
     ],
     "ex": [
-      "Aku menghangatkan tanganku di sekeliling secangkir teh.",
+      "Aku menghangatkan tanganku dengan menggenggam secangkir teh.",
       "Mendorong pelanggan untuk membawa cangkir pakai ulang dapat membantu kafe mengurangi sampah dari kemasan sekali pakai."
     ],
     "col": [
@@ -317,7 +317,7 @@
     "src": "e9d4822d56cc",
     "senses": [
       "di; di dalam",
-      "selama; dalam",
+      "pada; dalam (waktu)",
       "di dalam; masuk; di rumah"
     ],
     "ex": [
@@ -326,11 +326,11 @@
     ],
     "col": [
       "sebelumnya; di muka",
-      "di pagi hari",
+      "pada pagi hari",
       "di tempat umum; secara terbuka",
-      "tepat waktu"
+      "tidak terlambat; pada waktunya"
     ],
-    "tip": "in two days biasanya berarti 'dalam dua hari lagi'; bulan dan tahun juga memakai preposisi in."
+    "tip": "in two days biasanya berarti 'dua hari lagi'; bulan dan tahun juga memakai preposisi in."
   },
   "top": {
     "src": "48e3cf700c11",
@@ -405,7 +405,7 @@
   "turn": {
     "src": "f8b9b8e21b0d",
     "senses": [
-      "memutar; berbelok",
+      "berputar; memutar; berbelok",
       "berubah menjadi; menjadi",
       "giliran"
     ],
@@ -430,11 +430,11 @@
     ],
     "ex": [
       "Dia menyisakan potongan kue terakhir untuk adiknya.",
-      "Setiap bagian bukti harus dinilai secara cermat sebelum peneliti menarik kesimpulan mengenai perubahan lingkungan."
+      "Setiap bukti harus dinilai secara cermat sebelum peneliti menarik kesimpulan mengenai perubahan lingkungan."
     ],
     "col": [
       "sebuah saran",
-      "sebuah peralatan",
+      "sebuah alat",
       "sebuah karya musik",
       "merangkai; menyusun"
     ],
@@ -594,7 +594,7 @@
     "col": [
       "perasaan lega",
       "menyakiti perasaan seseorang",
-      "kehilangan rasa",
+      "mati rasa",
       "perasaan campur aduk"
     ],
     "tip": "Bentuk jamak feelings sering berarti 'perasaan' atau 'emosi', sedangkan have a feeling that digunakan untuk menyatakan firasat."
@@ -761,7 +761,7 @@
       "ceria; riang"
     ],
     "ex": [
-      "Kami sarapan di balkon yang cerah pagi ini.",
+      "Pagi ini kami sarapan di balkon yang cerah oleh sinar matahari.",
       "Wilayah beriklim cerah dapat menghasilkan listrik dalam jumlah besar melalui proyek energi surya yang terencana dengan baik."
     ],
     "col": [
@@ -866,7 +866,7 @@
     ],
     "ex": [
       "Kami menyewa apartemen kecil di atas toko roti yang ramai.",
-      "Membangun apartemen terjangkau di dekat transportasi umum dapat mengurangi biaya perjalanan kerja bagi banyak pekerja perkotaan."
+      "Membangun apartemen terjangkau di dekat transportasi umum dapat mengurangi biaya perjalanan pergi-pulang kerja bagi banyak pekerja perkotaan."
     ],
     "col": [
       "menyewa apartemen",
@@ -942,7 +942,7 @@
     ],
     "col": [
       "daging mentah",
-      "daging tanpa lemak",
+      "daging rendah lemak",
       "daging merah",
       "konsumsi daging"
     ],
@@ -988,7 +988,7 @@
     ],
     "ex": [
       "Bibiku mengajariku cara menambal kemeja.",
-      "Sekolah seharusnya mengajarkan anak-anak cara mengevaluasi informasi daring daripada sekadar menghafal fakta."
+      "Sekolah seharusnya mengajari anak-anak cara mengevaluasi informasi daring daripada sekadar menghafal fakta."
     ],
     "col": [
       "mengajar mata pelajaran",
@@ -1113,7 +1113,7 @@
     ],
     "ex": [
       "Syalnya yang panjang hampir menyentuh trotoar yang basah.",
-      "Waktu perjalanan kerja yang lama dapat mengurangi kesempatan bersantai pekerja dan berdampak negatif pada kualitas hidup mereka secara keseluruhan."
+      "Waktu perjalanan pergi-pulang kerja yang lama dapat mengurangi kesempatan bersantai pekerja dan berdampak negatif pada kualitas hidup mereka secara keseluruhan."
     ],
     "col": [
       "waktu yang lama",
@@ -1148,7 +1148,7 @@
     ],
     "ex": [
       "Pelayan restoran membawakan sup kami dan dua roti kecil yang hangat.",
-      "Pramusaji yang terlatih dapat meningkatkan pengalaman bersantap dengan menanggapi pelanggan yang memiliki beragam kebutuhan secara sabar."
+      "Pramusaji yang terlatih dapat meningkatkan pengalaman bersantap dengan sabar menanggapi pelanggan yang memiliki kebutuhan berbeda-beda."
     ],
     "col": [
       "bekerja sebagai pramusaji",
@@ -1219,7 +1219,7 @@
     ],
     "ex": [
       "Cerita lucu itu membuat semua orang di meja tertawa.",
-      "Guru terkadang menggunakan contoh yang lucu agar konsep yang sulit lebih mudah diingat dan mendorong siswa untuk berpartisipasi."
+      "Guru terkadang menggunakan contoh yang lucu untuk membuat konsep yang sulit lebih mudah diingat dan mendorong siswa berpartisipasi."
     ],
     "col": [
       "cerita lucu",
@@ -1584,7 +1584,7 @@
     ],
     "ex": [
       "Aku mengemas sikat gigiku di saku samping.",
-      "Mengganti sikat gigi yang sudah aus secara rutin membantu menjaga kebersihan mulut dengan memastikan gigi dibersihkan secara efektif."
+      "Secara rutin mengganti sikat gigi yang sudah aus membantu menjaga kebersihan mulut dengan memastikan gigi dibersihkan secara efektif."
     ],
     "col": [
       "sikat gigi elektrik",
@@ -1656,7 +1656,7 @@
     ],
     "ex": [
       "Aku suka membaca di dekat jendela saat sore hujan.",
-      "Banyak warga menyukai keberadaan ruang hijau di dekat tempat tinggal mereka karena menyediakan ruang untuk berolahraga dan bersantai."
+      "Banyak warga menyukai keberadaan ruang hijau di dekat tempat tinggal mereka karena memberikan kesempatan untuk berolahraga dan bersantai."
     ],
     "col": [
       "suka melakukan sesuatu",
@@ -1753,9 +1753,9 @@
     "col": [
       "pertanyaan apa pun",
       "kapan saja",
-      "mana pun dari ini",
+      "yang mana pun di antara ini",
       "hampir tidak ada"
     ],
-    "tip": "Dalam kalimat tanya dan negatif, any sering berarti 'ada' atau 'sedikit pun'; dalam kalimat positif berarti 'mana pun' atau 'apa pun'."
+    "tip": "Dalam kalimat tanya, any sering tidak perlu diterjemahkan; dalam kalimat negatif, not any berarti 'tidak ada' atau 'tidak sedikit pun'. Dalam kalimat positif, any berarti 'mana pun' atau 'apa pun'."
   }
 }

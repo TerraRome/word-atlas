@@ -40,7 +40,7 @@
       "dominan (genetika)"
     ],
     "ex": [
-      "Biru adalah warna yang dominan di ruang tamu kami.",
+      "Biru adalah warna yang dominan di ruang keluarga kami.",
       "Mobil pribadi tetap menjadi moda transportasi yang dominan di kota-kota dengan investasi transportasi umum yang terbatas."
     ],
     "col": [
@@ -253,8 +253,8 @@
       "Pemerintah harus segera menangani kekurangan air melalui perbaikan infrastruktur dan kebijakan yang mendorong konsumsi secara bertanggung jawab."
     ],
     "col": [
-      "sangat dibutuhkan segera",
-      "sangat membutuhkan",
+      "dibutuhkan segera",
+      "membutuhkan dengan segera",
       "bertindak segera"
     ],
     "tip": "urgently menekankan bahwa sesuatu perlu segera ditangani karena mendesak, bukan sekadar dilakukan dengan cepat."
@@ -297,7 +297,7 @@
     "src": "ddfa7eeb07bd",
     "senses": [
       "potongan panjang; jalur",
-      "mengelupas; mengupas",
+      "mengupas; mengelupaskan",
       "mencabut; merampas"
     ],
     "ex": [
@@ -306,7 +306,7 @@
     ],
     "col": [
       "sepotong kertas panjang",
-      "mengelupas cat",
+      "mengelupaskan cat",
       "mencabut hak seseorang"
     ],
     "tip": "Bentuk lampau strip adalah stripped dengan huruf p ganda. Untuk arti 'mencabut', gunakan pola strip someone of something."
@@ -463,7 +463,7 @@
       "menunjuk komite",
       "pada waktu yang ditetapkan"
     ],
-    "tip": "Untuk arti 'mengangkat' jabatan, gunakan pola appoint someone as atau appoint someone to diikuti nama jabatan."
+    "tip": "Untuk arti 'mengangkat', gunakan appoint someone as diikuti nama jabatan (appoint her as manager), atau appoint someone to diikuti posisi atau badan (appoint her to the post, appoint her to the board)."
   },
   "audio-visual": {
     "src": "9775c4df2639",
@@ -817,16 +817,16 @@
   "loop": {
     "src": "5d72b4ccde65",
     "senses": [
-      "simpul; lingkaran; rute melingkar",
+      "lingkaran; lengkungan; rute melingkar",
       "melingkarkan; mengulang terus-menerus",
       "putaran; pengulangan"
     ],
     "ex": [
-      "Dia membuat simpul di tali itu untuk menggantung tanaman.",
+      "Dia membuat lingkaran pada tali itu untuk menggantung tanaman.",
       "Rute bus yang membentuk jalur melingkar dapat menghubungkan kawasan permukiman dengan sekolah dan pusat kesehatan setempat."
     ],
     "col": [
-      "simpul tali",
+      "lingkaran tali",
       "diputar berulang-ulang",
       "siklus umpan balik",
       "berputar mengelilingi"
@@ -910,7 +910,7 @@
       "baru; baru saja"
     ],
     "ex": [
-      "Kami makan siang di kafe sudut yang baru dibuka itu.",
+      "Kami makan siang di kafe di sudut jalan yang baru dibuka itu.",
       "Guru yang baru lulus sertifikasi sering kali membutuhkan dukungan tambahan untuk mengelola kelas yang beragam secara efektif pada tahun pertama mereka."
     ],
     "col": [
@@ -946,7 +946,7 @@
       "sialan; menyebalkan"
     ],
     "ex": [
-      "Para kritikus mengecam keras drama itu karena akhirnya lemah.",
+      "Para kritikus mengecam keras drama itu karena bagian akhirnya lemah.",
       "Para pegiat mengecam keras usulan tersebut karena hampir tidak memberikan perlindungan bagi satwa liar yang terancam oleh pengembangan industri lebih lanjut."
     ],
     "col": [
@@ -1136,7 +1136,7 @@
     "src": "45cc7575ae47",
     "senses": [
       "mengubah; mengonversi",
-      "berpindah agama; memeluk agama baru",
+      "berpindah agama; membuat (seseorang) berpindah agama",
       "orang yang berpindah agama; penganut baru"
     ],
     "ex": [
@@ -1200,7 +1200,7 @@
       "kontrak berakhir",
       "berakhir pada tengah malam"
     ],
-    "tip": "expire adalah kata kerja intransitif: untuk menyatakan kontrak habis masa berlakunya, gunakan expires, bukan is expired."
+    "tip": "expire adalah kata kerja intransitif, jadi tidak diikuti objek. Untuk menyatakan 'kontrak itu sudah habis masa berlakunya', gunakan the contract has expired."
   },
   "mold": {
     "src": "69892925ba44",
@@ -1215,7 +1215,7 @@
     ],
     "col": [
       "cetakan silikon",
-      "membentuk hingga jadi",
+      "membentuk menjadi bentuk tertentu",
       "pertumbuhan jamur",
       "mendobrak kebiasaan lama"
     ],
@@ -1383,7 +1383,7 @@
       "telegram"
     ],
     "ex": [
-      "Nenek menyimpan telegram yang mengabarkan kedatangan kakaknya dengan selamat.",
+      "Nenek menyimpan telegram yang mengabarkan bahwa saudara laki-lakinya telah tiba dengan selamat.",
       "Sebelum layanan telepon tersedia secara luas, mengirim telegram merupakan cara penting untuk menyampaikan berita mendesak."
     ],
     "col": [
@@ -1487,7 +1487,7 @@
       "Pihak berwenang harus memberi izin kepada penyedia layanan penitipan anak secara cermat agar fasilitasnya memenuhi standar keselamatan dan kualitas yang layak."
     ],
     "col": [
-      "memberi izin seseorang melakukan sesuatu",
+      "memberi izin kepada seseorang untuk melakukan sesuatu",
       "surat izin mengemudi",
       "mengajukan surat izin",
       "operator berlisensi"
@@ -1687,8 +1687,8 @@
       "harta peninggalan; warisan"
     ],
     "ex": [
-      "Kami berjalan melewati danau di tanah milik luas pedesaan yang tua itu.",
-      "Kawasan perumahan baru sebaiknya dilengkapi ruang terbuka hijau dan akses transportasi yang andal menuju pusat lapangan kerja terdekat."
+      "Kami berjalan melewati danau di tanah milik tua yang luas di pedesaan itu.",
+      "Kawasan perumahan baru sebaiknya dilengkapi ruang terbuka hijau dan akses transportasi yang andal menuju pusat lapangan kerja di sekitarnya."
     ],
     "col": [
       "tanah milik luas di pedesaan",
@@ -1731,6 +1731,6 @@
       "kelembapan menguap",
       "harapan sirna"
     ],
-    "tip": "Penguapan tidak selalu harus mendidih. Secara kiasan, evaporate juga dipakai untuk harapan atau rasa percaya diri yang 'sirna'."
+    "tip": "Air dapat evaporate ('menguap') tanpa harus mendidih. Secara kiasan, evaporate juga dipakai untuk harapan atau rasa percaya diri yang 'sirna'."
   }
 }

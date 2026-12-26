@@ -294,7 +294,7 @@
     ],
     "col": [
       "lemari tanam",
-      "ruang ganti pakaian",
+      "ruang penyimpanan pakaian",
       "ruang lemari"
     ],
     "tip": "closet bukan berarti 'kloset' (toilet) seperti dalam bahasa Indonesia; dalam bahasa Inggris AS artinya 'lemari pakaian' (di Inggris: wardrobe)."
@@ -621,7 +621,7 @@
       "timbal"
     ],
     "ex": [
-      "Pemandu kami memandu kami melewati hutan dengan selamat.",
+      "Pemandu kami memimpin kami melewati hutan dengan selamat.",
       "Akses transportasi umum yang buruk dapat menyebabkan ketergantungan yang lebih besar pada mobil pribadi."
     ],
     "col": [
@@ -673,7 +673,7 @@
     ],
     "ex": [
       "Pengasuh anak sementara itu membacakan cerita saat anak-anak makan.",
-      "Menemukan pengasuh anak sementara yang dapat diandalkan membantu orang tua menyeimbangkan urusan malam sesekali dengan tanggung jawab mengasuh anak."
+      "Menemukan pengasuh anak sementara yang dapat diandalkan dapat membantu orang tua menyeimbangkan acara malam yang sesekali mereka hadiri dengan tanggung jawab mengasuh anak."
     ],
     "col": [
       "menyewa pengasuh anak sementara",
@@ -709,7 +709,7 @@
     ],
     "col": [
       "memasang sabuk pengaman",
-      "memasang kancing",
+      "mengancingkan",
       "mengencangkan dengan kuat"
     ],
     "tip": "Huruf t pada fasten tidak dilafalkan; lawan katanya adalah unfasten yang berarti 'melepaskan'."
@@ -778,12 +778,12 @@
     ],
     "ex": [
       "Sepupuku berbuat curang dengan menyembunyikan kartu di bawah meja.",
-      "Sekolah dapat mencegah siswa menyontek dengan merancang penilaian yang menghargai pemikiran orisinal daripada hafalan."
+      "Sekolah dapat mencegah siswa menyontek dengan merancang penilaian yang lebih menghargai pemikiran orisinal daripada hafalan."
     ],
     "col": [
       "menyontek saat ujian",
       "berbuat curang saat main kartu",
-      "menipu uang seseorang"
+      "menipu seseorang untuk mengambil uangnya"
     ],
     "tip": "Pola cheat someone out of something berarti 'menipu seseorang untuk mengambil sesuatu miliknya'."
   },
@@ -888,7 +888,7 @@
       "Sekolah perlu menyadari bahwa perbedaan kepribadian dapat memengaruhi cara siswa berpartisipasi dalam kegiatan kelompok."
     ],
     "col": [
-      "kepribadian yang ramah",
+      "kepribadian yang supel",
       "ciri kepribadian",
       "kepribadian yang kuat",
       "tokoh televisi"
@@ -955,7 +955,7 @@
     "src": "540ba6b1cead",
     "senses": [
       "global; sedunia",
-      "menyeluruh; keseluruhan"
+      "menyeluruh"
     ],
     "ex": [
       "Guru kami menunjukkan peta suhu global kepada kami.",
@@ -1017,7 +1017,7 @@
     ],
     "col": [
       "menggali lubang",
-      "menggali keluar",
+      "menggali dan mengeluarkan",
       "menyelidiki secara mendalam",
       "penggalian arkeologi"
     ],
@@ -1149,12 +1149,12 @@
   "tune": {
     "src": "e91146611e07",
     "senses": [
-      "nada; melodi",
+      "melodi; lagu",
       "menyetem (alat musik)",
       "menyetel; menyesuaikan"
     ],
     "ex": [
-      "Kakakku bersiul menyenandungkan melodi yang ceria sambil mencuci piring.",
+      "Kakakku menyiulkan melodi yang ceria sambil mencuci piring.",
       "Melodi yang mudah diingat dapat membantu pelajar usia dini mengingat kosakata baru dan menumbuhkan rasa percaya diri saat berbicara."
     ],
     "col": [
@@ -1342,7 +1342,7 @@
     "senses": [
       "rata-rata; biasa saja",
       "nilai rata-rata; tingkat rata-rata",
-      "mencapai rata-rata"
+      "rata-rata mencapai; rata-rata berjumlah"
     ],
     "ex": [
       "Harga rata-rata jaket-jaket ini cukup masuk akal.",
@@ -1379,7 +1379,7 @@
     ],
     "ex": [
       "Pustakawan itu membantuku menemukan buku tentang burung.",
-      "Pustakawan sekolah mendukung pembelajaran mandiri dengan mengajarkan siswa cara menemukan sumber tepercaya dan mengevaluasi informasi."
+      "Pustakawan sekolah mendukung pembelajaran mandiri dengan mengajari siswa cara menemukan sumber tepercaya dan mengevaluasi informasi."
     ],
     "col": [
       "pustakawan sekolah",
@@ -1440,7 +1440,7 @@
   "starting": {
     "src": "4cf3c4b1de5b",
     "senses": [
-      "awal; mula-mula",
+      "awal",
       "permulaan; penyalaan (mesin)"
     ],
     "ex": [
@@ -1459,7 +1459,7 @@
     "src": "ab05c96f1fe6",
     "senses": [
       "selain",
-      "lagipula; selain itu"
+      "lagi pula; selain itu"
     ],
     "ex": [
       "Selain apel, kita butuh roti dan susu segar.",
@@ -1467,7 +1467,7 @@
     ],
     "col": [
       "selain itu",
-      "selain menjadi",
+      "selain merupakan",
       "selain fakta bahwa"
     ],
     "tip": "besides berarti 'selain' atau 'selain itu', sedangkan beside (tanpa -s) berarti 'di samping'."
@@ -1475,7 +1475,7 @@
   "invention": {
     "src": "5f9795905a4b",
     "senses": [
-      "ciptaan; barang temuan",
+      "ciptaan; hasil penemuan",
       "penemuan; penciptaan",
       "karangan; rekaan"
     ],
@@ -1497,7 +1497,7 @@
       "retakan; perpecahan; perbedaan pendapat"
     ],
     "ex": [
-      "Kami membagi kue itu dan memberikannya kepada tetangga.",
+      "Kami membelah kue itu dan berbagi dengan tetangga kami.",
       "Sekolah terkadang membagi kelas besar menjadi kelompok-kelompok kecil untuk memberikan perhatian dan dukungan yang lebih personal."
     ],
     "col": [
@@ -1590,7 +1590,7 @@
       "seikat jerami",
       "topi jerami",
       "sedotan minum",
-      "puncak kesabaran"
+      "hal terakhir yang menghabiskan kesabaran"
     ],
     "tip": "Tidak dapat dihitung saat berarti 'jerami', tetapi dapat dihitung saat berarti 'sedotan'; hay merujuk pada rumput kering untuk pakan ternak."
   },
@@ -1665,11 +1665,11 @@
       "mengikutsertakan; melibatkan (seseorang)"
     ],
     "ex": [
-      "Pekerjaan baruku melibatkan berbicara dengan pelanggan sepanjang hari.",
+      "Pekerjaan baruku mencakup kegiatan berbicara dengan pelanggan sepanjang hari.",
       "Pemerintah daerah sebaiknya mengikutsertakan warga dalam keputusan perencanaan untuk memastikan pembangunan baru memenuhi kebutuhan masyarakat."
     ],
     "col": [
-      "melibatkan melakukan sesuatu",
+      "mencakup kegiatan melakukan sesuatu",
       "mengikutsertakan seseorang dalam sesuatu",
       "terlibat erat"
     ],

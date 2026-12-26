@@ -44,7 +44,7 @@
       "memerintah dengan semena-mena; menyuruh-nyuruh"
     ],
     "ex": [
-      "Atasanku mengizinkanku pulang lebih awal untuk janjiku.",
+      "Atasanku mengizinkanku pulang lebih awal karena aku ada janji.",
       "Atasan yang suportif dapat meningkatkan kepuasan karyawan dengan memberikan umpan balik yang membangun dan menghargai kontribusi individu."
     ],
     "col": [
@@ -78,7 +78,7 @@
     ],
     "ex": [
       "Tidak sopan menyela pembicaraannya saat makan malam.",
-      "Sekolah sebaiknya mengajarkan anak-anak cara menyampaikan ketidaksetujuan secara santun tanpa melontarkan komentar kasar tentang orang lain."
+      "Sekolah sebaiknya mengajari anak-anak cara menyampaikan ketidaksetujuan secara santun tanpa melontarkan komentar kasar tentang orang lain."
     ],
     "col": [
       "tidak sopan kepada seseorang",
@@ -94,7 +94,7 @@
     ],
     "ex": [
       "Aku menemukan sarung tanganku yang hilang di bawah kursi dapur.",
-      "Tenaga kesehatan sebaiknya mengganti sarung tangan sekali pakai di antara tiap pasien untuk mengurangi risiko penyebaran infeksi."
+      "Tenaga kesehatan sebaiknya mengganti sarung tangan sekali pakai setiap kali berganti pasien untuk mengurangi risiko penyebaran infeksi."
     ],
     "col": [
       "sepasang sarung tangan",
@@ -174,7 +174,7 @@
       "melafalkan dengan benar",
       "menyatakan seseorang tidak bersalah"
     ],
-    "tip": "Bentuk kata bendanya adalah pronunciation, perhatikan tidak ada huruf o di tengahnya."
+    "tip": "Bentuk kata bendanya adalah pronunciation; perhatikan ejaannya nun, bukan noun seperti pada pronounce."
   },
   "ability": {
     "src": "641f0ec72fc6",
@@ -517,7 +517,7 @@
     "src": "e3a016b5142a",
     "senses": [
       "sosial; kemasyarakatan",
-      "sosial (pergaulan); pergaulan",
+      "sosial (berkaitan dengan pergaulan)",
       "berkelompok (hewan)"
     ],
     "ex": [
@@ -742,7 +742,7 @@
     "col": [
       "menolak melakukan sesuatu",
       "menolak tawaran",
-      "menolak izin",
+      "menolak memberi izin",
       "pengangkutan sampah"
     ],
     "tip": "Sebagai kata benda dilafalkan /ˈrefjuːs/ dengan tekanan di awal. Sebagai kata kerja diikuti to + kata kerja dasar, bukan bentuk -ing."
@@ -755,7 +755,7 @@
     ],
     "ex": [
       "Malam ini aku merasa terlalu malas untuk memasak makan malam.",
-      "Siswa yang kesulitan mengerjakan pekerjaan rumah tidak seharusnya langsung dianggap malas, karena mungkin ada kesulitan belajar yang terlibat."
+      "Siswa yang kesulitan mengerjakan pekerjaan rumah tidak seharusnya langsung dianggap malas, karena penyebabnya mungkin kesulitan belajar."
     ],
     "col": [
       "terlalu malas untuk",
@@ -808,7 +808,7 @@
     "col": [
       "di tempat lain mana pun",
       "dari mana saja",
-      "hampir tidak di mana pun"
+      "hampir tidak ada di mana pun"
     ],
     "tip": "Termasuk kata keterangan tempat, bukan kata benda, dan umum dipakai pada kalimat tanya atau negatif; anywhere else berarti 'di tempat lain'."
   },
@@ -887,7 +887,7 @@
   "gardening": {
     "src": "3bf341e57146",
     "senses": [
-      "berkebun; pertamanan"
+      "kegiatan berkebun"
     ],
     "ex": [
       "Nenekku suka berkebun pada pagi musim semi yang sejuk.",
@@ -904,7 +904,7 @@
     "src": "9570ddfc85b4",
     "senses": [
       "selancar",
-      "berselancar (di internet)"
+      "penjelajahan internet"
     ],
     "ex": [
       "Kami pergi berselancar di pantai pagi-pagi sekali hari ini.",
@@ -1537,7 +1537,7 @@
       "daging sapi panggang",
       "daging sapi cincang",
       "semur daging sapi",
-      "daging sapi tanpa lemak"
+      "daging sapi rendah lemak"
     ],
     "tip": "Sebagai makanan, beef tidak dapat dihitung: gunakan some beef, bukan a beef."
   },

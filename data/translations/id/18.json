@@ -387,7 +387,7 @@
     ],
     "ex": [
       "Dia mengalami patah tulang di pergelangan tangannya saat bermain seluncur es.",
-      "Olahraga beban secara teratur membantu menjaga kekuatan tulang dan dapat mengurangi risiko patah tulang pada lansia."
+      "Olahraga yang menumpu berat badan secara teratur membantu menjaga kekuatan tulang dan dapat mengurangi risiko patah tulang pada lansia."
     ],
     "col": [
       "patah tulang",
@@ -524,7 +524,7 @@
   "amaze": {
     "src": "afcc50f43694",
     "senses": [
-      "membuat takjub; mengagumkan"
+      "membuat takjub; membuat kagum"
     ],
     "ex": [
       "Trik pintar pesulap itu tidak pernah gagal membuat anak-anak takjub.",
@@ -619,7 +619,7 @@
     ],
     "col": [
       "mengklaim bahwa",
-      "mengklaim tanggung jawab atas",
+      "mengaku bertanggung jawab atas",
       "menuntut ganti rugi",
       "mengajukan klaim atau tuntutan"
     ],
@@ -703,7 +703,7 @@
     "src": "79fd16f2e5db",
     "senses": [
       "ringan",
-      "sejuk; tidak terlalu dingin",
+      "cukup hangat; tidak terlalu dingin",
       "tidak pedas; lembut (rasa)"
     ],
     "ex": [
@@ -712,11 +712,11 @@
     ],
     "col": [
       "gejala ringan",
-      "cuaca sejuk",
+      "cuaca yang cukup hangat",
       "rasa yang lembut",
       "sakit kepala ringan"
     ],
-    "tip": "mild dapat dipakai untuk gejala, cuaca, maupun rasa, tetapi berarti 'ringan', bukan 'tidak berbahaya'."
+    "tip": "Arti mild bergantung pada konteks: 'ringan' untuk gejala, 'cukup hangat' untuk cuaca, dan 'tidak pedas' atau 'lembut' untuk rasa."
   },
   "hostel": {
     "src": "3b61e9172932",
@@ -849,7 +849,7 @@
     ],
     "ex": [
       "Konten podcast ini selalu membuatku tertawa.",
-      "Sekolah sebaiknya mengajarkan siswa mengevaluasi konten daring secara kritis daripada menerima setiap klaim sebagai informasi yang tepercaya."
+      "Sekolah sebaiknya mengajari siswa mengevaluasi konten daring secara kritis daripada menerima setiap klaim sebagai informasi yang tepercaya."
     ],
     "col": [
       "konten daring",
@@ -914,7 +914,7 @@
   "freezing": {
     "src": "b9f73da0b2c8",
     "senses": [
-      "sangat dingin; membeku",
+      "sangat dingin; di bawah titik beku",
       "titik beku"
     ],
     "ex": [
@@ -1208,7 +1208,7 @@
   "disabled": {
     "src": "8cf56a6b6012",
     "senses": [
-      "difabel; penyandang disabilitas"
+      "difabel; memiliki disabilitas"
     ],
     "ex": [
       "Kolam renang itu punya lift untuk perenang difabel.",
@@ -1333,7 +1333,7 @@
       "daging panggang; hidangan daging panggang"
     ],
     "ex": [
-      "Kami biasanya memanggang kentang dengan bawang putih dan rempah segar.",
+      "Kami biasanya memanggang kentang dengan bawang putih dan herba segar.",
       "Keluarga dapat memanggang sayuran musiman di rumah untuk menyiapkan makanan bergizi tanpa bergantung pada makanan olahan tingkat tinggi."
     ],
     "col": [
@@ -1404,14 +1404,14 @@
     ],
     "ex": [
       "Dia merasakan kesedihan yang mendalam saat temannya pindah.",
-      "Interaksi sosial yang rutin dapat membantu mengurangi rasa kesedihan di kalangan lansia yang tinggal sendiri."
+      "Interaksi sosial yang rutin dapat membantu mengurangi perasaan sedih di kalangan lansia yang tinggal sendiri."
     ],
     "col": [
       "kesedihan mendalam",
-      "rasa kesedihan",
+      "rasa sedih",
       "diliputi kesedihan"
     ],
-    "tip": "sadness umumnya merupakan kata benda tak terhitung; frasa a sense of sadness berarti 'rasa kesedihan'."
+    "tip": "sadness umumnya merupakan kata benda tak terhitung; frasa a sense of sadness berarti 'rasa sedih'."
   },
   "cab": {
     "src": "8fdb7dc483d5",

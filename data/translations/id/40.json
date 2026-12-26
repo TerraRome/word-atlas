@@ -3,7 +3,7 @@
     "src": "89f7299c138c",
     "senses": [
       "pecahan; serpihan",
-      "terpecah; memecah belah"
+      "terpecah; memecah"
     ],
     "ex": [
       "Aku menemukan serpihan kaca biru di samping gerbang.",
@@ -156,7 +156,7 @@
     "senses": [
       "bermusuhan; menentang keras",
       "tidak ramah; ekstrem (kondisi)",
-      "milik musuh; pihak lawan"
+      "milik musuh; dari pihak lawan"
     ],
     "ex": [
       "Jawabannya yang bermusuhan membuat semua orang di meja merasa tidak nyaman.",
@@ -295,7 +295,7 @@
       "melodi"
     ],
     "ex": [
-      "Dia bersenandung melodi yang lembut sambil menyiram tanaman.",
+      "Dia menyenandungkan melodi yang lembut sambil menyiram tanaman.",
       "Melodi yang mudah diingat dapat membantu anak-anak mengingat kembali informasi, sehingga musik menjadi sarana yang berguna dalam pendidikan usia dini."
     ],
     "col": [
@@ -380,7 +380,7 @@
   "dialect": {
     "src": "b3657f157b36",
     "senses": [
-      "dialek; bahasa daerah"
+      "dialek"
     ],
     "ex": [
       "Nenekku berbicara dengan dialek yang kadang sulit kupahami.",
@@ -434,8 +434,8 @@
       "lanjutan; susulan"
     ],
     "ex": [
-      "Klinik menjadwalkan pemeriksaan lanjutan untuk memeriksa pemulihanku.",
-      "Penelitian lanjutan diperlukan untuk memastikan apakah program pelatihan tersebut menghasilkan peningkatan kerja yang bertahan lama."
+      "Klinik menjadwalkan pemeriksaan lanjutan untuk memantau pemulihanku.",
+      "Penelitian lanjutan diperlukan untuk memastikan apakah program pelatihan tersebut menghasilkan perbaikan jangka panjang dalam peluang kerja pesertanya."
     ],
     "col": [
       "janji pemeriksaan lanjutan",
@@ -640,7 +640,7 @@
     ],
     "ex": [
       "Aku biasanya menuangkan susu kedelai ke atas sereal sarapanku.",
-      "Kedelai menyediakan protein nabati, tetapi perluasan budidayanya dapat mengancam hutan jika lahan dibuka secara tidak bertanggung jawab."
+      "Kedelai menyediakan protein nabati, tetapi perluasan budi dayanya dapat mengancam hutan jika lahan dibuka secara tidak bertanggung jawab."
     ],
     "col": [
       "susu kedelai",
@@ -707,7 +707,7 @@
   "inevitably": {
     "src": "f3c5d24a19b1",
     "senses": [
-      "tidak terhindarkan; pasti"
+      "pasti; mau tidak mau"
     ],
     "ex": [
       "Tanpa disiram secara teratur, bunga-bunga ini pasti akan mati.",
@@ -715,7 +715,7 @@
     ],
     "col": [
       "pasti menyebabkan",
-      "tidak terhindarkan melibatkan",
+      "pasti melibatkan",
       "hampir pasti"
     ],
     "tip": "Lebih kuat daripada probably karena menunjukkan hasil yang tidak dapat dihindari."
@@ -750,7 +750,7 @@
     "col": [
       "tidak mengetahui faktanya",
       "tetap tidak tahu",
-      "komentar yang tidak berpengetahuan"
+      "komentar yang menunjukkan ketidaktahuan"
     ],
     "tip": "Sering dipakai dalam pola be ignorant of; hati-hati karena bisa bernada merendahkan jika ditujukan langsung kepada orang. Bukan berarti 'acuh tak acuh'."
   },
@@ -892,7 +892,7 @@
       "jerawat"
     ],
     "ex": [
-      "Jerawat kecil muncul di daguku semalaman.",
+      "Jerawat kecil muncul di daguku dalam semalam.",
       "Remaja yang mengalami jerawat mungkin lebih terbantu oleh perawatan kulit yang lembut daripada sering mencuci muka dengan sabun yang keras."
     ],
     "col": [
@@ -1065,7 +1065,7 @@
       "didorong oleh; bermotif"
     ],
     "ex": [
-      "Aku merasa lebih termotivasi setelah berolahraga di pagi hari.",
+      "Aku merasa lebih termotivasi setelah berolahraga pada pagi hari.",
       "Siswa lebih mungkin tetap termotivasi apabila guru memberikan umpan balik yang membangun dan tujuan yang dapat dicapai."
     ],
     "col": [
@@ -1152,7 +1152,7 @@
     ],
     "ex": [
       "Kami perlu persetujuan pemilik rumah sebelum mengecat dapur.",
-      "Proyek perumahan baru seharusnya hanya menerima persetujuan apabila pengembang membuktikan bahwa transportasi dan layanan publik yang memadai akan disediakan."
+      "Proyek perumahan baru seharusnya memperoleh persetujuan hanya apabila pengembang membuktikan bahwa transportasi dan layanan publik yang memadai akan disediakan."
     ],
     "col": [
       "memperoleh persetujuan",
@@ -1231,7 +1231,7 @@
   "external": {
     "src": "050a017c78ab",
     "senses": [
-      "luar; bagian luar",
+      "luar; di bagian luar",
       "eksternal; dari luar"
     ],
     "ex": [
@@ -1260,7 +1260,7 @@
       "memuji seseorang atas sesuatu",
       "meraih pujian",
       "pujian tinggi",
-      "menghujani pujian kepada"
+      "menghujani seseorang dengan pujian"
     ],
     "tip": "Polanya adalah praise someone for something. Sebagai kata benda, praise biasanya tidak dapat dihitung, jadi tidak memakai a."
   },
@@ -1355,7 +1355,7 @@
   "genetic": {
     "src": "3046d195fdc5",
     "senses": [
-      "genetis; keturunan"
+      "genetis; bersifat keturunan"
     ],
     "ex": [
       "Dokter menjelaskan bagaimana faktor genetis memengaruhi warna mata.",
@@ -1516,7 +1516,7 @@
       "menyibukkan"
     ],
     "ex": [
-      "Kardus-kardus tua ini memakan sebagian besar ruang kosong kami.",
+      "Kardus-kardus lama ini memakan sebagian besar tempat di kamar cadangan kami.",
       "Mobil pribadi menempati ruang kota yang berharga yang sebenarnya dapat digunakan untuk taman, jalur sepeda, atau trotoar yang lebih lebar."
     ],
     "col": [
@@ -1637,7 +1637,7 @@
     ],
     "ex": [
       "Pamanku yang buta warna kadang tertukar antara apel merah dan apel hijau.",
-      "Desainer sebaiknya menggunakan bentuk yang berbeda di samping warna agar informasi publik dapat diakses oleh pengguna yang buta warna."
+      "Desainer sebaiknya menggunakan bentuk yang jelas berbeda selain warna agar informasi publik dapat diakses oleh pengguna yang buta warna."
     ],
     "col": [
       "buta warna merah-hijau",
@@ -1666,7 +1666,7 @@
   "ripen": {
     "src": "8f0e8f852c53",
     "senses": [
-      "matang; mematangkan"
+      "menjadi matang; mematangkan"
     ],
     "ex": [
       "Taruh tomat hijau ini di ambang jendela supaya matang.",
@@ -1691,9 +1691,9 @@
       "Tanpa tempat berlindung yang memadai, keluarga yang mengungsi dapat berkerumun rapat di luar ruangan, sehingga meningkatkan risiko kedinginan dan penyakit."
     ],
     "col": [
-      "berkerumun rapat bersama",
+      "berkerumun rapat",
       "berkerumun rapat untuk menghangatkan diri",
-      "berkerumun rapat mengelilingi api unggun",
+      "berkerumun rapat di sekitar api",
       "pertemuan singkat tim"
     ],
     "tip": "Kata huddle menekankan posisi saling berdekatan, biasanya untuk menghangatkan diri, berlindung, atau berdiskusi singkat secara tertutup."

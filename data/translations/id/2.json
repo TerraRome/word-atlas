@@ -360,7 +360,7 @@
     "senses": [
       "manis",
       "baik hati; ramah",
-      "permen; manisan"
+      "permen; gula-gula"
     ],
     "ex": [
       "Stroberi ini cukup manis untuk dimakan tanpa gula.",
@@ -737,7 +737,7 @@
       "malam ini"
     ],
     "ex": [
-      "Kami akan membuat sup sayur untuk makan malam ini.",
+      "Nanti malam kami akan membuat sup sayur untuk makan malam.",
       "Warga akan bertemu pada malam ini untuk membahas cara agar transportasi umum dapat melayani masyarakat setempat dengan lebih baik."
     ],
     "col": [
@@ -898,7 +898,7 @@
     ],
     "ex": [
       "Hati-hati jangan sampai memecahkan mangkuk kaca itu.",
-      "Jeda istirahat yang teratur selama sesi belajar dapat meningkatkan konsentrasi dan membantu pelajar mengingat informasi baru."
+      "Istirahat yang teratur selama sesi belajar dapat meningkatkan konsentrasi dan membantu pelajar mengingat informasi baru."
     ],
     "col": [
       "beristirahat sejenak",
@@ -1195,7 +1195,7 @@
     ],
     "ex": [
       "Dia menyimpan buku catatan kecil di samping tempat tidurnya.",
-      "Membawa buku catatan selama penelitian lapangan memungkinkan peneliti merekam pengamatan yang mungkin tidak tertangkap oleh foto saja."
+      "Menggunakan buku catatan selama penelitian lapangan memungkinkan peneliti mencatat pengamatan yang mungkin tidak tertangkap oleh foto saja."
     ],
     "col": [
       "menulis di buku catatan",
@@ -1261,7 +1261,7 @@
     "src": "df84b507b520",
     "senses": [
       "sudah menikah; menikah",
-      "pernikahan; rumah tangga"
+      "berumah tangga; berkaitan dengan pernikahan"
     ],
     "ex": [
       "Kakak perempuanku sudah menikah dan tinggal di dekat pantai.",
@@ -1432,7 +1432,7 @@
       "musisi rekaman",
       "seniman berbakat"
     ],
-    "tip": "artist adalah kata benda ('seniman'), sedangkan artistic adalah kata sifat ('bersifat seni'). Jangan tertukar dengan arti 'artis' yang hanya merujuk pada selebritas."
+    "tip": "artist adalah kata benda, sedangkan artistic adalah kata sifat ('artistik'). artist paling sering berarti 'seniman' atau 'musisi', bukan sebutan umum untuk selebritas seperti 'artis' dalam bahasa Indonesia."
   },
   "stand": {
     "src": "40dfaaecba4e",
@@ -1497,7 +1497,7 @@
     ],
     "ex": [
       "Kami mengobrol tentang rencana liburan kami sambil makan malam.",
-      "Sekolah sebaiknya mengajarkan anak-anak tentang dampak lingkungan dari pilihan dan kebiasaan sehari-hari mereka."
+      "Sekolah sebaiknya mengajari anak-anak tentang dampak lingkungan dari pilihan dan kebiasaan sehari-hari mereka."
     ],
     "col": [
       "membicarakan",

@@ -149,7 +149,7 @@
     ],
     "ex": [
       "Pastikan tangga itu sudah kokoh sebelum kamu naik.",
-      "Pemerintah harus memastikan bahwa warga memiliki akses yang aman terhadap air bersih selama musim kemarau."
+      "Pemerintah harus memastikan bahwa warga memiliki akses yang aman terhadap air bersih selama masa kekeringan."
     ],
     "col": [
       "mendapatkan pekerjaan",
@@ -252,7 +252,7 @@
     ],
     "ex": [
       "Kami memasukkan perlengkapan berkemah ke dalam mobil.",
-      "Sekolah sebaiknya mengarahkan bimbingan karier mereka sesuai dengan kebutuhan siswa dan pasar tenaga kerja yang terus berubah."
+      "Sekolah sebaiknya menyesuaikan bimbingan karier mereka dengan kebutuhan siswa yang terus berubah dan pasar tenaga kerja yang lebih luas."
     ],
     "col": [
       "perlengkapan berkemah",
@@ -282,7 +282,7 @@
     "src": "66181f6b1df9",
     "senses": [
       "kusutan; belitan",
-      "mengusutkan; membelit",
+      "menjadi kusut; mengusutkan",
       "kesemrawutan; kekusutan"
     ],
     "ex": [
@@ -340,7 +340,7 @@
     ],
     "ex": [
       "Nasi mengandung karbohidrat yang memberimu energi untuk aktivitas sehari-hari.",
-      "Meskipun karbohidrat merupakan sumber energi yang penting, panduan kesehatan masyarakat sebaiknya membedakan makanan gandum utuh dari produk yang mengandung gula tambahan."
+      "Meskipun karbohidrat merupakan sumber energi yang penting, panduan kesehatan masyarakat sebaiknya membedakan makanan berbahan biji-bijian utuh dari produk yang mengandung gula tambahan."
     ],
     "col": [
       "karbohidrat kompleks",
@@ -371,7 +371,7 @@
     "src": "9d450fcfc4e0",
     "senses": [
       "benang; benang rajut",
-      "cerita rekaan; kisah panjang"
+      "cerita seru yang dilebih-lebihkan; cerita rekaan"
     ],
     "ex": [
       "Dia memilih benang biru yang lembut untuk selimut bayi itu.",
@@ -437,7 +437,7 @@
     "src": "da398ea48d5c",
     "senses": [
       "kabut tipis",
-      "berembun; mengaburkan"
+      "berembun; membuat berembun"
     ],
     "ex": [
       "Kabut tipis melayang di atas danau pagi ini.",
@@ -668,12 +668,12 @@
     ],
     "ex": [
       "Ketidakhadirannya saat makan malam membuat seluruh keluarga khawatir.",
-      "Dengan ketiadaan transportasi umum yang andal, banyak warga hampir tidak punya pilihan selain mengemudi."
+      "Karena ketiadaan transportasi umum yang andal, banyak warga hampir tidak punya pilihan selain mengemudi."
     ],
     "col": [
       "ketidakhadiran di tempat kerja",
       "saat seseorang tidak hadir",
-      "dengan ketiadaan",
+      "tanpa adanya",
       "cuti resmi"
     ],
     "tip": "Gunakan absence from untuk ketidakhadiran di suatu acara atau tempat, dan absence of untuk ketiadaan sesuatu."
@@ -788,7 +788,7 @@
     ],
     "ex": [
       "Aku tidak pernah mengerti perbedaan antara kedua olahraga itu.",
-      "Pembuat kebijakan sebaiknya menarik perbedaan yang jelas antara pengangguran sementara dan tersingkirnya pekerja dalam jangka panjang dari pasar tenaga kerja."
+      "Pembuat kebijakan sebaiknya membuat perbedaan yang jelas antara pengangguran sementara dan ketersisihan jangka panjang dari pasar tenaga kerja."
     ],
     "col": [
       "membuat perbedaan antara",
@@ -837,7 +837,7 @@
     ],
     "ex": [
       "Lembu itu menarik gerobak kayu di sepanjang jalan setapak.",
-      "Sebelum mesin pertanian meluas, petani di banyak wilayah mengandalkan lembu untuk membajak sawah mereka."
+      "Sebelum mesin pertanian digunakan secara luas, petani di banyak wilayah mengandalkan lembu untuk membajak ladang mereka."
     ],
     "col": [
       "sepasang lembu",
@@ -899,7 +899,7 @@
       "membungkus rapi; berpakaian hangat",
       "memasukkan dengan tergesa-gesa ke dalam mobil"
     ],
-    "tip": "a bundle of diikuti kata benda jamak, misalnya a bundle of clothes. Frasa bundle up juga bisa berarti 'memakai baju hangat'."
+    "tip": "a bundle of dapat diikuti kata benda jamak (a bundle of clothes) atau kata benda yang tidak dapat dihitung (a bundle of firewood). Frasa bundle up juga bisa berarti 'memakai baju hangat'."
   },
   "contract": {
     "src": "f9746595dbf6",
@@ -958,7 +958,7 @@
   "probable": {
     "src": "c1dbc0a1e4e7",
     "senses": [
-      "mungkin; besar kemungkinannya"
+      "besar kemungkinannya; sangat mungkin"
     ],
     "ex": [
       "Mekanik itu menjelaskan penyebab yang paling mungkin dari suara tersebut.",
@@ -979,7 +979,7 @@
     ],
     "ex": [
       "Dia memakai kemeja flanel yang lembut di luar kausnya.",
-      "Di iklim yang lebih dingin, pakaian berbahan flanel memberikan kehangatan yang praktis dan dapat mengurangi ketergantungan pada pemanas ruangan secara intensif."
+      "Di iklim yang lebih dingin, pakaian berbahan flanel memberikan kehangatan yang praktis dan dapat mengurangi ketergantungan pada pemanasan ruangan yang intensif."
     ],
     "col": [
       "kemeja flanel",
@@ -992,7 +992,7 @@
   "rehearsal": {
     "src": "56b344935d01",
     "senses": [
-      "latihan (pertunjukan); gladi bersih"
+      "latihan (sebelum pertunjukan)"
     ],
     "ex": [
       "Latihan terakhir kami selesai tepat sebelum penonton datang.",
@@ -1279,7 +1279,7 @@
     "col": [
       "sisa dari",
       "selama sisa waktu",
-      "menyisakan sisa pembagian"
+      "menghasilkan sisa pembagian"
     ],
     "tip": "Sering dipakai dalam frasa the remainder of; kata kerja tunggal atau jamak mengikuti benda yang dirujuk."
   },
@@ -1430,12 +1430,12 @@
     "src": "669ea17aa41b",
     "senses": [
       "menyumbang; berkontribusi",
-      "memicu; turut menyebabkan",
+      "turut menyebabkan; ikut mengakibatkan",
       "menulis (untuk media); mengirimkan tulisan"
     ],
     "ex": [
       "Semua orang menyumbang satu hidangan untuk makan malam bersama kami.",
-      "Terbatasnya akses terhadap perumahan terjangkau dapat turut menyebabkan ketimpangan sosial dan memaksa pekerja menempuh perjalanan kerja yang lebih jauh."
+      "Terbatasnya akses terhadap perumahan terjangkau dapat turut menyebabkan ketimpangan sosial dan memaksa pekerja menempuh perjalanan pergi-pulang kerja yang lebih jauh."
     ],
     "col": [
       "berkontribusi dalam diskusi",
@@ -1588,7 +1588,7 @@
       "universal; serbaguna"
     ],
     "ex": [
-      "Taman bermain baru itu mendapat persetujuan menyeluruh dari keluarga setempat.",
+      "Taman bermain baru itu disambut baik oleh semua keluarga setempat.",
       "Akses menyeluruh terhadap layanan kesehatan yang terjangkau dapat mengurangi ketimpangan dan meningkatkan kesejahteraan masyarakat secara keseluruhan."
     ],
     "col": [
@@ -1606,7 +1606,7 @@
       "sendi; sambungan"
     ],
     "ex": [
-      "Membeli sofa itu adalah keputusan bersama antara aku dan teman sekamarku.",
+      "Membeli sofa itu adalah keputusan bersama antara aku dan teman serumahku.",
       "Proyek penelitian bersama memungkinkan universitas berbagi sumber daya dan menangani masalah lingkungan secara lebih efektif."
     ],
     "col": [
@@ -1641,11 +1641,11 @@
     ],
     "ex": [
       "Seorang juru bicara laki-laki menjelaskan mengapa kolam renang itu ditutup.",
-      "Juru bicara laki-laki pemerintah mengumumkan bahwa dana tambahan akan mendukung perbaikan transportasi umum di masyarakat pedesaan."
+      "Juru bicara pemerintah mengumumkan bahwa dana tambahan akan mendukung perbaikan transportasi umum di masyarakat pedesaan."
     ],
     "col": [
-      "juru bicara laki-laki pemerintah",
-      "juru bicara laki-laki perusahaan",
+      "juru bicara pemerintah (laki-laki)",
+      "juru bicara perusahaan (laki-laki)",
       "juru bicara laki-laki untuk"
     ],
     "tip": "spokesman khusus merujuk pada laki-laki; gunakan spokesperson jika ingin netral gender."

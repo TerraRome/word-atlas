@@ -25,7 +25,7 @@
     ],
     "ex": [
       "Burung-burung itu melarikan diri saat anjing itu masuk ke taman.",
-      "Banjir parah dapat memaksa keluarga di pedesaan melarikan diri dari rumah mereka dan mencari perlindungan di kota terdekat."
+      "Banjir parah dapat memaksa keluarga di pedesaan melarikan diri dari rumah mereka dan mencari perlindungan di kota-kota di sekitarnya."
     ],
     "col": [
       "melarikan diri dari bahaya",
@@ -111,7 +111,7 @@
       "mengelompokkan (untuk diproses bersama)"
     ],
     "ex": [
-      "Gelombang pertama roti sedang didinginkan di atas meja dapur.",
+      "Roti gelombang pertama sedang didinginkan di atas meja dapur.",
       "Menguji setiap gelombang produksi makanan sebelum didistribusikan membantu produsen menjaga kualitas yang konsisten dan melindungi kesehatan masyarakat."
     ],
     "col": [
@@ -269,7 +269,7 @@
     ],
     "ex": [
       "Kami menyetel alat penerima itu sampai musiknya terdengar jernih.",
-      "Alat penerima satelit dapat memberikan akses kepada masyarakat terpencil terhadap siaran pendidikan dan informasi darurat."
+      "Alat penerima satelit dapat memberi masyarakat di daerah terpencil akses ke siaran pendidikan dan informasi darurat."
     ],
     "col": [
       "alat penerima satelit",
@@ -352,7 +352,7 @@
       "luar biasa; memukau"
     ],
     "ex": [
-      "Berita yang menghebohkan itu membuat semua orang saat sarapan terdiam.",
+      "Berita yang menghebohkan itu membuat semua orang yang sedang sarapan terdiam.",
       "Pemberitaan yang sensasional mungkin menarik banyak audiens, tetapi dapat mendistorsi pemahaman publik terhadap isu sosial yang penting."
     ],
     "col": [
@@ -400,7 +400,7 @@
       "bangkai kapal"
     ],
     "ex": [
-      "Semua orang selamat dari kecelakaan kapal itu dan mencapai pulau terdekat.",
+      "Semua orang selamat dari kecelakaan kapal itu dan mencapai pulau di dekat situ.",
       "Meneliti bangkai kapal dapat mengungkap informasi berharga mengenai jalur perdagangan masa lampau dan metode pembuatan kapal tradisional."
     ],
     "col": [
@@ -690,7 +690,7 @@
     "col": [
       "melaporkan insiden",
       "insiden serius",
-      "insiden terpisah",
+      "insiden yang berdiri sendiri",
       "tanpa insiden"
     ],
     "tip": "Jangan tertukar antara incident 'kejadian tertentu' dan incidence 'tingkat kejadian' atau 'angka kejadian'."
@@ -701,7 +701,7 @@
       "ikan kod; daging ikan kod"
     ],
     "ex": [
-      "Kami memanggang ikan kod itu dengan lemon dan rempah segar.",
+      "Kami memanggang ikan kod itu dengan lemon dan herba segar.",
       "Pembatasan penangkapan ikan yang ketat dapat membantu populasi ikan kod pulih sekaligus melindungi mata pencaharian jangka panjang masyarakat pesisir."
     ],
     "col": [
@@ -842,7 +842,7 @@
       "secara tepat; tepatnya"
     ],
     "ex": [
-      "Kolam renang itu menegakkan aturan larangan berlari dengan ketat.",
+      "Kolam renang itu dengan ketat menegakkan aturan larangan berlari.",
       "Peraturan lingkungan harus ditegakkan dengan ketat jika pemerintah ingin melindungi sungai dari pencemaran industri."
     ],
     "col": [
@@ -1170,10 +1170,10 @@
     ],
     "ex": [
       "Piknik keluarga itu menjadi acara yang meriah meskipun hujan turun.",
-      "Sekolah dapat mendorong generasi muda untuk tertarik pada urusan terkini melalui diskusi rutin tentang peristiwa global."
+      "Sekolah dapat mendorong generasi muda untuk tertarik pada isu terkini melalui diskusi rutin tentang peristiwa global."
     ],
     "col": [
-      "urusan terkini",
+      "isu terkini",
       "urusan luar negeri",
       "urusan pribadi",
       "berselingkuh"
@@ -1297,7 +1297,7 @@
     "col": [
       "bertaruh pada",
       "menghabiskan tabungan untuk berjudi",
-      "mengambil pertaruhan"
+      "mengambil risiko"
     ],
     "tip": "Pola gamble on diikuti oleh hal yang dipertaruhkan atau diandalkan dengan risiko tinggi."
   },
@@ -1323,7 +1323,7 @@
       "berlatih; melatih (sebelum tampil)"
     ],
     "ex": [
-      "Kami berlatih tarian kami di aula sekolah yang kosong.",
+      "Kami melatih tarian kami di aula sekolah yang kosong.",
       "Pelajar yang melatih presentasi mereka bersama teman sekelas sering kali lebih percaya diri dan menyampaikan gagasan dengan lebih jelas."
     ],
     "col": [
@@ -1359,7 +1359,7 @@
     ],
     "ex": [
       "Kami butuh jalan santai yang tenang setelah kekacauan pindahan.",
-      "Kegilaan membayar harga selangit demi barang-barang modis mencerminkan pengaruh iklan yang sangat kuat."
+      "Membayar harga selangit demi barang-barang modis, yang tampak seperti kegilaan, mencerminkan pengaruh iklan yang sangat kuat."
     ],
     "col": [
       "kekacauan hidup sehari-hari",
@@ -1429,7 +1429,7 @@
       "Jaringan komunitas yang kuat dapat membantu keluarga bangkit dari kemalangan finansial tanpa terisolasi dari masyarakat."
     ],
     "col": [
-      "mengalami kemalangan karena melakukan sesuatu",
+      "bernasib sial sampai mengalami sesuatu",
       "kemalangan finansial",
       "serangkaian kemalangan"
     ],
@@ -1449,7 +1449,7 @@
     "col": [
       "pohon berongga",
       "janji kosong",
-      "suara hampa",
+      "bunyi menggema (seperti dari benda berongga)",
       "melubangi bagian dalam"
     ],
     "tip": "hollow berarti 'berongga' di bagian dalam, sedangkan empty berarti 'kosong' tanpa isi di dalamnya."
@@ -1496,7 +1496,7 @@
     ],
     "ex": [
       "Perwakilan kelas kami meminta lebih banyak buku di perpustakaan.",
-      "Peneliti membutuhkan sampel yang representatif untuk menarik kesimpulan yang akurat mengenai populasi yang lebih luas."
+      "Peneliti membutuhkan sampel yang representatif untuk menarik kesimpulan yang dapat diandalkan mengenai populasi yang lebih luas."
     ],
     "col": [
       "sampel yang representatif",
@@ -1720,7 +1720,7 @@
     "col": [
       "bersandar ke dinding",
       "condong ke depan",
-      "daging tanpa lemak",
+      "daging rendah lemak",
       "produksi ramping"
     ],
     "tip": "lean against berarti 'bersandar pada', sedangkan lean towards dapat berarti 'cenderung memilih'."

@@ -58,7 +58,7 @@
     ],
     "ex": [
       "Bodoh sekali aku meninggalkan payungku di rumah.",
-      "Akan sangat tidak bijaksana jika memperluas jaringan jalan tanpa mempertimbangkan dampak jangka panjangnya terhadap kualitas udara."
+      "Tidak bijaksana jika jaringan jalan diperluas tanpa mempertimbangkan dampak jangka panjangnya terhadap kualitas udara."
     ],
     "col": [
       "kesalahan bodoh",
@@ -92,7 +92,7 @@
     ],
     "ex": [
       "Dia menggantung jaketnya di gantungan baju kayu.",
-      "Peritel dapat mengurangi limbah plastik dengan mengumpulkan gantungan baju bekas dan mengganti yang rusak dengan bahan yang dapat didaur ulang."
+      "Peritel dapat mengurangi limbah plastik dengan mengumpulkan gantungan baju bekas dan mengganti yang rusak dengan alternatif yang dapat didaur ulang."
     ],
     "col": [
       "gantungan baju",
@@ -162,7 +162,7 @@
       "menargetkan; menyasar"
     ],
     "ex": [
-      "Target tabunganku adalah cukup untuk membeli sepeda baru.",
+      "Target tabunganku cukup untuk membeli sepeda baru.",
       "Pemerintah harus menetapkan target yang realistis untuk mengurangi emisi serta menilai kemajuan pencapaiannya secara berkala."
     ],
     "col": [
@@ -292,7 +292,7 @@
       "berbeda dari kebanyakan orang",
       "sangat berbeda dari",
       "berbeda dari apa pun",
-      "tidak seperti biasanya seseorang"
+      "tidak biasanya seseorang (melakukan sesuatu)"
     ],
     "tip": "unlike diikuti kata benda atau kata ganti, bukan kalimat lengkap."
   },
@@ -657,7 +657,7 @@
     ],
     "col": [
       "membangun gedung pencakar langit",
-      "gedung pencakar langit berkaca",
+      "gedung pencakar langit berdinding kaca",
       "gedung pencakar langit yang menjulang"
     ],
     "tip": "Kata skyscraper menekankan bangunan yang jauh lebih tinggi daripada high-rise biasa."
@@ -738,7 +738,7 @@
     ],
     "ex": [
       "Kakek mengajariku cara menambal saku yang robek.",
-      "Mengajarkan anak-anak memperbaiki pakaian mereka dapat mengurangi limbah tekstil dan mendorong sikap konsumsi yang lebih bertanggung jawab."
+      "Mengajari anak-anak memperbaiki pakaian mereka dapat mengurangi limbah tekstil dan mendorong sikap konsumsi yang lebih bertanggung jawab."
     ],
     "col": [
       "menambal pakaian",
@@ -785,7 +785,7 @@
   "bull": {
     "src": "6a2e9f3eba55",
     "senses": [
-      "sapi jantan; banteng",
+      "sapi jantan",
       "investor yang memperkirakan harga pasar naik"
     ],
     "ex": [
@@ -844,7 +844,7 @@
     ],
     "ex": [
       "Pasang bel kecil itu ke setang sepedamu.",
-      "Banyak pemberi kerja memberi arti lebih penting pada pengalaman praktis daripada kualifikasi akademik saat merekrut staf baru."
+      "Banyak pemberi kerja menganggap pengalaman praktis lebih penting daripada kualifikasi akademik saat merekrut staf baru."
     ],
     "col": [
       "melampirkan berkas",
@@ -966,7 +966,7 @@
     "src": "895804c7fb8a",
     "senses": [
       "pilihan; opsi",
-      "hak pilih; kesempatan memilih"
+      "kebebasan memilih; kesempatan memilih"
     ],
     "ex": [
       "Naik bus adalah pilihan termurah kita hari ini.",
@@ -1011,7 +1011,7 @@
       "memutar tombol putar",
       "pelat jam",
       "menekan nomor telepon",
-      "nada panggil"
+      "nada pilih"
     ],
     "tip": "Bentuk lampau dalam bahasa Inggris UK umumnya dialled, sedangkan US umumnya dialed."
   },
@@ -1103,7 +1103,7 @@
   "dizzy": {
     "src": "04eaab2450ac",
     "senses": [
-      "pusing; berkunang-kunang"
+      "pusing; pening"
     ],
     "ex": [
       "Aku merasa pusing setelah berputar-putar bersama sepupu kecilku.",
@@ -1431,7 +1431,7 @@
     "senses": [
       "industri; manufaktur",
       "sektor usaha; bidang industri",
-      "ketekunan; kerajinan"
+      "ketekunan; kerja keras"
     ],
     "ex": [
       "Industri perikanan menyediakan pekerjaan bagi banyak keluarga setempat.",
@@ -1480,7 +1480,7 @@
   "nor": {
     "src": "30386a03ede0",
     "senses": [
-      "maupun tidak; dan tidak juga"
+      "maupun (dalam kalimat negatif); dan juga tidak"
     ],
     "ex": [
       "Aku tidak bisa menemukan kunciku maupun mengingat di mana aku parkir.",
@@ -1553,7 +1553,7 @@
     ],
     "ex": [
       "Ayah marah karena aku memecahkan cangkir kesayangannya.",
-      "Meskipun sebagian warga sangat menyukai sepak bola, dana olahraga publik sebaiknya mendukung berbagai kegiatan yang lebih luas."
+      "Meskipun sebagian warga tergila-gila pada sepak bola, dana olahraga publik sebaiknya mendukung ragam kegiatan yang lebih luas."
     ],
     "col": [
       "menjadi marah",
@@ -1599,7 +1599,7 @@
   "familiar": {
     "src": "45fe7070b9c8",
     "senses": [
-      "akrab; tidak asing",
+      "tidak asing; sudah dikenal",
       "mengenal baik; paham"
     ],
     "ex": [
@@ -1677,7 +1677,7 @@
     ],
     "col": [
       "terdampak secara serupa",
-      "berharga serupa",
+      "dengan harga serupa",
       "berperilaku serupa"
     ],
     "tip": "Similarly di awal kalimat biasanya diikuti koma untuk memperkenalkan hal atau situasi yang serupa."

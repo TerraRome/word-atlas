@@ -196,7 +196,7 @@
       "menawar; mengajukan harga"
     ],
     "ex": [
-      "Tetangga kami menawarkan untuk membawakan tas-tas berat itu ke lantai atas.",
+      "Tetangga kami menawarkan diri untuk membawakan tas-tas berat itu ke lantai atas.",
       "Universitas sebaiknya menawarkan pelatihan praktis yang membantu mahasiswa mengembangkan keterampilan yang relevan dengan dunia kerja."
     ],
     "col": [
@@ -348,7 +348,7 @@
       "ikan bakar",
       "sayuran panggang"
     ],
-    "tip": "grilled merujuk pada makanan yang dimasak dengan panas langsung di atas panggangan, bukan berarti 'berjeruji'."
+    "tip": "grilled merujuk pada makanan yang dimasak dengan panas langsung, misalnya di atas panggangan, sedangkan baked berarti dipanggang di dalam oven."
   },
   "across": {
     "src": "e7d9ac7f2276",
@@ -422,7 +422,7 @@
   "post": {
     "src": "ed3fe9e16271",
     "senses": [
-      "pos; surat-menyurat",
+      "pos; kiriman pos",
       "mengirim lewat pos; mengunggah",
       "jabatan; posisi"
     ],
@@ -553,7 +553,7 @@
       "berjumlah; setara dengan"
     ],
     "ex": [
-      "Tambahkan sejumlah kecil susu ke dalam mangkuk.",
+      "Tambahkan susu dalam jumlah sedikit ke dalam mangkuk.",
       "Mengurangi jumlah makanan yang terbuang di rumah tangga dapat secara signifikan menurunkan dampak lingkungan dari produksi pangan."
     ],
     "col": [
@@ -692,7 +692,7 @@
       "menaiki (kendaraan)"
     ],
     "ex": [
-      "Dia meletakkan papan kayu melintasi jalan berlumpur itu.",
+      "Dia meletakkan papan kayu melintang di atas jalan setapak yang berlumpur itu.",
       "Dewan menyetujui rencana untuk mengurangi emisi pabrik tanpa memangkas lapangan kerja atau menurunkan upah."
     ],
     "col": [
@@ -732,7 +732,7 @@
       "Memakai kacamata hitam dengan perlindungan sinar ultraviolet yang memadai dapat mengurangi risiko kerusakan mata saat beraktivitas di luar ruangan."
     ],
     "col": [
-      "sepasang kacamata hitam",
+      "sebuah kacamata hitam",
       "memakai kacamata hitam",
       "mengenakan kacamata hitam"
     ],
@@ -955,7 +955,7 @@
     ],
     "ex": [
       "Kami sudah mencari ke mana-mana, ternyata anak kucing itu ada di bawah sofa.",
-      "Meskipun layanan digital berkembang pesat, akses internet yang andal belum tersedia di mana-mana."
+      "Meskipun layanan digital berkembang pesat, akses internet yang andal belum tersedia di semua tempat."
     ],
     "col": [
       "mencari ke mana-mana",
@@ -985,7 +985,7 @@
   "cash": {
     "src": "5123194175ef",
     "senses": [
-      "uang tunai; tunai",
+      "uang tunai",
       "mencairkan (cek)"
     ],
     "ex": [
@@ -1069,7 +1069,7 @@
   "sailing": {
     "src": "bdbf1ceb963b",
     "senses": [
-      "berlayar; olahraga layar",
+      "olahraga layar; kegiatan berlayar",
       "jadwal pelayaran; keberangkatan kapal"
     ],
     "ex": [
@@ -1178,7 +1178,7 @@
     "src": "68bd9d3dfb5a",
     "senses": [
       "gagal; tidak berhasil",
-      "tidak lulus; menggagalkan (dalam ujian)",
+      "tidak lulus; tidak meluluskan",
       "rusak; melemah"
     ],
     "ex": [
@@ -1287,7 +1287,7 @@
     ],
     "ex": [
       "Barang bawaan kami nyaris tidak muat di taksi kecil itu.",
-      "Menyediakan penitipan bagasi yang aman di stasiun kereta dapat mendorong wisatawan menjelajahi tempat wisata terdekat dengan berjalan kaki."
+      "Menyediakan penitipan bagasi yang aman di stasiun kereta dapat mendorong wisatawan menjelajahi tempat wisata di sekitarnya dengan berjalan kaki."
     ],
     "col": [
       "bagasi kabin",
@@ -1304,7 +1304,7 @@
     ],
     "ex": [
       "Dia menyajikan steik itu dengan kentang dan buncis.",
-      "Mengganti steik daging sapi dengan protein nabati sesekali dapat mengurangi dampak lingkungan dari pola makan seseorang."
+      "Sesekali mengganti steik daging sapi dengan protein nabati dapat mengurangi dampak lingkungan dari pola makan seseorang."
     ],
     "col": [
       "steik panggang",
@@ -1689,7 +1689,7 @@
     ],
     "ex": [
       "Kami menonton film, lalu makan malam setelah itu.",
-      "Mahasiswa yang mendiskusikan materi kuliah setelah itu mungkin mengingat gagasan utamanya dengan lebih jelas daripada yang tidak."
+      "Mahasiswa yang berdiskusi tentang materi kuliah setelah perkuliahan selesai mungkin mengingat gagasan utamanya dengan lebih jelas daripada yang tidak."
     ],
     "col": [
       "tidak lama setelah itu",
@@ -1724,7 +1724,7 @@
       "meraih; mendapatkan (karena pantas)"
     ],
     "ex": [
-      "Dia menghasilkan uang tambahan dengan mengajak jalan-jalan anjing sepulang sekolah.",
+      "Dia menghasilkan uang tambahan dengan mengajak anjing jalan-jalan sepulang sekolah.",
       "Perusahaan dapat meraih kepercayaan publik dengan melaporkan dampak lingkungan mereka secara jujur dan bertanggung jawab atas kesalahan mereka."
     ],
     "col": [

@@ -149,13 +149,13 @@
     ],
     "ex": [
       "Tolong timbang apel-apel ini sebelum memasukkannya ke dalam tas.",
-      "Pemerintah harus mempertimbangkan manfaat ekonomi pariwisata terhadap potensi kerusakannya bagi ekosistem setempat."
+      "Pemerintah harus mempertimbangkan manfaat ekonomi pariwisata dan membandingkannya dengan potensi kerusakan yang ditimbulkannya pada ekosistem setempat."
     ],
     "col": [
       "menimbang berat badan",
       "mempertimbangkan pilihan",
       "menimbang-nimbang bukti",
-      "mempertimbangkan manfaat terhadap biayanya"
+      "mempertimbangkan manfaat dibandingkan dengan biayanya"
     ],
     "tip": "weigh adalah kata kerja, sedangkan weight adalah kata benda. Untuk menyatakan berat suatu benda, weigh tidak digunakan dalam bentuk pasif."
   },
@@ -324,7 +324,7 @@
       "kesehatan mental",
       "kesejahteraan mental",
       "hitung di luar kepala",
-      "usaha pikiran"
+      "upaya mental"
     ],
     "tip": "mental merujuk pada kejiwaan atau olah pikiran; dalam percakapan santai, memakainya untuk menyebut orang 'gila' bisa terasa menyinggung."
   },
@@ -335,7 +335,7 @@
     ],
     "ex": [
       "Tolong oper obeng itu supaya aku bisa mengencangkan gagang ini.",
-      "Mengajarkan siswa menggunakan peralatan dasar, seperti obeng, dapat menumbuhkan keterampilan praktis dan kemandirian yang lebih besar."
+      "Mengajari siswa menggunakan peralatan dasar, seperti obeng, dapat menumbuhkan keterampilan praktis dan kemandirian yang lebih besar."
     ],
     "col": [
       "obeng pipih",
@@ -603,7 +603,7 @@
       "Pemerintah daerah sebaiknya menyediakan lapangan tenis umum agar lebih banyak warga dapat berolahraga secara rutin."
     ],
     "col": [
-      "pergi ke pengadilan",
+      "menempuh jalur hukum; membawa perkara ke pengadilan",
       "lapangan tenis",
       "mengundang bencana"
     ],
@@ -670,12 +670,12 @@
     ],
     "ex": [
       "Tolong kunyah makananmu pelan-pelan sebelum kamu menelannya.",
-      "Anak-anak sebaiknya didorong untuk mengunyah makanan dengan saksama dan membangun kebiasaan makan yang sehat sejak usia dini."
+      "Anak-anak sebaiknya didorong untuk mengunyah makanan sampai halus dan membangun kebiasaan makan yang sehat sejak usia dini."
     ],
     "col": [
       "mengunyah makanan",
       "mengunyah permen karet",
-      "mengunyah dengan saksama",
+      "mengunyah sampai halus",
       "memikirkan sesuatu secara mendalam"
     ],
     "tip": "chew berarti 'mengunyah', sedangkan swallow berarti 'menelan'. Frasa chew over berarti 'memikirkan sesuatu matang-matang'."
@@ -752,7 +752,7 @@
   "central": {
     "src": "c29d7d7ca3ce",
     "senses": [
-      "pusat; sentral",
+      "terletak di pusat; sentral",
       "utama; inti; sangat penting"
     ],
     "ex": [
@@ -760,7 +760,7 @@
       "Akses terhadap informasi yang tepercaya sangat penting untuk membantu warga mengambil keputusan yang tepat mengenai kesehatan masyarakat."
     ],
     "col": [
-      "lokasi pusat",
+      "lokasi di pusat kota",
       "pemerintah pusat",
       "peran utama",
       "sangat penting bagi"
@@ -831,7 +831,7 @@
     ],
     "col": [
       "rasa pahit",
-      "getir terhadap",
+      "merasa getir atas",
       "perselisihan sengit",
       "kekecewaan mendalam"
     ],
@@ -840,7 +840,7 @@
   "overnight": {
     "src": "72e460dad3a0",
     "senses": [
-      "semalaman; bermalam",
+      "semalaman; selama satu malam",
       "dalam semalam; secara tiba-tiba",
       "malam; untuk semalam"
     ],
@@ -853,7 +853,7 @@
       "kesuksesan dalam semalam",
       "penerbangan malam"
     ],
-    "tip": "Saat berarti 'dalam semalam', overnight menekankan perubahan yang sangat cepat, bukan harfiah satu malam saja."
+    "tip": "Saat berarti 'dalam semalam', overnight menekankan perubahan yang sangat cepat, tidak harus secara harfiah terjadi dalam satu malam."
   },
   "universe": {
     "src": "37078c4e3a88",
@@ -924,7 +924,7 @@
     "col": [
       "di tepi pantai",
       "mencapai pantai",
-      "memperkuat kepercayaan diri"
+      "memperkuat kepercayaan"
     ],
     "tip": "shore merujuk pada tepi laut atau danau; untuk tepi sungai biasanya digunakan bank."
   },
@@ -960,7 +960,7 @@
     "col": [
       "permukaan halus",
       "transisi yang lancar",
-      "operasional yang lancar",
+      "pengoperasian yang lancar",
       "meratakan kerutan"
     ],
     "tip": "Huruf th di akhir smooth dibaca bersuara /ð/. Bentuk keterangan smoothly sering dipakai untuk menggambarkan sesuatu yang berjalan lancar."
@@ -996,7 +996,7 @@
     "col": [
       "wadah kedap udara",
       "wadah makanan",
-      "peti kemas kapal"
+      "peti kemas"
     ],
     "tip": "Secara umum container berarti 'wadah', sedangkan dalam konteks pengiriman barang berarti 'peti kemas' atau 'kontainer'."
   },
@@ -1025,7 +1025,7 @@
       "gambaran; penggambaran"
     ],
     "ex": [
-      "Potret nenekku tergantung di atas perapian ruang tamu.",
+      "Potret nenekku tergantung di atas perapian ruang keluarga.",
       "Film dokumenter tersebut menyajikan gambaran yang memikat tentang kehidupan pedesaan ketika generasi muda pindah ke perkotaan."
     ],
     "col": [
@@ -1199,7 +1199,7 @@
       "timur; bagian timur"
     ],
     "ex": [
-      "Hotel kami menghadap ke pantai timur pulau yang tenang.",
+      "Hotel kami menghadap ke pantai timur yang tenang di pulau itu.",
       "Peningkatan jaringan kereta api dapat membantu wilayah timur menarik investasi dan mengurangi kesenjangan ekonomi di dalam negeri."
     ],
     "col": [
@@ -1290,7 +1290,7 @@
     "col": [
       "hewan berbulu lebat",
       "lapisan bulu yang lembut",
-      "cakar berbulu halus"
+      "kaki berbulu halus"
     ],
     "tip": "Saat membentuk furry dari fur, huruf r digandakan; kata ini bisa dipakai untuk hewan maupun bahan tiruan bulu."
   },
@@ -1301,7 +1301,7 @@
     ],
     "ex": [
       "Atlet itu meregangkan kakinya sebelum lomba pagi dimulai.",
-      "Atlet muda membutuhkan program latihan yang seimbang agar kesehatan mereka tetap terjaga sekaligus dapat meraih prestasi olahraga yang unggul."
+      "Atlet muda membutuhkan program latihan seimbang yang melindungi kesehatan mereka sekaligus memungkinkan mereka mengejar prestasi olahraga yang unggul."
     ],
     "col": [
       "atlet profesional",

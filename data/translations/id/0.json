@@ -39,7 +39,7 @@
       "kamar tidur"
     ],
     "ex": [
-      "Kamar tidurku mendapat banyak sinar matahari di pagi hari.",
+      "Kamar tidurku mendapat banyak sinar matahari pada pagi hari.",
       "Anak-anak yang berbagi kamar tidur mungkin mengembangkan keterampilan kerja sama, tetapi mereka juga membutuhkan privasi yang cukup seiring pertumbuhan mereka."
     ],
     "col": [
@@ -596,7 +596,7 @@
       "Kota-kota tidak dapat menurunkan polusi udara secara berkelanjutan tanpa berinvestasi pada transportasi umum yang andal."
     ],
     "col": [
-      "tanpa ragu",
+      "tidak diragukan lagi; tanpa diragukan",
       "tanpa izin",
       "tanpa menunda; segera",
       "tanpa berkata sepatah kata pun"
@@ -751,7 +751,7 @@
     ],
     "ex": [
       "Kentang goreng ini renyah di luar dan lembut di dalam.",
-      "Sekolah dapat mendorong pola makan lebih sehat dengan mengganti kentang goreng menggunakan sayuran dan lauk bergizi lainnya."
+      "Sekolah dapat mendorong pola makan yang lebih sehat melalui penggantian kentang goreng dengan sayuran dan makanan pendamping bergizi lainnya."
     ],
     "col": [
       "ikan dan kentang goreng",
@@ -861,7 +861,7 @@
     "col": [
       "memesan hotel",
       "menginap di hotel",
-      "resepsionis hotel",
+      "meja resepsionis hotel",
       "hotel ekonomis"
     ],
     "tip": "Untuk menyatakan 'menginap di hotel', gunakan stay at a hotel atau stay in a hotel."
@@ -1101,12 +1101,12 @@
   "writing": {
     "src": "ba5f0e527902",
     "senses": [
-      "menulis; penulisan",
+      "kegiatan menulis; penulisan",
       "tulisan tangan",
       "tulisan; karya tulis"
     ],
     "ex": [
-      "Aku melakukan sebagian besar kegiatan menulisku sebelum sarapan.",
+      "Aku paling banyak menulis sebelum sarapan.",
       "Latihan menulis secara rutin membantu siswa menyusun gagasan kompleks dan menyampaikan argumen mereka dengan lebih jelas."
     ],
     "col": [
@@ -1248,7 +1248,7 @@
       "Merawat hewan peliharaan dapat membantu anak-anak mengembangkan rasa tanggung jawab dan belajar mengenali kebutuhan orang lain."
     ],
     "col": [
-      "memelihara hewan peliharaan",
+      "memelihara hewan",
       "pemilik hewan peliharaan",
       "perawatan hewan peliharaan",
       "mengelus anjing"
@@ -1390,8 +1390,8 @@
       "pembawa keberuntungan"
     ],
     "ex": [
-      "Kami beruntung bisa mengejar bus terakhir untuk pulang.",
-      "Meskipun beberapa wirausahawan diuntungkan oleh peluang yang penuh keberuntungan, keberhasilan bisnis jangka panjang biasanya memerlukan perencanaan matang dan upaya yang konsisten."
+      "Kami beruntung masih sempat naik bus terakhir untuk pulang.",
+      "Meskipun beberapa wirausahawan diuntungkan oleh peluang yang datang karena keberuntungan, keberhasilan bisnis jangka panjang biasanya memerlukan perencanaan matang dan upaya yang konsisten."
     ],
     "col": [
       "cukup beruntung untuk",
@@ -1576,7 +1576,7 @@
       "harga tinggi",
       "membayar harganya",
       "kenaikan harga",
-      "berharga wajar"
+      "harganya wajar"
     ],
     "tip": "Gunakan high atau low untuk menggambarkan harga, sedangkan expensive atau cheap dipakai untuk barangnya."
   },
@@ -1678,7 +1678,7 @@
       "gitar"
     ],
     "ex": [
-      "Kakak perempuanku bermain gitar di dekat jendela setiap sore.",
+      "Saudara perempuanku bermain gitar di dekat jendela setiap sore.",
       "Belajar bermain gitar dapat membantu siswa mengembangkan kesabaran, koordinasi, dan rasa percaya diri melalui latihan rutin."
     ],
     "col": [
@@ -1703,7 +1703,7 @@
       "pasta gigi berfluorida",
       "memencet pasta gigi"
     ],
-    "tip": "toothpaste tidak dapat dihitung, jadi tidak bisa menjadi toothpastes. Untuk menyebut satu kemasannya, gunakan a tube of toothpaste."
+    "tip": "toothpaste umumnya tidak dapat dihitung, jadi gunakan some toothpaste, bukan a toothpaste. Untuk menyebut satu kemasannya, gunakan a tube of toothpaste."
   },
   "sun": {
     "src": "cb982a4114fc",
@@ -1751,7 +1751,7 @@
     ],
     "col": [
       "marah kepada seseorang",
-      "marah tentang sesuatu",
+      "marah karena sesuatu",
       "menjadi marah"
     ],
     "tip": "Gunakan angry with untuk marah kepada seseorang, dan angry about untuk marah karena suatu hal."

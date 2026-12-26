@@ -199,7 +199,7 @@
       "sangat berat; luar biasa berat"
     ],
     "ex": [
-      "Memindahkan sofa raksasa itu ke lantai atas benar-benar tugas yang sangat berat.",
+      "Memindahkan sofa raksasa itu ke lantai atas adalah tugas yang sangat berat.",
       "Memulihkan jaringan transportasi setelah banjir meluas memerlukan upaya yang sangat berat dari para insinyur, pemerintah daerah, dan relawan."
     ],
     "col": [
@@ -829,11 +829,11 @@
     ],
     "ex": [
       "Kami menikmati ikan turbot panggang dan kentang bersama di tepi pelabuhan.",
-      "Budidaya ikan turbot dapat memasok pasar makanan laut, tetapi pembudidaya harus mengelola mutu air dan limbah dengan cermat."
+      "Budi daya ikan turbot dapat memasok pasar makanan laut, tetapi pembudidaya harus mengelola mutu air dan limbah dengan cermat."
     ],
     "col": [
       "ikan turbot panggang",
-      "ikan turbot budidaya",
+      "ikan turbot budi daya",
       "filet ikan turbot"
     ],
     "tip": "Sebagai daging ikan, turbot tak terhitung. Sebagai ikan, bentuk jamaknya biasanya tetap turbot."

@@ -198,7 +198,7 @@
     "col": [
       "pada dasarnya bergantung pada",
       "pada akhirnya menyebabkan",
-      "bertanggung jawab penuh pada akhirnya"
+      "pada akhirnya bertanggung jawab"
     ],
     "tip": "ultimately menekankan hasil akhir atau faktor utama, bukan untuk menandai poin terakhir dalam daftar seperti finally."
   },
@@ -455,7 +455,7 @@
     ],
     "ex": [
       "Film dokumenter itu menampilkan ikan berwarna-warni di sekitar gua bawah laut.",
-      "Kabel bawah laut menghubungkan antarbenua dan menyediakan infrastruktur penting bagi komunikasi global serta perdagangan internasional."
+      "Kabel bawah laut menghubungkan benua-benua dan menyediakan infrastruktur penting bagi komunikasi global serta perdagangan internasional."
     ],
     "col": [
       "kabel bawah laut",
@@ -483,10 +483,10 @@
     "src": "8fa228f83c37",
     "senses": [
       "rumah tangga; seisi rumah",
-      "terkait rumah tangga; kebutuhan rumah"
+      "berkaitan dengan rumah tangga; untuk keperluan rumah tangga"
     ],
     "ex": [
-      "Setiap orang di rumah tangga kami bergiliran mencuci piring.",
+      "Seisi rumah kami bergiliran mencuci piring.",
       "Kenaikan harga energi memberikan tekanan besar pada anggaran rumah tangga, terutama bagi keluarga berpenghasilan rendah."
     ],
     "col": [
@@ -521,15 +521,15 @@
     ],
     "ex": [
       "Gurun yang luas sekali terbentang di luar desa kecil itu.",
-      "Perpustakaan digital memberi siswa akses ke jumlah informasi yang sangat besar, meskipun mengevaluasi keandalannya tetap penting."
+      "Perpustakaan digital memberi siswa akses ke informasi dalam jumlah yang sangat besar, meskipun mengevaluasi keandalannya tetap penting."
     ],
     "col": [
-      "sebagian besar sekali",
+      "mayoritas besar",
       "sangat banyak",
       "wilayah yang sangat luas",
       "sumber daya yang sangat besar"
     ],
-    "tip": "Frasa the vast majority of berarti 'sebagian besar sekali dari' atau 'mayoritas besar dari'."
+    "tip": "Frasa the vast majority of berarti 'mayoritas besar dari' atau 'hampir semua', lebih kuat daripada the majority of."
   },
   "segment": {
     "src": "06eddd1c11bd",
@@ -571,7 +571,7 @@
     "src": "2d5f04677f44",
     "senses": [
       "pengganti",
-      "menggantikan; menggunakan sebagai pengganti"
+      "mengganti; menggunakan sebagai pengganti"
     ],
     "ex": [
       "Yoghurt cocok dijadikan pengganti krim dalam sup ini.",
@@ -579,17 +579,17 @@
     ],
     "col": [
       "pengganti bagi",
-      "menggantikan B dengan A",
+      "mengganti B dengan A",
       "pengganti yang cocok",
       "guru pengganti"
     ],
-    "tip": "Hati-hati urutannya: substitute A for B berarti 'menggantikan B dengan A', bukan sebaliknya."
+    "tip": "Hati-hati urutannya: substitute A for B berarti 'mengganti B dengan A', jadi yang dipakai adalah A, bukan B."
   },
   "sprinkle": {
     "src": "9ded5c6c4ebd",
     "senses": [
       "menaburkan; memercikkan",
-      "taburan; sedikit"
+      "taburan; sejumput"
     ],
     "ex": [
       "Taburkan sedikit kayu manis di atas buburmu sebelum makan.",
@@ -695,7 +695,7 @@
     "senses": [
       "mencelupkan",
       "menurun sedikit; merosot sebentar",
-      "berenang sebentar; penurunan singkat"
+      "renang singkat; penurunan singkat"
     ],
     "ex": [
       "Celupkan stroberi ke dalam cokelat sebelum meletakkannya di piring.",
@@ -714,7 +714,7 @@
       "arkeolog"
     ],
     "ex": [
-      "Arkeolog itu menyapu tanah dari sebuah mangkuk tanah liat dengan lembut.",
+      "Arkeolog itu dengan lembut menyapu tanah dari sebuah mangkuk tanah liat.",
       "Seorang arkeolog dapat mengungkap bagaimana masyarakat kuno beradaptasi terhadap perubahan lingkungan dengan meneliti peralatan dan pola permukiman."
     ],
     "col": [
@@ -1024,7 +1024,7 @@
       "besar-besaran; masif"
     ],
     "ex": [
-      "Sepohon ek yang sangat besar meneduhi seluruh taman kami.",
+      "Sebatang pohon ek yang sangat besar meneduhi seluruh taman kami.",
       "Transisi menuju energi terbarukan membutuhkan investasi besar-besaran dalam infrastruktur dan pelatihan pekerja."
     ],
     "col": [
@@ -1095,7 +1095,7 @@
     "src": "fe4605880fd5",
     "senses": [
       "resmi",
-      "khidmat; kaku",
+      "resmi (untuk acara atau suasana serius)",
       "formal; terstruktur"
     ],
     "ex": [
@@ -1124,7 +1124,7 @@
       "sarung tangan wol tanpa sekat jari",
       "sarung tangan berinsulasi tanpa sekat jari"
     ],
-    "tip": "Berbeda dari glove, mitten membungkus empat jari bersama-sama dan hanya memisahkan ibu jari, bukan sarung tangan terbuka ujungnya."
+    "tip": "Berbeda dari glove yang memisahkan setiap jari, mitten membungkus empat jari bersama-sama dan hanya memisahkan ibu jari."
   },
   "meditation": {
     "src": "7acd6654f334",
@@ -1306,7 +1306,7 @@
     "senses": [
       "pemilihan; seleksi",
       "pilihan; ragam pilihan",
-      "kumpulan pilihan; pilihan terpilih"
+      "kumpulan pilihan; koleksi terpilih"
     ],
     "ex": [
       "Toko roti kecil ini punya beragam pilihan roti segar yang luar biasa.",
@@ -1449,7 +1449,7 @@
     ],
     "ex": [
       "Seluruh warga desa bersatu setelah tragedi itu.",
-      "Perancangan jalan yang lebih baik dan peraturan keselamatan yang lebih ketat dapat membantu mencegah tragedi kematian lalu lintas yang sebenarnya bisa dihindari."
+      "Perancangan jalan yang lebih baik dan peraturan keselamatan yang lebih ketat dapat membantu mencegah tragedi kematian akibat kecelakaan lalu lintas yang sebenarnya bisa dihindari."
     ],
     "col": [
       "tragedi yang mengerikan",
@@ -1481,19 +1481,19 @@
   "discourage": {
     "src": "38d21ed55a26",
     "senses": [
-      "menghalangi; mencegah; mengurangi minat",
+      "membuat enggan; mencegah; menghalangi",
       "membuat berkecil hati; mematahkan semangat"
     ],
     "ex": [
       "Hujan deras tidak menghalangi kami untuk berjalan-jalan di luar.",
-      "Tarif parkir yang lebih tinggi dapat menghalangi para komuter mengemudi ke pusat kota pada jam sibuk."
+      "Tarif parkir yang lebih tinggi dapat membuat para komuter enggan mengemudi ke pusat kota pada jam sibuk."
     ],
     "col": [
-      "menghalangi seseorang melakukan sesuatu",
+      "membuat seseorang enggan melakukan sesuatu",
       "mengurangi penggunaan mobil",
       "merasa berkecil hati"
     ],
-    "tip": "Polanya adalah discourage someone from + kata kerja -ing, bukan from to + kata kerja dasar."
+    "tip": "Polanya adalah discourage someone from + kata kerja -ing, bukan discourage someone to + kata kerja dasar."
   },
   "resemblance": {
     "src": "50867666edca",
@@ -1502,7 +1502,7 @@
     ],
     "ex": [
       "Ada kemiripan yang mencolok di antara kedua saudari itu.",
-      "Pengembangan perumahan modern sering kali hanya memiliki sedikit kemiripan dengan permukiman tradisional, terutama dalam tata letak dan penggunaan ruang bersama."
+      "Kompleks perumahan modern sering kali hanya memiliki sedikit kemiripan dengan permukiman tradisional, terutama dalam tata letak dan penggunaan ruang bersama."
     ],
     "col": [
       "memiliki kemiripan dengan",
@@ -1689,7 +1689,7 @@
       "berkaitan dengan inti sel"
     ],
     "ex": [
-      "Sepupuku bekerja di pembangkit listrik tenaga nuklir terdekat.",
+      "Sepupuku bekerja di pembangkit listrik tenaga nuklir di dekat sini.",
       "Energi nuklir dapat menyediakan listrik yang andal, tetapi pengelolaan limbah radioaktif tetap menjadi tantangan besar."
     ],
     "col": [

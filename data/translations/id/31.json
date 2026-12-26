@@ -164,7 +164,7 @@
       "menghibur (agar tidak bosan)"
     ],
     "ex": [
-      "Tarian konyolnya membuat tertawa semua orang yang menunggu di dapur.",
+      "Tarian konyolnya membuat semua orang yang menunggu di dapur tertawa.",
       "Pameran museum interaktif dapat menghibur pengunjung muda sekaligus membantu mereka memahami konsep ilmiah yang rumit."
     ],
     "col": [
@@ -195,7 +195,7 @@
     "src": "9b985c37a15f",
     "senses": [
       "resep masakan; resep",
-      "kiat; cara (pemicu hasil tertentu)"
+      "kiat; resep (cara yang cenderung membawa hasil tertentu)"
     ],
     "ex": [
       "Resep sup ini hanya membutuhkan beberapa bahan sederhana.",
@@ -277,7 +277,7 @@
       "tersedia di seluruh dunia",
       "distribusi global"
     ],
-    "tip": "worldwide dapat dipakai sebagai kata sifat maupun kata keterangan, misalnya sell worldwide ('dijual di seluruh dunia')."
+    "tip": "worldwide dapat dipakai sebagai kata sifat maupun kata keterangan, misalnya sell worldwide ('menjual ke seluruh dunia')."
   },
   "lately": {
     "src": "284b014717a6",
@@ -318,8 +318,8 @@
     "src": "d2de4f5c21ec",
     "senses": [
       "utama; primer",
-      "dasar (pendidikan); sekolah dasar",
-      "pertama; langsung"
+      "dasar (jenjang pendidikan)",
+      "asli; langsung (dari sumbernya)"
     ],
     "ex": [
       "Perhatian utama kami adalah menjaga anak-anak tetap aman.",
@@ -373,7 +373,7 @@
     ],
     "ex": [
       "Pengasuh anak sementara itu membacakan cerita untuk putri kami sebelum tidur.",
-      "Menyewa pengasuh anak sementara yang andal dapat membantu orang tua menyeimbangkan pekerjaan malam sesekali dengan tanggung jawab keluarga."
+      "Mempekerjakan pengasuh anak sementara yang andal dapat membantu orang tua menyeimbangkan pekerjaan yang sesekali dilakukan pada malam hari dengan tanggung jawab keluarga."
     ],
     "col": [
       "menyewa pengasuh anak sementara",
@@ -425,7 +425,7 @@
       "membatasi"
     ],
     "ex": [
-      "Ada batas kapasitas yang bisa ditampung tas ini.",
+      "Ada batas muatan yang bisa ditampung tas ini.",
       "Pemerintah sebaiknya membatasi emisi industri sembari memberikan dukungan keuangan bagi perusahaan yang menerapkan metode produksi lebih bersih."
     ],
     "col": [
@@ -508,7 +508,7 @@
       "kelancangan; sikap tidak tahu malu"
     ],
     "ex": [
-      "Tetesan hujan yang dingin jatuh di pipiku saat di luar.",
+      "Di luar, setetes air hujan yang dingin jatuh di pipiku.",
       "Pakaian pelindung sebaiknya menutupi bagian yang terbuka, termasuk pipi, saat orang bekerja di lingkungan yang sangat dingin."
     ],
     "col": [
@@ -545,7 +545,7 @@
       "tahap lanjut; lanjut"
     ],
     "ex": [
-      "Kamera canggih ini bisa mengambil foto yang jelas bahkan di malam hari.",
+      "Kamera canggih ini bisa mengambil foto yang jelas bahkan pada malam hari.",
       "Teknologi medis yang canggih dapat meningkatkan hasil pengobatan pasien, tetapi biayanya yang tinggi dapat memperlebar ketimpangan akses layanan kesehatan."
     ],
     "col": [
@@ -617,7 +617,7 @@
     ],
     "ex": [
       "Aku lupa lagi kode kunci sepedaku.",
-      "Mengajarkan siswa menulis kode dapat memperkuat keterampilan memecahkan masalah dan mempersiapkan mereka menghadapi pasar kerja yang terus berubah."
+      "Mengajari siswa menulis kode dapat memperkuat keterampilan memecahkan masalah dan mempersiapkan mereka menghadapi pasar kerja yang terus berubah."
     ],
     "col": [
       "menulis kode",
@@ -691,7 +691,7 @@
     ],
     "ex": [
       "Juara baru itu mengangkat pialanya dengan kedua tangan.",
-      "Organisasi lokal dapat memperjuangkan perumahan yang terjangkau dengan bekerja sama bersama warga dan mengajukan usulan praktis kepada dewan daerah."
+      "Organisasi lokal dapat memperjuangkan perumahan yang terjangkau dengan bekerja sama dengan warga dan mengajukan usulan praktis kepada dewan daerah."
     ],
     "col": [
       "juara dunia",
@@ -957,7 +957,7 @@
       "jalan setapak; jalur pejalan kaki"
     ],
     "ex": [
-      "Sebuah jalan setapak yang sempit menghubungkan desa kami ke danau.",
+      "Sebuah jalan setapak yang sempit membentang dari desa kami ke danau.",
       "Merawat jalur pejalan kaki di pedesaan mendorong rekreasi luar ruang sekaligus membantu pengunjung agar tidak merusak lahan pertanian di sekitarnya."
     ],
     "col": [
@@ -1064,7 +1064,7 @@
       "gairah; perasaan yang kuat"
     ],
     "ex": [
-      "Kecintaannya pada membuat kue membuat dapur kami dipenuhi aroma lezat.",
+      "Kecintaannya pada kegiatan membuat kue memenuhi dapur kami dengan aroma lezat.",
       "Guru yang membagikan kecintaan mereka pada sains dapat menginspirasi siswa untuk meniti karier di bidang penelitian."
     ],
     "col": [
@@ -1270,7 +1270,7 @@
     "senses": [
       "tali; benang",
       "senar; dawai",
-      "serangkaian; rentetan"
+      "rangkaian; rentetan"
     ],
     "ex": [
       "Aku mengikat paket itu dengan seutas tali.",
@@ -1313,7 +1313,7 @@
     ],
     "col": [
       "merasa malu",
-      "malu tentang",
+      "malu karena",
       "terlalu malu untuk bertanya"
     ],
     "tip": "Gunakan embarrassed untuk orang yang merasa 'malu', dan embarrassing untuk hal yang 'memalukan'."
@@ -1519,7 +1519,7 @@
     ],
     "ex": [
       "Petani itu menyimpan biji-bijian tersebut di lumbung yang kering.",
-      "Budidaya biji-bijian memerlukan pasokan air yang andal, yang kini semakin terancam oleh kekeringan di banyak wilayah pertanian."
+      "Budi daya biji-bijian memerlukan pasokan air yang andal, yang kini semakin terancam oleh kekeringan di banyak wilayah pertanian."
     ],
     "col": [
       "biji-bijian utuh",

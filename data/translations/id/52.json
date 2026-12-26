@@ -322,7 +322,7 @@
     ],
     "ex": [
       "Ternyata menyortir semua foto lama ini cukup memakan waktu.",
-      "Mengurus berbagai izin bisa sangat memakan waktu sehingga membuat usaha kecil enggan memperluas operasinya."
+      "Mengurus berbagai izin bisa memakan waktu sehingga membuat usaha kecil enggan memperluas operasinya."
     ],
     "col": [
       "tugas yang memakan waktu",
@@ -578,7 +578,7 @@
     "src": "df404741c798",
     "senses": [
       "konteks; latar belakang",
-      "konteks kalimat; keterkaitan teks"
+      "konteks (kalimat atau teks)"
     ],
     "ex": [
       "Sikap diamnya baru masuk akal setelah aku memahami konteksnya.",
@@ -669,7 +669,7 @@
     ],
     "ex": [
       "Guru kami menunjukkan cara akhiran mengubah sebuah kata.",
-      "Mempelajari akhiran yang umum membantu pelajar mengenali kelas kata dan memahami kosakata asing dalam teks akademik."
+      "Mempelajari akhiran yang umum membantu pelajar mengenali kelas kata dan memahami kosakata yang belum dikenal dalam teks akademik."
     ],
     "col": [
       "menambahkan akhiran",
@@ -852,7 +852,7 @@
     ],
     "ex": [
       "Setiap kontestan membawa kue buatan sendiri untuk para juri.",
-      "Setiap kontestan dalam kompetisi yang disiarkan di televisi sebaiknya menerima panduan yang jelas mengenai kriteria penilaian sebelumnya."
+      "Setiap kontestan dalam kompetisi yang disiarkan di televisi sebaiknya terlebih dahulu menerima panduan yang jelas mengenai kriteria penilaian."
     ],
     "col": [
       "kontestan dalam sebuah kompetisi",
@@ -970,12 +970,12 @@
     ],
     "ex": [
       "Dia membiarkan pakaiannya dalam tumpukan di samping tempat tidur.",
-      "Tumpukan besar pakaian bekas menyoroti dampak lingkungan dari konsumsi cepat di industri mode."
+      "Tumpukan besar pakaian yang dibuang menyoroti dampak lingkungan dari konsumsi cepat di industri mode."
     ],
     "col": [
       "setumpuk pakaian",
       "tumpukan kompos",
-      "menghujani pujian kepada"
+      "menghujani seseorang dengan pujian"
     ],
     "tip": "a heap of berarti 'setumpuk', sedangkan heaps of dalam bahasa sehari-hari berarti 'sangat banyak'."
   },
@@ -1000,7 +1000,7 @@
     "src": "e7d966834aed",
     "senses": [
       "sadar",
-      "sadarkan diri; sadar (tidak pingsan)",
+      "sadar (tidak pingsan)",
       "sengaja; disadari"
     ],
     "ex": [
@@ -1022,7 +1022,7 @@
     ],
     "ex": [
       "Banjir itu membuat beberapa keluarga di kota kami tidak memiliki tempat tinggal.",
-      "Perumahan yang terjangkau dan layanan dukungan yang mudah diakses sangat penting untuk membantu penyandang tunawisma membangun kembali kehidupan yang stabil."
+      "Perumahan yang terjangkau dan layanan dukungan yang mudah diakses sangat penting untuk membantu para tunawisma membangun kembali kehidupan yang stabil."
     ],
     "col": [
       "orang tunawisma",
@@ -1240,7 +1240,7 @@
     "src": "e10ca91649e0",
     "senses": [
       "mengumpat; memaki",
-      "kutukan; sumpah serapah",
+      "kutukan",
       "malapetaka; bencana"
     ],
     "ex": [
@@ -1293,7 +1293,7 @@
   "survival": {
     "src": "a98e8abe2d10",
     "senses": [
-      "kelangsungan hidup; bertahan hidup"
+      "kelangsungan hidup; keadaan bertahan hidup"
     ],
     "ex": [
       "Para pendaki yang tersesat itu membawa selimut dan perlengkapan bertahan hidup lainnya.",
@@ -1316,7 +1316,7 @@
     ],
     "ex": [
       "Leila memberikan tanggapan yang dewasa ketika rencananya berubah.",
-      "Hidup mandiri dapat membantu orang dewasa muda mendewasa seiring mereka belajar mengelola uang dan menyelesaikan masalah sehari-hari."
+      "Hidup mandiri dapat membantu orang dewasa muda menjadi lebih matang seiring mereka belajar mengelola uang dan menyelesaikan masalah sehari-hari."
     ],
     "col": [
       "sikap yang dewasa",
@@ -1391,7 +1391,7 @@
     ],
     "col": [
       "gunung berapi meletus",
-      "pecah dalam tepuk tangan",
+      "tiba-tiba bertepuk tangan riuh",
       "meledak dalam kemarahan"
     ],
     "tip": "Biasanya dipakai sebagai kata kerja intransitif; pola erupt into dapat diikuti hal seperti tepuk tangan atau tawa."

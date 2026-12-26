@@ -126,7 +126,7 @@
     "src": "da93b4ece2b2",
     "senses": [
       "konjungsi; kata hubung",
-      "gabungan; kebersamaan"
+      "gabungan; kejadian bersamaan"
     ],
     "ex": [
       "Guru kami memakai kartu berwarna untuk menjelaskan kata hubung.",
@@ -299,10 +299,10 @@
     "senses": [
       "mata-mata",
       "memata-matai",
-      "melihat sekilas; mendapati"
+      "melihat; menemukan (setelah mengamati)"
     ],
     "ex": [
-      "Aku melihat sekilas seekor anak kucing kecil bersembunyi di balik pot bunga.",
+      "Aku melihat seekor anak kucing mungil bersembunyi di balik pot bunga.",
       "Banyak pengguna khawatir perangkat yang terhubung dapat memata-matai aktivitas mereka tanpa izin."
     ],
     "col": [
@@ -699,7 +699,7 @@
     ],
     "ex": [
       "Dokter itu menunjuk satu tulang rusuk pada model itu.",
-      "Mengenakan perlengkapan pelindung yang sesuai dapat mengurangi risiko cedera tulang rusuk saat berolahraga kontak fisik."
+      "Mengenakan perlengkapan pelindung yang sesuai dapat mengurangi risiko cedera tulang rusuk dalam olahraga kontak fisik."
     ],
     "col": [
       "tulang rusuk patah",
@@ -1108,7 +1108,7 @@
     ],
     "ex": [
       "Kami melengkapi apartemen kami dengan meja dan kursi bekas.",
-      "Pelamar harus memberikan bukti kualifikasi mereka kepada universitas sebelum lamaran dapat dinilai."
+      "Pendaftar harus memberikan bukti kualifikasi mereka kepada universitas sebelum pendaftarannya dapat dinilai."
     ],
     "col": [
       "melengkapi apartemen dengan perabotan",
@@ -1213,7 +1213,7 @@
     ],
     "ex": [
       "Aku memakai selang untuk mencuci sepatu botku yang berlumpur.",
-      "Selama musim kemarau, membatasi penggunaan selang taman dapat membantu rumah tangga menghemat persediaan air yang berharga."
+      "Selama masa kekeringan, membatasi penggunaan selang taman dapat membantu rumah tangga menghemat persediaan air yang berharga."
     ],
     "col": [
       "selang taman",
@@ -1268,7 +1268,7 @@
     ],
     "ex": [
       "Aku meninggalkan tas belanjaku di atas meja dapur.",
-      "Sekolah dapat menangkal penyebaran misinformasi dengan mengajarkan siswa mengevaluasi sumber daring secara kritis."
+      "Sekolah dapat menangkal penyebaran misinformasi dengan mengajari siswa mengevaluasi sumber daring secara kritis."
     ],
     "col": [
       "meja dapur",
@@ -1282,7 +1282,7 @@
     "src": "310c7f0c4dbf",
     "senses": [
       "bilangan desimal",
-      "desimal; persepuluhan"
+      "desimal; berbasis sepuluh"
     ],
     "ex": [
       "Guru kami mengajari kami cara mengalikan dua bilangan desimal.",
@@ -1331,7 +1331,7 @@
   "jerk": {
     "src": "66396d4bd4a7",
     "senses": [
-      "menyentak; menarik tiba-tiba",
+      "tersentak; menyentak; menarik tiba-tiba",
       "sentakan; gerakan mendadak",
       "orang menyebalkan; orang bodoh"
     ],
@@ -1715,7 +1715,7 @@
       "tidak mencukupi; kurang memadai"
     ],
     "ex": [
-      "Cat kami tidak mencukupi untuk menyelesaikan dinding dapur.",
+      "Cat kami tidak mencukupi untuk menyelesaikan pengecatan dinding dapur.",
       "Pendanaan yang tidak mencukupi menghambat banyak sekolah pedesaan untuk menyediakan akses internet yang andal dan materi belajar modern bagi siswa."
     ],
     "col": [
@@ -1728,12 +1728,12 @@
   "viewing": {
     "src": "897910e7054a",
     "senses": [
-      "tontonan; kegiatan menonton",
+      "kegiatan menonton; penayangan (untuk ditonton)",
       "kunjungan melihat properti; peninjauan",
       "melihat; memandang"
     ],
     "ex": [
-      "Kami menyimpan dokumenter itu untuk tontonan malam kami.",
+      "Kami menyimpan film dokumenter itu untuk kegiatan menonton kami malam nanti.",
       "Menonton televisi secara berlebihan dapat mengurangi waktu anak-anak untuk berolahraga dan berinteraksi dengan keluarga mereka."
     ],
     "col": [

@@ -391,7 +391,7 @@
       "Satu data statistik saja jarang dapat menggambarkan dampak penuh pengangguran terhadap keluarga dan komunitas mereka."
     ],
     "col": [
-      "data statistik yang membuka fakta",
+      "data statistik yang mengungkap banyak hal",
       "data statistik yang mengkhawatirkan",
       "statistik resmi",
       "statistik pengangguran"
@@ -410,7 +410,7 @@
     ],
     "col": [
       "sikap penuh perhatian",
-      "sikap penuh perhatian dari seseorang",
+      "seseorang sungguh penuh perhatian",
       "pertimbangan yang matang",
       "ekspresi termenung"
     ],
@@ -428,7 +428,7 @@
     "col": [
       "membuat seseorang sangat ketakutan",
       "sangat takut pada",
-      "sangat ketakutan oleh"
+      "sangat ketakutan karena"
     ],
     "tip": "Kata kerja transitif; terrified menggambarkan perasaan orang, sedangkan terrifying menggambarkan hal yang menakutkan."
   },
@@ -456,7 +456,7 @@
     ],
     "ex": [
       "Menambahkan awalan un mengubah kata happy menjadi lawan katanya.",
-      "Mempelajari awalan yang umum dapat membantu siswa menyimpulkan arti kata-kata asing saat membaca teks akademik."
+      "Mempelajari awalan yang umum dapat membantu siswa menyimpulkan arti kata-kata yang belum dikenal saat membaca teks akademik."
     ],
     "col": [
       "awalan negatif",
@@ -684,7 +684,7 @@
       "parafrase yang akurat",
       "memparafrasekan dengan kata-kata sendiri"
     ],
-    "tip": "paraphrase berarti mengubah susunan kata tanpa mengubah makna asli, sedangkan summarize berfokus pada merangkum poin utama."
+    "tip": "paraphrase berarti mengungkapkan makna yang sama dengan kata-kata lain, sedangkan summarize berarti merangkum poin utamanya saja."
   },
   "alliance": {
     "src": "43ce439b46b5",
@@ -758,8 +758,8 @@
     "src": "e6a1ee324ab3",
     "senses": [
       "ke samping; di samping",
-      "dikesampingkan; disisihkan (untuk dipakai nanti)",
-      "komentar sampingan; selingan lirih"
+      "ke samping (untuk dikesampingkan atau disisihkan)",
+      "komentar sampingan; ucapan lirih"
     ],
     "ex": [
       "Dia menyingkir ke samping agar pesepeda itu bisa lewat.",
@@ -863,7 +863,7 @@
       "ambisius; berskala besar"
     ],
     "ex": [
-      "Kakak perempuanku yang berambisi berharap bisa mengelola toko rotinya sendiri.",
+      "Kakak perempuanku yang bercita-cita tinggi berharap bisa mengelola toko rotinya sendiri.",
       "Pemerintah kota telah mengumumkan rencana ambisius untuk mengganti seluruh bus diesel dengan kendaraan listrik dalam satu dekade."
     ],
     "col": [
@@ -897,7 +897,7 @@
     "src": "62641de24199",
     "senses": [
       "spesialis; pakar",
-      "khusus; keahlian khusus"
+      "khusus (terkait bidang keahlian tertentu)"
     ],
     "ex": [
       "Dokterku merujukku ke dokter spesialis kulit.",
@@ -1049,16 +1049,16 @@
   "announcer": {
     "src": "45d3fdb73c26",
     "senses": [
-      "penyiar; pewara pengumuman"
+      "penyiar; pembaca pengumuman"
     ],
     "ex": [
-      "Penyiar pengumuman mengingatkan penumpang agar menjaga tas mereka tetap di dekatnya.",
+      "Pembaca pengumuman mengingatkan penumpang agar tas mereka selalu berada di dekat mereka.",
       "Seorang penyiar yang terampil dapat membuat siaran darurat lebih jelas, sehingga membantu masyarakat merespons dengan tenang dan tepat."
     ],
     "col": [
       "penyiar radio",
       "penyiar televisi",
-      "penyiar stadion"
+      "pembaca pengumuman di stadion"
     ],
     "tip": "announcer bertugas menyampaikan siaran atau pengumuman di media maupun tempat umum, berbeda dengan journalist yang meliput dan menulis berita."
   },
@@ -1095,7 +1095,7 @@
       "faktur yang belum dibayar",
       "mengirimkan faktur kepada seseorang atas sesuatu"
     ],
-    "tip": "Bedakan invoice dengan receipt: invoice adalah tagihan yang dikirim sebelum pembayaran, sedangkan receipt adalah bukti tanda terima setelah dibayar."
+    "tip": "Bedakan invoice dengan receipt: invoice adalah tagihan yang meminta pembayaran, sedangkan receipt adalah tanda terima yang diberikan setelah pembayaran."
   },
   "scholarship": {
     "src": "2b7b191a88ae",
@@ -1237,7 +1237,7 @@
   "paw": {
     "src": "bc7110dd9704",
     "senses": [
-      "telapak kaki hewan; cakar",
+      "telapak kaki hewan (seperti kucing atau anjing)",
       "mencakar-cakar; menggaruk dengan kaki"
     ],
     "ex": [
@@ -1451,7 +1451,7 @@
     ],
     "ex": [
       "Usulan itu mendapat dukungan sangat besar dari para tetangga kami.",
-      "Mayoritas warga yang sangat besar mendukung investasi pada transportasi umum yang andal daripada pelebaran jalan."
+      "Mayoritas besar warga lebih mendukung investasi pada transportasi umum yang andal daripada pelebaran jalan."
     ],
     "col": [
       "mayoritas yang sangat besar",

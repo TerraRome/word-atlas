@@ -141,7 +141,7 @@
       "keberagaman; keanekaragaman"
     ],
     "ex": [
-      "Taman kami menarik keberagaman burung berwarna-warni yang mengejutkan.",
+      "Taman kami ternyata menarik beraneka ragam burung berwarna-warni.",
       "Keberagaman budaya dapat memperkaya kehidupan perkotaan dengan memperkenalkan warga pada berbagai tradisi, bahasa, dan sudut pandang."
     ],
     "col": [
@@ -478,7 +478,7 @@
       "sangat bergantung pada",
       "anak tanggungan"
     ],
-    "tip": "Selalu diikuti preposisi on, bukan of. Dalam bahasa Inggris UK, kata benda untuk 'tanggungan' biasanya dieja dependant."
+    "tip": "Untuk menyatakan 'bergantung pada', gunakan preposisi on, bukan of. Dalam bahasa Inggris UK, kata benda untuk 'tanggungan' biasanya dieja dependant."
   },
   "humidity": {
     "src": "622ab842acd6",
@@ -526,7 +526,7 @@
     "col": [
       "kemungkinan besar",
       "probabilitas keberhasilan",
-      "kemungkinan besar sekali",
+      "sangat mungkin; hampir pasti",
       "teori probabilitas"
     ],
     "tip": "Sering diikuti of + kata benda atau kata kerja -ing, misalnya probability of rain, dan bisa juga diikuti klausa that."
@@ -555,7 +555,7 @@
     ],
     "ex": [
       "Setelah cederanya, terapi rutin membantunya berjalan dengan nyaman lagi.",
-      "Sekolah yang menyediakan akses ke terapi psikologis dapat mendukung siswa yang mengalami kecemasan berkepanjangan dengan lebih baik."
+      "Sekolah yang menyediakan akses ke terapi psikologis mungkin dapat lebih baik dalam mendukung siswa yang mengalami kecemasan berkepanjangan."
     ],
     "col": [
       "terapi wicara",
@@ -1144,8 +1144,8 @@
       "Ketua perempuan tersebut mengusulkan program pelatihan baru untuk meningkatkan keterampilan karyawan dan mendukung kesetaraan peluang."
     ],
     "col": [
-      "ketua dewan perempuan",
-      "ketua komite perempuan",
+      "ketua perempuan dewan direksi",
+      "ketua perempuan sebuah komite",
       "menunjuk ketua perempuan"
     ],
     "tip": "Bentuk jamaknya adalah chairwomen; jika tidak ingin menekankan gender, gunakan chair."
@@ -1159,7 +1159,7 @@
     ],
     "ex": [
       "Dapurnya cukup bersih, tetapi lantainya perlu disapu.",
-      "Tarif transportasi umum harus ditetapkan dengan harga wajar jika kota ingin lebih banyak warga meninggalkan mobil mereka di rumah."
+      "Transportasi umum harus berharga wajar jika kota ingin lebih banyak warga meninggalkan mobil mereka di rumah."
     ],
     "col": [
       "cukup bagus",
@@ -1206,7 +1206,7 @@
     "senses": [
       "mengaitkan; menghubungkan",
       "rekan kerja; mitra bisnis",
-      "madya; rekanan"
+      "madya (setingkat di bawah jabatan penuh)"
     ],
     "ex": [
       "Aku selalu mengaitkan aroma kayu manis dengan rumah.",
@@ -1397,7 +1397,7 @@
     "src": "a394b43bc789",
     "senses": [
       "virtual; daring",
-      "sebenarnya; hampir sepenuhnya"
+      "hampir sepenuhnya; pada praktiknya"
     ],
     "ex": [
       "Kami mengikuti tur virtual museum itu kemarin.",

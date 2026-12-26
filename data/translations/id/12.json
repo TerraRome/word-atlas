@@ -246,12 +246,12 @@
       "menyediakan waktu yang cukup",
       "memperhitungkan kemungkinan keterlambatan"
     ],
-    "tip": "Gunakan pola allow someone to do something jika ada objek; tanpa objek, gunakan allow doing seperti smoking is not allowed."
+    "tip": "Gunakan pola allow someone to do something jika menyebut orangnya; jika tidak, gunakan allow doing something, misalnya We don't allow smoking here."
   },
   "camping": {
     "src": "2deea89c2485",
     "senses": [
-      "berkemah; perkemahan"
+      "kegiatan berkemah; perkemahan"
     ],
     "ex": [
       "Kami mau pergi berkemah di tepi sungai akhir pekan ini.",
@@ -504,7 +504,7 @@
     "col": [
       "kapas organik",
       "kain katun",
-      "kapas pembalut",
+      "kapas (untuk luka atau kosmetik)",
       "industri kapas"
     ],
     "tip": "Umumnya tidak dapat dihitung, jadi tidak memakai a. Dalam cotton shirt, cotton dipakai sebagai penjelas bahan kemeja."
@@ -636,7 +636,7 @@
     ],
     "ex": [
       "Aku memakai jaket tipis dan merasa kedinginan di luar.",
-      "Lapisan insulasi yang tipis dapat meningkatkan efisiensi energi tanpa mengurangi ruang yang dapat digunakan di dalam bangunan secara signifikan."
+      "Lapisan insulasi yang tipis dapat meningkatkan efisiensi energi tanpa secara signifikan mengurangi ruang yang dapat digunakan di dalam bangunan."
     ],
     "col": [
       "lapisan tipis",
@@ -865,7 +865,7 @@
       "Fasilitas umum tempat anak-anak dapat berseluncur dengan aman mendorong aktivitas fisik dan menyediakan rekreasi terjangkau bagi keluarga."
     ],
     "col": [
-      "berseluncur es",
+      "berseluncur di atas es",
       "bermain sepatu roda",
       "sepasang sepatu seluncur"
     ],
@@ -971,7 +971,7 @@
     "col": [
       "tampaknya mungkin",
       "tampak seperti",
-      "tampaknya bahwa"
+      "tampaknya"
     ],
     "tip": "Umumnya dipakai dalam pola seem + kata sifat atau seem to + kata kerja; kata ini berarti 'tampak', bukan 'berpura-pura'."
   },
@@ -1137,7 +1137,7 @@
     ],
     "ex": [
       "Aku hampir ketinggalan bus karena ketiduran.",
-      "Hampir setengah dari warga yang disurvei mendukung perluasan transportasi umum daripada membangun jalan tambahan."
+      "Hampir setengah dari warga yang disurvei lebih mendukung perluasan transportasi umum daripada pembangunan jalan tambahan."
     ],
     "col": [
       "hampir setengah",
@@ -1157,7 +1157,7 @@
       "Memilih piama yang nyaman dan menjaga waktu tidur yang teratur dapat membantu anak-anak membentuk rutinitas tidur yang lebih sehat."
     ],
     "col": [
-      "sepasang piama",
+      "satu setel piama",
       "piama katun",
       "memakai piama"
     ],
@@ -1177,7 +1177,7 @@
       "lebih dari satu abad yang lalu",
       "pergantian abad"
     ],
-    "tip": "Nomor abad selalu lebih tinggi satu angka daripada dua digit awal tahunnya, misalnya 1901–2000 adalah abad ke-20 (the twentieth century)."
+    "tip": "Nomor abad biasanya satu angka lebih tinggi daripada dua digit awal tahunnya: 1901–1999 termasuk abad ke-20 (the twentieth century). Tahun 2000 juga masih termasuk abad ke-20."
   },
   "score": {
     "src": "08796cb5fb0e",
@@ -1482,7 +1482,7 @@
     ],
     "ex": [
       "Dua potong roti mencuat keluar dari pemanggang roti.",
-      "Peralatan rumah tangga kecil seperti pemanggang roti sebaiknya dirancang agar mudah diperbaiki daripada sering diganti."
+      "Peralatan rumah tangga kecil seperti pemanggang roti sebaiknya dirancang agar mudah diperbaiki, bukan untuk sering diganti."
     ],
     "col": [
       "memasukkan roti ke pemanggang roti",
@@ -1637,7 +1637,7 @@
       "Banyak penduduk berharap lingkungan tempat tinggal mereka memiliki lebih banyak ruang hijau agar anak-anak dapat bermain dengan aman dan keluarga dapat bersantai."
     ],
     "col": [
-      "membuat harapan",
+      "mengucapkan permohonan",
       "mendoakan seseorang beruntung",
       "harapan terbaik",
       "ingin melakukan sesuatu"
