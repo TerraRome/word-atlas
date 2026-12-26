@@ -25,6 +25,16 @@ npm run check:atlas
 
 `SUB2_BASE_URL` 指向任意 OpenAI 兼容的接口。
 
+## 印尼语翻译 / Indonesian translation
+
+翻译是独立的一层，不改动原始词库。写作规范见 [`translation-id.md`](translation-id.md)。
+
+```bash
+npm run translate:id -- --next 100   # 翻译接下来的 100 个词，可断点续跑（需要 agy CLI）
+npm run build:i18n-data              # 由 data/translations/id/ 生成 public/atlas/i18n/id/
+npm run check:translations           # 校验结构、来源指纹与残留汉字
+```
+
 ## 质量边界
 
 自动校验覆盖结构、字段、顺序和文件，不覆盖语义正确性。插画和例句没有逐条人工审校；发现问题请提 Issue 或 PR。

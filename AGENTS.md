@@ -4,7 +4,7 @@ Panduan untuk agen AI (Claude, Gemini) yang bekerja di proyek ini. Baca seluruhn
 
 ## Pemilik & bahasa
 - Pemilik: Terra. Balas dalam **Bahasa Indonesia**, singkat dan jelas.
-- Teks aplikasi saat ini berbahasa Mandarin. Jangan mulai menerjemahkan sebelum spec disetujui Terra.
+- Aplikasi punya dua bahasa: Indonesia (bawaan) dan Mandarin (asli). Arti kata yang belum diterjemahkan tampil dalam bahasa Inggris.
 - Keputusan desain yang ditandai terkunci hanya boleh diubah dengan persetujuan Terra. Kalau ragu, tanya dulu.
 
 ## Proyek
@@ -14,13 +14,14 @@ Panduan untuk agen AI (Claude, Gemini) yang bekerja di proyek ini. Baca seluruhn
 - Cara pakai: `README.en.md`. Format data: `docs/dataset.md`. Pembuatan data: `docs/pipeline.md`. Belajar dan FSRS: `docs/learning-model.md`.
 
 ### Peta kode
-- `src/pages/`, `src/ui/`: halaman dan komponen. Teks UI ditulis langsung di sini; tidak ada lapisan i18n.
+- `src/pages/`, `src/ui/`: halaman dan komponen. Teks UI lewat `t("kalimat Mandarin", params)` dari `src/lib/i18n/`; kalimat Mandarin adalah kuncinya. Teks baru wajib punya terjemahan Indonesia, dan `npm run check:i18n` memeriksanya.
 - `src/atlas/`: tipe dan pemuat data. `src/store/`: progres, sesi, kuis, FSRS, ekspor Anki.
 - `src/lib/`: pencarian, audio, teks, tes penempatan. `src/galaxy/`: peta bintang.
 - `public/sw.js`: cache offline, hanya aktif di build produksi.
 
 ### Data
 - Isi kata tersimpan di tiga bentuk yang harus sinkron: `data/word-atlas.json`, `data/word-atlas.csv`, dan `public/atlas/` (`index.json` + `entries/0.json`–`72.json`, 100 kata per file).
+- Terjemahan Indonesia adalah lapisan terpisah: sumbernya `data/translations/id/`, hasil build-nya `public/atlas/i18n/id/`. Data asli tidak diubah. Setelah mengubah sumbernya, jalankan `npm run build:i18n-data` lalu `npm run check:translations`. Gaya bahasanya di `docs/translation-id.md`.
 - `scripts/atlas/build_atlas.py` membuat ketiganya dari `.local/forge/`, yang tidak ada di repo. Jangan jalankan di sini: tanpa sumber itu hasilnya kosong dan menimpa data yang ada.
 - Jangan ubah `id` kata, urutan kata, `id` dataset (`word-atlas-open`), atau kunci `word-atlas:v2:*`. Progres belajar bergantung pada semuanya.
 - `PUBLIC_MANIFEST.json` dibuat oleh `scripts/package_public.py`; jangan edit manual.
