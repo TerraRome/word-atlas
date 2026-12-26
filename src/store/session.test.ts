@@ -3,7 +3,7 @@ import { test } from "node:test";
 import type { Atlas, WordRef } from "../atlas/types";
 import { answer, applySpellSetting, buildSession, distractors, dueIds, nextNew, sanitizeSession, todayPlan } from "./session";
 import { Rating, type CardState, type Grade } from "./srs";
-import { defaultSettings, emptyProgress, REVLOG_MAX, store, type ActiveSession, type Progress } from "./store";
+import { defaultSettings, emptyProgress, REVLOG_MAX, store, type ActiveSession, type Progress, type Step } from "./store";
 
 let n = 0;
 const w = (word: string, zh: string, media = 0, extra?: Partial<Pick<WordRef, "more" | "translated" | "cefr">>): WordRef => ({
@@ -525,8 +525,8 @@ test("sanitizeSession rebuilds unanswered meaning steps with mixed translated, e
 
   // Rebuilt unanswered steps must have valid uniform translated non-empty distinct meanings
   for (const idx of [2, 3, 4]) {
-    const st = clean.steps[idx];
-    assert.equal(st.kind, "meaning", `step ${idx} should rebuild as valid meaning quiz`);
+    const st: Step = clean.steps[idx];
+    if (st.kind !== "meaning") assert.fail(`step ${idx} should rebuild as valid meaning quiz`);
     assert.equal(st.options?.length, 4);
     assert.ok(st.options?.includes(st.id));
     for (const optId of st.options ?? []) {
