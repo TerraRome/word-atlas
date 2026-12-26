@@ -299,7 +299,7 @@
     "senses": [
       "lambung kapal",
       "sekam; kulit luar (biji atau buah)",
-      "mengupas kulit; membuang tangkai daun"
+      "mengupas kulit; membuang kelopak (buah)"
     ],
     "ex": [
       "Kami mengecat lambung perahu itu dengan warna biru sebelum meluncurkannya.",
@@ -309,9 +309,9 @@
       "lambung kapal",
       "lambung baja",
       "sekam padi",
-      "membuang tangkai daun stroberi"
+      "membuang kelopak stroberi"
     ],
-    "tip": "hull hanya merujuk pada bagian lambung kapal, bukan keseluruhan kapal (ship atau boat)."
+    "tip": "Dalam konteks kapal, hull hanya merujuk pada bagian lambung, bukan keseluruhan kapal (ship atau boat)."
   },
   "prospectus": {
     "src": "a7617bb404cc",
@@ -344,7 +344,7 @@
       "rangkaian soneta",
       "bentuk soneta"
     ],
-    "tip": "Kata sonnet selalu terdiri atas empat belas baris, tetapi pola rimanya tidak hanya satu jenis."
+    "tip": "Sebuah sonnet umumnya terdiri atas empat belas baris, tetapi pola rimanya tidak hanya satu jenis."
   },
   "coeducation": {
     "src": "d9d3a48274ee",
@@ -435,7 +435,7 @@
       "ikut campur; mencampuri"
     ],
     "ex": [
-      "Tolong jangan ikut campur caraku menata kamar.",
+      "Tolong jangan ikut campur soal caraku menata kamar.",
       "Orang tua yang terus-menerus mencampuri keputusan anak-anaknya dapat menghambat mereka membangun rasa percaya diri dan kemandirian."
     ],
     "col": [
@@ -488,11 +488,11 @@
       "membentuk secara resmi; mendirikan"
     ],
     "ex": [
-      "Sayuran membentuk sebagian besar isi kulkas kami.",
+      "Sayuran merupakan sebagian besar isi kulkas kami.",
       "Kenaikan biaya perumahan merupakan hambatan besar bagi kemandirian finansial orang dewasa muda di kota-kota besar."
     ],
     "col": [
-      "membentuk mayoritas",
+      "merupakan mayoritas",
       "merupakan ancaman",
       "merupakan pelanggaran",
       "membentuk komite secara resmi"
@@ -555,7 +555,7 @@
     ],
     "ex": [
       "Kami berjalan menyusuri tepi air setelah makan malam lebih awal.",
-      "Penataan ulang kawasan tepi perairan dapat menciptakan ruang publik yang menarik, asalkan penduduk asli tidak dipaksa pindah."
+      "Penataan ulang kawasan tepi perairan dapat menciptakan ruang publik yang menarik, asalkan penduduk yang sudah tinggal di sana tidak dipaksa pindah."
     ],
     "col": [
       "di sepanjang tepi air",
@@ -721,7 +721,7 @@
     ],
     "ex": [
       "Kalau dipikir-pikir lagi sekarang, membawa kaus kaki tambahan itu ide cemerlang.",
-      "Jika ditinjau kembali, berinvestasi lebih awal pada transportasi umum dapat mencegah banyak masalah lalu lintas kota saat ini."
+      "Jika ditinjau kembali, investasi yang lebih awal pada transportasi umum sebenarnya bisa mencegah banyak masalah lalu lintas yang kini dihadapi kota tersebut."
     ],
     "col": [
       "jika ditinjau kembali; kalau dipikir-pikir lagi",
@@ -751,7 +751,7 @@
       "terjadi lagi; berulang; kambuh"
     ],
     "ex": [
-      "Kalau sakit kepala ini kambuh lagi, tolong bicarakan dengan doktermu.",
+      "Kalau sakit kepala ini kambuh, tolong bicarakan dengan doktermu.",
       "Kemacetan lalu lintas akan terus berulang kecuali kota-kota mengatasi akar penyebab penggunaan mobil yang berlebihan."
     ],
     "col": [
@@ -784,7 +784,7 @@
       "dupa; setanggi"
     ],
     "ex": [
-      "Kepulan asap tipis mengepul dari dupa itu.",
+      "Asap tipis mengepul dari dupa itu.",
       "Membakar dupa di dalam ruangan dapat memengaruhi kualitas udara, terutama di ruangan kecil dengan ventilasi yang kurang memadai."
     ],
     "col": [
@@ -827,7 +827,7 @@
       "pemalsuan dokumen",
       "pemalsuan karya seni",
       "mendeteksi barang palsu",
-      "pemalsuan yang meyakinkan"
+      "barang palsu yang tampak meyakinkan"
     ],
     "tip": "forgery berarti 'pemalsuan' atau 'barang palsu', sedangkan kata dasarnya forge juga bisa berarti 'menempa' atau 'bengkel pandai besi'."
   },
@@ -836,10 +836,10 @@
     "senses": [
       "bibir (cangkir atau wadah); tepi atas",
       "tepi topi; pinggiran topi",
-      "meluap; penuh sesak; dipenuhi"
+      "penuh (hingga ke tepi); dipenuhi"
     ],
     "ex": [
-      "Dia menuangkan teh ke cangkirku sampai penuh ke bibirnya.",
+      "Dia mengisi cangkirku dengan teh sampai ke bibir cangkir.",
       "Pusat komunitas yang dipenuhi berbagai kegiatan dapat mempererat hubungan sosial dan mengurangi rasa terisolasi di kalangan warga lanjut usia."
     ],
     "col": [
@@ -926,7 +926,7 @@
       "niat jahat; kedengkian"
     ],
     "ex": [
-      "Tidak ada niat jahat dalam senyum godaannya.",
+      "Tidak ada niat jahat di balik senyum jailnya.",
       "Sekolah harus membedakan antara ucapan yang ceroboh dan komentar yang dibuat dengan niat jahat saat menangani konflik antarsiswa."
     ],
     "col": [
@@ -1147,7 +1147,7 @@
       "ketergesa-gesaan; sikap terburu-buru"
     ],
     "ex": [
-      "Karena terburu-buru, kunciku tertinggal di atas meja.",
+      "Karena terburu-buru, aku meninggalkan kunciku di atas meja.",
       "Kebijakan yang disusun dengan tergesa-gesa dapat mengabaikan kebutuhan kelompok rentan dan menimbulkan masalah sosial tambahan."
     ],
     "col": [
@@ -1376,7 +1376,7 @@
   "hydroelectric": {
     "src": "31e27b45adf6",
     "senses": [
-      "pembangkit listrik tenaga air; hidroelektrik"
+      "hidroelektrik; berkaitan dengan listrik tenaga air"
     ],
     "ex": [
       "Kami mengunjungi bendungan pembangkit listrik tenaga air saat liburan ke pegunungan.",
@@ -1532,7 +1532,7 @@
       "Mahasiswa kedokteran berlatih menggunakan pisau bedah pada jaringan buatan sebelum mengembangkan keterampilan bedah yang lebih lanjut."
     ],
     "col": [
-      "pisau bedah operasi",
+      "pisau bedah",
       "mata pisau bedah",
       "pisau bedah sekali pakai"
     ],
@@ -1558,11 +1558,11 @@
   "whereby": {
     "src": "4ee5defbec78",
     "senses": [
-      "yang melaluinya; yang dengan itu"
+      "yang melaluinya; yang memungkinkan"
     ],
     "ex": [
-      "Kami punya kesepakatan yang melaluinya kami berbagi tugas memasak.",
-      "Sekolah dapat menerapkan sistem yang melaluinya siswa yang lebih tua memberikan bantuan akademik kepada siswa yang lebih muda setelah jam pelajaran."
+      "Kami punya kesepakatan yang memungkinkan kami berbagi tugas memasak.",
+      "Sekolah dapat menerapkan sistem yang memungkinkan siswa yang lebih tua memberikan bantuan akademik kepada siswa yang lebih muda setelah jam pelajaran."
     ],
     "col": [
       "sistem yang melaluinya",
@@ -1657,7 +1657,7 @@
   "alpine": {
     "src": "5b57c8f97462",
     "senses": [
-      "pegunungan tinggi; khas Pegunungan Alpen"
+      "khas pegunungan tinggi; khas Pegunungan Alpen"
     ],
     "ex": [
       "Bunga-bunga pegunungan tinggi yang mungil tumbuh di antara bebatuan di tepi jalan setapak.",
@@ -1678,8 +1678,8 @@
       "konsinyasi; titip jual"
     ],
     "ex": [
-      "Satu kiriman barang berupa jeruk segar baru tiba di toko.",
-      "Keterlambatan pemeriksaan satu kiriman barang peralatan medis dapat mengganggu layanan penting di komunitas terpencil."
+      "Satu kiriman jeruk segar tiba di toko.",
+      "Keterlambatan pemeriksaan kiriman peralatan medis dapat mengganggu layanan penting di komunitas terpencil."
     ],
     "col": [
       "satu kiriman barang",

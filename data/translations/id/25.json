@@ -268,7 +268,7 @@
       "ritsleting"
     ],
     "ex": [
-      "Ritsleting jaketku macet di tengah-tengah pagi ini.",
+      "Pagi ini ritsleting jaketku macet saat baru setengah tertutup.",
       "Merancang pakaian dengan kancing dan ritsleting yang dapat diganti dapat memperpanjang usia pakainya serta mengurangi limbah tekstil rumah tangga."
     ],
     "col": [
@@ -412,7 +412,7 @@
       "seni pertunjukan",
       "mata pelajaran humaniora",
       "pusat seni",
-      "sarjana sastra"
+      "sarjana humaniora"
     ],
     "tip": "the arts merujuk pada dunia seni secara umum, sedangkan arts subjects berarti 'mata pelajaran humaniora'."
   },
@@ -580,7 +580,7 @@
     "senses": [
       "santai; kasual",
       "sementara; tidak tetap",
-      "sambil lalu; tidak sengaja"
+      "sambil lalu"
     ],
     "ex": [
       "Kamu bisa memakai baju santai untuk makan malam nanti.",
@@ -711,7 +711,7 @@
       "Petani yang menanam jagung mungkin memerlukan sistem irigasi yang lebih efisien karena kekeringan semakin sering terjadi."
     ],
     "col": [
-      "jagung bertongkol",
+      "jagung tongkol",
       "biji jagung",
       "ladang jagung",
       "minyak jagung"
@@ -795,7 +795,7 @@
       "setelah itu; kemudian"
     ],
     "ex": [
-      "Kami menonton film lalu membahas akhirnya setelah itu.",
+      "Kami menonton film dan setelah itu membahas akhir ceritanya.",
       "Siswa yang meninjau ulang materi baru segera setelah itu lebih cenderung mengingatnya dalam jangka panjang."
     ],
     "col": [
@@ -891,7 +891,7 @@
       "daripada; alih-alih",
       "atau lebih tepatnya"
     ],
-    "tip": "would rather selalu diikuti kata kerja dasar tanpa to (would rather stay), sedangkan rather than berarti 'daripada' atau 'alih-alih'."
+    "tip": "would rather diikuti kata kerja dasar tanpa to (would rather stay). Jika subjeknya berbeda, pakai bentuk lampau (I'd rather you stayed). rather than berarti 'daripada' atau 'alih-alih'."
   },
   "mention": {
     "src": "802a6174ef86",
@@ -914,7 +914,7 @@
   "practical": {
     "src": "f7271024da74",
     "senses": [
-      "praktik; nyata",
+      "bersifat praktik; langsung (bukan teori)",
       "praktis; bermanfaat",
       "pragmatis; cekatan"
     ],
@@ -956,7 +956,7 @@
     ],
     "ex": [
       "Kami beristirahat di tempat teduh di bawah pohon besar.",
-      "Menanam pohon di sepanjang jalan kota memberikan keteduhan dan dapat mengurangi paparan panas musim panas yang ekstrem bagi warga."
+      "Menanam pohon di sepanjang jalan kota memberikan keteduhan dan dapat mengurangi paparan warga terhadap panas ekstrem pada musim panas."
     ],
     "col": [
       "di tempat teduh",
@@ -1127,7 +1127,7 @@
       "milimeter"
     ],
     "ex": [
-      "Rak itu hanya terlalu lebar satu milimeter sehingga tidak muat.",
+      "Rak itu kelebaran satu milimeter saja sehingga tidak muat.",
       "Kenaikan permukaan laut beberapa milimeter saja dapat meningkatkan risiko banjir bagi masyarakat pesisir yang rentan seiring waktu."
     ],
     "col": [
@@ -1206,7 +1206,7 @@
       "simbol status",
       "simbol matematika"
     ],
-    "tip": "Untuk menyatakan 'lambang dari sesuatu', gunakan a symbol of, bukan symbol for."
+    "tip": "Untuk 'lambang dari suatu gagasan', gunakan symbol of (a symbol of peace). Untuk tanda atau notasi, symbol for juga lazim (the symbol for oxygen)."
   },
   "painkiller": {
     "src": "206f6899ba45",
@@ -1332,7 +1332,7 @@
     "src": "0d0d7e9d5577",
     "senses": [
       "celah; lubang",
-      "kesenjangan; jarak perbedaan",
+      "kesenjangan; perbedaan",
       "jeda; selang waktu"
     ],
     "ex": [
@@ -1350,7 +1350,7 @@
   "rowing": {
     "src": "2d47e0fa35b1",
     "senses": [
-      "dayung; olahraga dayung"
+      "olahraga dayung; kegiatan mendayung"
     ],
     "ex": [
       "Kakak perempuanku pergi mendayung di danau setiap hari Sabtu.",
@@ -1408,7 +1408,7 @@
       "Beberapa produsen mengolah buah berlebih menjadi bubuk untuk memperpanjang masa simpan dan mengurangi limbah makanan."
     ],
     "col": [
-      "deterjen bubuk",
+      "detergen bubuk",
       "bubuk pengembang",
       "serbuk halus",
       "bubuk kakao"
@@ -1469,7 +1469,7 @@
     "senses": [
       "sumber; asal",
       "sumber informasi; narasumber",
-      "mendapatkan; memasok"
+      "mendapatkan; memperoleh (dari pemasok)"
     ],
     "ex": [
       "Kami menyusuri aliran sungai ke arah bukit untuk mencari sumbernya.",

@@ -44,7 +44,7 @@
     ],
     "ex": [
       "Aku hampir tidak bisa mendengarmu karena hujan deras.",
-      "Melebarkan jalan saja hampir tidak cukup untuk mengatasi kemacetan lalu lintas tanpa perbaikan transportasi umum."
+      "Melebarkan jalan saja jelas tidak cukup untuk mengatasi kemacetan lalu lintas tanpa perbaikan transportasi umum."
     ],
     "col": [
       "hampir tidak pernah",
@@ -411,7 +411,7 @@
     ],
     "ex": [
       "Kami belajar tentang berbagai agama di sekolah hari ini.",
-      "Sekolah dapat mengajarkan siswa tentang agama sambil menumbuhkan sikap saling menghormati terhadap orang yang berbeda keyakinan."
+      "Sekolah dapat mengajari siswa tentang agama sambil menumbuhkan sikap hormat terhadap orang yang berbeda keyakinan."
     ],
     "col": [
       "kebebasan beragama",
@@ -428,7 +428,7 @@
     ],
     "ex": [
       "Aku tidur siang sebentar setelah makan siang pada hari Minggu.",
-      "Tidur siang singkat pada sore hari dapat meningkatkan kewaspadaan, tetapi tidak seharusnya menggantikan tidur malam yang cukup."
+      "Tidur siang singkat dapat meningkatkan kewaspadaan, tetapi tidak seharusnya menggantikan tidur malam yang cukup."
     ],
     "col": [
       "tidur sejenak",
@@ -494,7 +494,7 @@
     ],
     "ex": [
       "Dia dengan bangga menunjukkan ijazahnya kepada kakek-neneknya.",
-      "Program diploma kejuruan dapat membekali keterampilan praktis yang membantu lulusan mendapatkan pekerjaan di industri khusus."
+      "Diploma kejuruan dapat memberikan keterampilan praktis yang membantu lulusan mendapatkan pekerjaan di industri khusus."
     ],
     "col": [
       "meraih ijazah",
@@ -655,7 +655,7 @@
       "terlintas (di pikiran)"
     ],
     "ex": [
-      "Pemadaman listrik sering terjadi di sini selama badai musim dingin yang lebat.",
+      "Pemadaman listrik sering terjadi di sini selama badai musim dingin yang hebat.",
       "Kecelakaan lalu lintas lebih mungkin terjadi ketika pengemudi lelah atau teralihkan oleh ponsel."
     ],
     "col": [
@@ -1068,7 +1068,7 @@
       "diterima secara luas",
       "sangat bervariasi"
     ],
-    "tip": "widely berarti 'secara luas' untuk jangkauan, sedangkan wide sebagai kata keterangan berarti 'terbuka lebar', seperti wide open."
+    "tip": "widely berarti 'secara luas' untuk jangkauan, sedangkan wide sebagai kata keterangan berarti 'lebar-lebar', seperti wide open yang berarti 'terbuka lebar'."
   },
   "stapler": {
     "src": "c1ddfaec0953",
@@ -1114,7 +1114,7 @@
     ],
     "col": [
       "membawa kegembiraan",
-      "melompat kegembiraan",
+      "melompat kegirangan",
       "air mata kebahagiaan",
       "kebahagiaan menjadi orang tua"
     ],
@@ -1199,7 +1199,7 @@
     ],
     "ex": [
       "Kakak perempuanku berlatih balet di studio setiap Sabtu.",
-      "Pendanaan publik untuk balet dapat membantu melestarikan tradisi seni dan membuat pertunjukan lebih mudah diakses oleh khalayak luas."
+      "Pendanaan publik untuk balet dapat membantu melestarikan tradisi seni dan membuat pertunjukan lebih mudah diakses oleh khalayak yang lebih luas."
     ],
     "col": [
       "penari balet",
@@ -1303,7 +1303,7 @@
     ],
     "ex": [
       "Menyelesaikan pendakian jauh pertamaku terasa seperti pencapaian yang nyata.",
-      "Sekolah sebaiknya mengakui prestasi kreatif di samping hasil ujian untuk mendorong beragam kemampuan siswa."
+      "Sekolah sebaiknya mengakui prestasi kreatif di samping hasil ujian untuk mendorong kemampuan siswa yang lebih beragam."
     ],
     "col": [
       "pencapaian besar",
@@ -1375,7 +1375,7 @@
     ],
     "ex": [
       "Aku membuka rekening tabungan di bank setempat.",
-      "Biaya transportasi mencakup sebagian besar pengeluaran rumah tangga, terutama di wilayah dengan layanan publik yang terbatas."
+      "Biaya transportasi mencakup porsi yang cukup besar dari pengeluaran rumah tangga, terutama di wilayah dengan layanan publik yang terbatas."
     ],
     "col": [
       "membuka rekening",
@@ -1528,7 +1528,7 @@
     ],
     "ex": [
       "Membawa mantel hangat adalah keputusan yang bijaksana hari ini.",
-      "Akan bijaksana bagi pemerintah untuk berinvestasi pada layanan kesehatan preventif daripada hanya mengandalkan perawatan rumah sakit."
+      "Akan lebih bijaksana jika pemerintah berinvestasi pada layanan kesehatan preventif daripada hanya mengandalkan perawatan rumah sakit."
     ],
     "col": [
       "keputusan yang bijaksana",
@@ -1557,7 +1557,7 @@
     "src": "fad8b9ddc2dd",
     "senses": [
       "negatif; merugikan",
-      "menolak; negatif (hasil tes)",
+      "bersifat menolak; negatif (hasil tes)",
       "negatif (bilangan); minus"
     ],
     "ex": [
@@ -1675,7 +1675,7 @@
       "konferensi pers",
       "mendesak perubahan"
     ],
-    "tip": "Untuk arti 'pers', kata ini biasanya dipakai dalam bentuk the press. Untuk menekan tombol, gunakan press, bukan push down."
+    "tip": "Untuk arti 'pers', kata ini biasanya dipakai dalam bentuk the press. Untuk tombol, press a button dan push a button sama-sama benar."
   },
   "persuade": {
     "src": "9a2559973635",
@@ -1732,7 +1732,7 @@
     "src": "bd3d53afaa20",
     "senses": [
       "bom",
-      "mengebom; membom"
+      "mengebom"
     ],
     "ex": [
       "Museum itu memajang selongsong bom kosong di balik kaca.",

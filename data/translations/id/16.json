@@ -8,7 +8,7 @@
     ],
     "ex": [
       "Desa kami terletak di barat daya kota terdekat.",
-      "Wilayah barat daya negara tersebut menarik pengunjung karena iklimnya yang sejuk dan lanskap pesisirnya yang beragam."
+      "Wilayah barat daya negara tersebut menarik pengunjung karena iklimnya yang sedang dan lanskap pesisirnya yang beragam."
     ],
     "col": [
       "di bagian barat daya",
@@ -140,7 +140,7 @@
     "col": [
       "planet yang jauh",
       "mengorbit planet",
-      "melindungi bumi"
+      "melindungi Bumi"
     ],
     "tip": "planet berarti 'planet' dan star berarti 'bintang'; ungkapan the planet sering merujuk pada Bumi."
   },
@@ -190,7 +190,7 @@
     ],
     "col": [
       "bagaimana kalau kita",
-      "bolehkah aku",
+      "bagaimana kalau aku; haruskah aku",
       "tidak boleh; dilarang"
     ],
     "tip": "Kata kerja modal yang diikuti kata kerja dasar; Shall we...? sering dipakai untuk mengajak, sedangkan dalam dokumen hukum shall berarti 'wajib'."
@@ -438,14 +438,14 @@
       "di atas tanah",
       "alasan untuk mengeluh",
       "titik temu",
-      "melarang pesawat terbang"
+      "melarang pesawat mengudara"
     ],
     "tip": "Untuk arti 'alasan', kata ini biasa dipakai dalam bentuk jamak grounds. Selain itu, ground juga merupakan bentuk lampau dari grind."
   },
   "lorry": {
     "src": "95fa7bfdf3b0",
     "senses": [
-      "truk; lori"
+      "truk"
     ],
     "ex": [
       "Sebuah truk mengantarkan sayuran segar ke toko itu.",
@@ -511,7 +511,7 @@
       "memukul paku",
       "memaku hingga kuat"
     ],
-    "tip": "Kata nail memiliki dua arti benda yang sangat berbeda, yaitu 'kuku' dan 'paku', serta arti kerja 'memaku'."
+    "tip": "Sebagai kata benda, nail memiliki dua arti yang sangat berbeda, yaitu 'kuku' dan 'paku'; sebagai kata kerja, artinya 'memaku'."
   },
   "stomach": {
     "src": "3071a4f3bf2d",
@@ -681,7 +681,7 @@
     "col": [
       "memutuskan untuk melakukan sesuatu",
       "memilih; menentukan pilihan pada",
-      "memutuskan untuk tidak memilih",
+      "memutuskan untuk tidak melakukan atau memilih sesuatu",
       "menentukan hasil"
     ],
     "tip": "Gunakan pola decide to + kata kerja dasar (decide to go), bukan bentuk -ing (bukan decide going)."
@@ -744,7 +744,7 @@
     ],
     "ex": [
       "Suara dentuman keras membangunkan semua orang di rumah.",
-      "Paparan musik keras secara terus-menerus dapat merusak pendengaran, terutama di kalangan anak muda yang menggunakan headphone."
+      "Sering terpapar musik keras dapat merusak pendengaran, terutama di kalangan anak muda yang menggunakan headphone."
     ],
     "col": [
       "suara bising yang keras",
@@ -1438,15 +1438,15 @@
   "luckily": {
     "src": "7a1d69601c22",
     "senses": [
-      "untungnya; beruntung"
+      "untungnya"
     ],
     "ex": [
-      "Tasku jatuh hingga terbuka, tetapi untungnya tidak ada yang terjatuh.",
+      "Tasku tiba-tiba terbuka, tapi untungnya tidak ada yang jatuh.",
       "Badai merusak beberapa ruang kelas, tetapi untungnya pihak sekolah sudah memindahkan para siswa ke gedung yang lebih aman."
     ],
     "col": [
       "untungnya bagi kita",
-      "cukup beruntung",
+      "untungnya",
       "untungnya tidak ada yang terluka"
     ],
     "tip": "luckily sering menerangkan seluruh kalimat; jika diletakkan di awal kalimat, biasanya diikuti tanda koma."
@@ -1466,7 +1466,7 @@
       "menikmati waktu yang menyenangkan",
       "orang yang ramah"
     ],
-    "tip": "Meskipun berakhiran -ly, lovely adalah kata sifat, bukan kata keterangan. Kata ini sangat sering dipakai dalam percakapan bahasa Inggris British."
+    "tip": "Meskipun berakhiran -ly, lovely adalah kata sifat, bukan kata keterangan. Kata ini sangat sering dipakai dalam percakapan bahasa Inggris Britania."
   },
   "exit": {
     "src": "15297668ef09",
@@ -1491,7 +1491,7 @@
     "senses": [
       "balapan; lomba kecepatan",
       "ras",
-      "berlomba kecepatan; melesat"
+      "beradu cepat; melesat"
     ],
     "ex": [
       "Kami menonton balapan perahu dari atas jembatan.",
@@ -1541,7 +1541,7 @@
     "src": "e25dffb47d65",
     "senses": [
       "pintu masuk; jalan masuk",
-      "kedatangan; penerimaan masuk"
+      "tindakan masuk; hak masuk"
     ],
     "ex": [
       "Aku akan menemuimu di pintu masuk setelah makan siang.",
@@ -1677,7 +1677,7 @@
     "src": "e99948d01e2a",
     "senses": [
       "gugup; cemas",
-      "saraf; berkaitan dengan saraf"
+      "berkaitan dengan saraf"
     ],
     "ex": [
       "Aku merasa gugup sebelum pelajaran renang pertamaku kemarin.",

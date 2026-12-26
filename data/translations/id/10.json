@@ -2,7 +2,7 @@
   "driving": {
     "src": "d4eb80dde870",
     "senses": [
-      "mengemudi; cara mengemudi",
+      "kegiatan mengemudi; cara mengemudi",
       "pendorong; penggerak",
       "deras (disertai angin kencang)"
     ],
@@ -762,7 +762,7 @@
     "col": [
       "pisau dan garpu",
       "persimpangan jalan",
-      "bercabang ke kiri"
+      "mengambil cabang kiri"
     ],
     "tip": "Sebagai kata kerja, fork berarti 'bercabang', misalnya untuk jalan; frasa a fork in the road berarti 'persimpangan jalan'."
   },
@@ -859,7 +859,7 @@
       "menteri (catur); ratu (catur)"
     ],
     "ex": [
-      "Ratu melambaikan tangan kepada kerumunan dari keretanya.",
+      "Ratu melambaikan tangan kepada kerumunan dari kereta kudanya.",
       "Di beberapa negara monarki konstitusional, ratu menjalankan tugas seremonial sementara wakil rakyat yang terpilih mengambil keputusan politik."
     ],
     "col": [
@@ -966,7 +966,7 @@
       "Sekolah sebaiknya mempersiapkan siswa untuk dunia kerja dengan mengembangkan keterampilan praktis di samping pengetahuan akademik mereka."
     ],
     "col": [
-      "mempersiapkan ujian",
+      "mempersiapkan diri untuk ujian",
       "menyiapkan makanan",
       "menyusun laporan",
       "bersiap untuk berangkat"
@@ -1083,7 +1083,7 @@
       "menampung; memuat"
     ],
     "ex": [
-      "Bisa kamu pegang tasku sebentar selagi aku mengikat tali sepatuku?",
+      "Bisa kamu pegang tasku selagi aku mengikat tali sepatuku?",
       "Dewan daerah sebaiknya mengadakan rapat umum sebelum membuat perubahan besar pada layanan transportasi."
     ],
     "col": [
@@ -1242,7 +1242,7 @@
     ],
     "ex": [
       "Aku pasti membawa payung setelah hujan kemarin.",
-      "Peningkatan isolasi pasti akan mengurangi kehilangan panas, meskipun total penghematan energi bergantung pada perilaku rumah tangga."
+      "Insulasi yang lebih baik pasti akan mengurangi kehilangan panas, meskipun total penghematan energi bergantung pada perilaku rumah tangga."
     ],
     "col": [
       "pasti layak",
@@ -1320,7 +1320,7 @@
     "src": "25cdc05fac4b",
     "senses": [
       "bulan",
-      "satelit alami; bulan (planet)"
+      "satelit alami"
     ],
     "ex": [
       "Bulan terbit perlahan di atas pepohonan di belakang rumah kami.",
@@ -1519,7 +1519,7 @@
       "melempar bola (boling atau kriket); bermain boling"
     ],
     "ex": [
-      "Dia menghangatkan tangannya di sekeliling semangkuk sup.",
+      "Dia menghangatkan tangannya dengan menangkup semangkuk sup.",
       "Menyajikan makanan dalam mangkuk yang lebih kecil dapat membantu orang mengontrol porsi dan mengurangi limbah makanan yang tidak perlu."
     ],
     "col": [

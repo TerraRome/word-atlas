@@ -307,8 +307,8 @@
     ],
     "col": [
       "kemeja linen",
-      "kain tempat tidur",
-      "kain meja",
+      "seprai dan sarung bantal",
+      "taplak dan serbet meja",
       "seprai bersih"
     ],
     "tip": "Biasanya kata benda tak terhitung; bed linen berarti 'seprai dan sarung bantal' dan tidak selalu terbuat dari kain linen."
@@ -361,7 +361,7 @@
       "katanya tidak berbahaya",
       "katanya independen"
     ],
-    "tip": "Sering menyiratkan keraguan terhadap klaim orang lain, bukan berarti mengarang sendiri."
+    "tip": "Sering menyiratkan bahwa penutur meragukan kebenaran klaim yang disampaikan; letakkan sebelum kata sifat atau kata kerja yang diterangkan, seperti supposedly harmless."
   },
   "carve": {
     "src": "45e3a06fd8ba",
@@ -463,7 +463,7 @@
     ],
     "col": [
       "berkeliling tanpa tujuan",
-      "berjalan menjauh; tersesat",
+      "berjalan menjauh; pergi entah ke mana",
       "membiarkan pikiran melayang",
       "melantur dari topik"
     ],
@@ -533,7 +533,7 @@
     ],
     "col": [
       "perilaku kasar",
-      "kejahatan kekerasan",
+      "kejahatan dengan kekerasan",
       "badai dahsyat"
     ],
     "tip": "Selain untuk perilaku penuh kekerasan, violent juga dipakai untuk badai, ledakan, atau guncangan yang sangat dahsyat."
@@ -959,7 +959,7 @@
       "promosi awal; perkenalan"
     ],
     "ex": [
-      "Aku mengikuti kelas pengantar tembikar akhir pekan lalu.",
+      "Aku mengikuti kelas dasar membuat tembikar akhir pekan lalu.",
       "Universitas sebaiknya menawarkan mata kuliah pengantar analisis data bagi mahasiswa dari semua bidang ilmu."
     ],
     "col": [
@@ -989,7 +989,7 @@
   "suspect": {
     "src": "e49a5ad47232",
     "senses": [
-      "mencurigai; menduga",
+      "menduga; mencurigai",
       "tersangka",
       "mencurigakan; meragukan"
     ],
@@ -1068,7 +1068,7 @@
     ],
     "col": [
       "orang yang disebut-sebut ahli",
-      "manfaat yang disebut-sebut",
+      "manfaat yang diklaim",
       "produk yang disebut-sebut ramah lingkungan"
     ],
     "tip": "Selalu diletakkan sebelum kata benda. Sering bernada ragu atau menyindir, tetapi bisa juga netral untuk memperkenalkan istilah."
@@ -1341,7 +1341,7 @@
     ],
     "ex": [
       "Rumah-rumah kecil berwarna putih tersebar di lereng bukit di atas desa itu.",
-      "Menanam pohon asli di lereng bukit yang gundul dapat mengurangi erosi tanah dan menyediakan habitat bagi satwa liar."
+      "Menanam pohon asli setempat di lereng bukit yang gundul dapat mengurangi erosi tanah dan menyediakan habitat bagi satwa liar."
     ],
     "col": [
       "lereng bukit yang curam",
@@ -1359,7 +1359,7 @@
     ],
     "ex": [
       "Aku percaya pada pertimbanganmu saat memilih sepeda yang andal.",
-      "Sekolah sebaiknya mengajarkan siswa menggunakan pertimbangan mandiri saat mengevaluasi informasi dari sumber daring yang asing."
+      "Sekolah sebaiknya mengajari siswa menggunakan pertimbangan mandiri saat mengevaluasi informasi dari sumber daring yang asing."
     ],
     "col": [
       "pertimbangan yang matang",
@@ -1376,7 +1376,7 @@
     ],
     "ex": [
       "Dia menganggap menyimpan dompet yang hilang itu tidak bermoral.",
-      "Banyak konsumen menganggap perusahaan yang mengeksploitasi pekerja rentan demi keuntungan lebih besar sebagai tindakan yang tidak bermoral."
+      "Banyak konsumen menganggap tidak bermoral jika perusahaan mengeksploitasi pekerja rentan demi mengejar keuntungan yang lebih besar."
     ],
     "col": [
       "perilaku tidak bermoral",
@@ -1451,7 +1451,7 @@
       "Pemerintah daerah sebaiknya mewajibkan pemilik rumah sewa menjaga kondisi tempat tinggal yang aman bagi semua penyewanya."
     ],
     "col": [
-      "pemilik properti pribadi",
+      "pemilik rumah sewa perorangan",
       "pemilik rumah sewa dan penyewa",
       "bertanya kepada pemilik rumah sewa"
     ],
@@ -1553,7 +1553,7 @@
       "memilukan; menyedihkan"
     ],
     "ex": [
-      "Pancuran yang rusak itu hanya mengeluarkan tetesan air yang menyedihkan.",
+      "Pancuran rusak itu payah, airnya cuma menetes sedikit.",
       "Warga menyebut tanggapan dewan kota terhadap banjir berulang itu sangat buruk dan menuntut investasi segera untuk saluran air yang lebih baik."
     ],
     "col": [
@@ -1627,7 +1627,7 @@
       "Akses terhadap pinjaman terjangkau dapat membantu usaha kecil menghindari kebangkrutan pada masa ketidakpastian ekonomi."
     ],
     "col": [
-      "mengajukan kebangkrutan",
+      "mengajukan permohonan pailit",
       "menyatakan bangkrut",
       "menghadapi kebangkrutan",
       "perlindungan kepailitan"
@@ -1685,7 +1685,7 @@
       "peringkat pemirsa",
       "kapasitas daya"
     ],
-    "tip": "Untuk arti 'peringkat pemirsa' acara TV atau radio, biasanya dipakai bentuk jamak ratings. Bentuk ini juga merupakan partisipel kini dari rate."
+    "tip": "Untuk arti 'peringkat pemirsa' acara TV atau radio, biasanya dipakai bentuk jamak ratings. Bentuk tunggal rating juga merupakan bentuk -ing dari kata kerja rate."
   },
   "deliberate": {
     "src": "95b558ec9c42",
@@ -1721,7 +1721,7 @@
       "klimaks yang dramatis",
       "memuncak dengan"
     ],
-    "tip": "climactic berarti 'mencapai klimaks'; jangan tertukar dengan climatic yang berarti 'berkaitan dengan iklim'."
+    "tip": "Kata sifatnya adalah climactic yang berarti 'bersifat klimaks'; jangan tertukar dengan climatic yang berarti 'berkaitan dengan iklim'."
   },
   "circular": {
     "src": "620cbf427d5e",

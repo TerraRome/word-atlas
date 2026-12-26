@@ -289,7 +289,7 @@
     ],
     "col": [
       "untungnya bagi kita",
-      "cukup beruntung",
+      "untungnya",
       "untungnya, tidak ada yang terluka"
     ],
     "tip": "Sering diletakkan di awal kalimat diikuti koma untuk menilai keseluruhan peristiwa sebagai hal yang melegakan."
@@ -565,7 +565,7 @@
     ],
     "ex": [
       "Program ini membantuku mengatur semua foto liburanku.",
-      "Sekolah sebaiknya mengajarkan siswa cara memprogram komputer, bukan sekadar menggunakan perangkat lunak yang sudah ada."
+      "Sekolah sebaiknya mengajari siswa cara memprogram komputer, bukan sekadar menggunakan perangkat lunak yang sudah ada."
     ],
     "col": [
       "program komputer",
@@ -712,7 +712,7 @@
     "col": [
       "ponsel",
       "klinik keliling",
-      "tenaga kerja berpindah",
+      "tenaga kerja yang mudah berpindah tempat",
       "jaringan seluler"
     ],
     "tip": "Dalam bahasa Inggris UK, a mobile berarti 'ponsel' (bukan 'mobil' dalam bahasa Indonesia); dalam bahasa Inggris US biasa disebut a cell phone."
@@ -731,7 +731,7 @@
       "daun gugur",
       "daun hijau",
       "daun musim gugur",
-      "menggaruk dedaunan"
+      "mengumpulkan dedaunan dengan garu"
     ],
     "tip": "leaves adalah bentuk jamak dari kata benda leaf ('daun'), sekaligus bentuk orang ketiga tunggal dari kata kerja leave ('meninggalkan')."
   },
@@ -794,7 +794,7 @@
       "waktu makan siang"
     ],
     "ex": [
-      "Saat waktu makan siang, kami duduk di luar dan berbagi beberapa roti lapis.",
+      "Pada waktu makan siang, kami duduk di luar dan berbagi beberapa roti lapis.",
       "Menyediakan ruang tenang pada waktu makan siang dapat membantu karyawan bersantai dan kembali bekerja dengan fokus yang lebih baik."
     ],
     "col": [
@@ -941,15 +941,15 @@
   "nearby": {
     "src": "ec9e3aa59600",
     "senses": [
-      "terdekat; dekat",
+      "dekat; di sekitar",
       "di dekatnya; tidak jauh"
     ],
     "ex": [
-      "Kami membeli roti segar dari toko roti terdekat.",
-      "Akses ke taman terdekat mendorong warga kota berolahraga secara rutin dan menghabiskan lebih banyak waktu di luar ruangan."
+      "Kami membeli roti segar dari toko roti di dekat situ.",
+      "Akses ke taman yang dekat mendorong warga kota berolahraga secara rutin dan menghabiskan lebih banyak waktu di luar ruangan."
     ],
     "col": [
-      "taman terdekat",
+      "taman di dekat situ",
       "warga sekitar",
       "tinggal di dekatnya"
     ],
@@ -964,7 +964,7 @@
     ],
     "ex": [
       "Biaya belanja bahan makanan mingguan kami terus meningkat.",
-      "Meningkatkan transportasi umum dapat menekan biaya perjalanan kerja dan membuat kota lebih mudah dijangkau."
+      "Meningkatkan transportasi umum dapat menekan biaya perjalanan pergi-pulang kerja dan membuat kota lebih mudah dijangkau."
     ],
     "col": [
       "biaya hidup",
@@ -1318,7 +1318,7 @@
       "bermain catur",
       "papan catur",
       "turnamen catur",
-      "bidak catur"
+      "buah catur"
     ],
     "tip": "Gunakan play chess tanpa kata sandang the, berbeda dengan alat musik yang memakai the."
   },
@@ -1569,7 +1569,7 @@
     ],
     "ex": [
       "Sepanci sup sedang mendidih di atas kompor.",
-      "Mengganti tungku dalam ruangan tradisional dengan model yang lebih bersih dapat mengurangi polusi udara rumah tangga dan meningkatkan kesehatan pernapasan."
+      "Mengganti tungku tradisional di dalam ruangan dengan model yang lebih bersih dapat mengurangi polusi udara rumah tangga dan meningkatkan kesehatan pernapasan."
     ],
     "col": [
       "kompor gas",
@@ -1693,7 +1693,7 @@
       "menusukkan; menancapkan"
     ],
     "ex": [
-      "Anjing itu membawakan sebatang ranting kembali kepadaku.",
+      "Anjing itu membawa sebatang ranting kembali kepadaku.",
       "Siswa dapat menempelkan gambar pada poster bersama untuk mempresentasikan penelitian mereka tentang satwa liar setempat."
     ],
     "col": [

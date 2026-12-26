@@ -202,7 +202,7 @@
       "sembuh dari penyakit",
       "pulih sepenuhnya",
       "memulihkan data yang hilang",
-      "menutup kembali biaya"
+      "mendapatkan kembali biaya yang dikeluarkan"
     ],
     "tip": "Untuk menyatakan sembuh dari penyakit atau bangkit dari masalah, gunakan preposisi from: recover from."
   },
@@ -220,7 +220,7 @@
       "mengangguk setuju",
       "memberi anggukan",
       "mengangguk kepada seseorang",
-      "terkantuk-kantuk"
+      "tertidur (tanpa sengaja)"
     ],
     "tip": "Bentuk lampaunya nodded dan bentuk -ing-nya nodding, keduanya menggandakan huruf d."
   },
@@ -229,7 +229,7 @@
     "senses": [
       "terompet",
       "menggembar-gemborkan; menyuarakan dengan bangga",
-      "menderu seperti terompet; melengking keras"
+      "melengking keras (seperti suara gajah)"
     ],
     "ex": [
       "Musisi itu mengangkat terompetnya dan memainkan nada yang ceria.",
@@ -246,7 +246,7 @@
     "src": "63263cabe147",
     "senses": [
       "berpasir",
-      "kecokelatan muda; berwarna seperti pasir"
+      "cokelat kekuningan; berwarna seperti pasir"
     ],
     "ex": [
       "Kami meninggalkan sepatu kami di samping jalan setapak yang berpasir.",
@@ -448,11 +448,11 @@
       "meminjamkan"
     ],
     "ex": [
-      "Kami mengajukan pinjaman untuk memperbaiki atap.",
+      "Kami mengambil pinjaman untuk memperbaiki atap.",
       "Pinjaman pendidikan yang terjangkau dapat memperluas akses ke perguruan tinggi, meskipun pelunasannya dapat menimbulkan tekanan keuangan setelah lulus."
     ],
     "col": [
-      "mengajukan pinjaman",
+      "mengambil pinjaman",
       "melunasi pinjaman",
       "pinjaman pendidikan",
       "sedang dipinjam; sedang dipinjamkan"
@@ -524,7 +524,7 @@
       "mencari-cari kesalahan",
       "garis sesar; garis patahan"
     ],
-    "tip": "Gunakan It's my fault untuk menyatakan 'itu salahku', bukan It's my mistake."
+    "tip": "Gunakan It's my fault untuk mengakui 'itu salahku'. fault menekankan tanggung jawab atas kesalahan, sedangkan mistake adalah tindakan atau keputusan yang keliru."
   },
   "parcel": {
     "src": "57db1552ee29",
@@ -601,12 +601,12 @@
   "individual": {
     "src": "37b013db12de",
     "senses": [
-      "individu; perorangan; masing-masing",
+      "individual; perorangan; masing-masing",
       "individu; orang",
       "khas; unik"
     ],
     "ex": [
-      "Guru memberi setiap anak masing-masing sekotak krayon.",
+      "Guru memberi anak-anak masing-masing sekotak krayon.",
       "Sistem pendidikan sebaiknya memperhatikan kebutuhan belajar individu, bukan mengharapkan setiap siswa maju dengan kecepatan yang sama."
     ],
     "col": [
@@ -678,7 +678,7 @@
     ],
     "ex": [
       "Sepuluh dikurangi tiga masih menyisakan cukup apel untuk semua orang.",
-      "Pendapatan siap pakai rumah tangga adalah total pendapatan dikurangi pajak dan pembayaran wajib lainnya."
+      "Pendapatan rumah tangga yang siap dibelanjakan adalah total pendapatan dikurangi pajak dan pembayaran wajib lainnya."
     ],
     "col": [
       "minus sepuluh derajat",
@@ -776,7 +776,7 @@
     "senses": [
       "bekas",
       "tidak langsung; dari orang lain",
-      "secara bekas; secara tidak langsung"
+      "dalam kondisi bekas; secara tidak langsung"
     ],
     "ex": [
       "Aku membeli sepeda bekas dari tetanggaku.",
@@ -786,7 +786,7 @@
       "perabotan bekas",
       "informasi tidak langsung",
       "membeli barang bekas",
-      "asap rokok pasif"
+      "asap rokok orang lain"
     ],
     "tip": "Sering juga ditulis second-hand. Bila dipakai untuk informasi, artinya diperoleh dari orang lain, bukan pengalaman langsung."
   },
@@ -1135,7 +1135,7 @@
     ],
     "ex": [
       "Kami menemukan motel yang tenang tepat di luar kota.",
-      "Motel yang terjangkau di sepanjang jalan utama menyediakan akomodasi yang nyaman bagi wisatawan yang menjelajahi daerah pedesaan dengan mobil."
+      "Motel yang terjangkau di sepanjang jalan utama menyediakan akomodasi yang praktis bagi wisatawan yang menjelajahi daerah pedesaan dengan mobil."
     ],
     "col": [
       "menginap di motel",
@@ -1150,7 +1150,7 @@
       "olahragawan; atlet pria"
     ],
     "ex": [
-      "Pamanku adalah seorang olahragawan yang tekun saat masih muda.",
+      "Pamanku adalah olahragawan yang antusias saat masih muda.",
       "Seorang olahragawan yang sukses dapat mendorong anak muda untuk berolahraga secara teratur dan membangun rasa percaya diri melalui aktivitas fisik."
     ],
     "col": [
@@ -1202,7 +1202,7 @@
       "memublikasikan; mengumumkan"
     ],
     "ex": [
-      "Majalah lokal itu memuat fotoku tentang sungai.",
+      "Majalah lokal itu memuat foto sungai hasil jepretanku.",
       "Peneliti sebaiknya memublikasikan temuan mereka secara terbuka agar pembuat kebijakan dapat mengambil keputusan berdasarkan bukti yang andal."
     ],
     "col": [
@@ -1256,7 +1256,7 @@
     "senses": [
       "menyelam; terjun ke air",
       "menukik; anjlok",
-      "penyelaman; terjunan; penurunan tajam"
+      "penyelaman; lompatan ke air; penurunan tajam"
     ],
     "ex": [
       "Kami melihat seorang perenang terjun dengan mulus ke dalam kolam.",
@@ -1431,7 +1431,7 @@
       "kesenian; kebudayaan"
     ],
     "ex": [
-      "Festival itu merayakan tradisi budaya kota yang kaya.",
+      "Festival itu merayakan kekayaan tradisi budaya kota tersebut.",
       "Sekolah dapat mendorong pemahaman budaya dengan mengajak siswa berbagi tradisi dan pengalaman keluarga mereka."
     ],
     "col": [

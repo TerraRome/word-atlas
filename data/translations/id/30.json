@@ -20,7 +20,7 @@
     "src": "64886365c99e",
     "senses": [
       "generasi; angkatan",
-      "pembangkitan; penghasilan",
+      "pembangkitan (listrik); produksi",
       "generasi (produk atau teknologi)"
     ],
     "ex": [
@@ -33,7 +33,7 @@
       "pembangkitan listrik",
       "generasi muda"
     ],
-    "tip": "Untuk arti 'generasi', kata ini dapat dihitung (generations); untuk arti 'pembangkitan' atau 'penghasilan', biasanya tidak dapat dihitung."
+    "tip": "Untuk arti 'generasi', kata ini dapat dihitung (generations); untuk arti 'pembangkitan' atau 'produksi', biasanya tidak dapat dihitung."
   },
   "clinic": {
     "src": "3e8ae209fbfe",
@@ -117,7 +117,7 @@
     ],
     "col": [
       "lolos dari bahaya",
-      "selamat secara tipis",
+      "nyaris celaka",
       "luput dari cedera",
       "jalur pelarian"
     ],
@@ -207,7 +207,7 @@
     ],
     "col": [
       "mengurangkan dari",
-      "mengurangi biaya"
+      "mengurangkan biaya (dari jumlah lain)"
     ],
     "tip": "Pola subtract A from B berarti B dikurangi A, bukan A dikurangi B."
   },
@@ -247,16 +247,16 @@
   "hop": {
     "src": "f0cf69e10e91",
     "senses": [
-      "berjingkat; melompat kecil",
-      "lompatan kecil; jingkatan",
+      "melompat dengan satu kaki; melompat kecil",
+      "lompatan kecil; lompatan dengan satu kaki",
       "naik atau turun (kendaraan) dengan cepat"
     ],
     "ex": [
       "Burung kecil itu melompat-lompat kecil melintasi jalan setapak taman yang basah.",
-      "Aktivitas yang mendorong anak-anak untuk berjingkat dan menjaga keseimbangan dapat mendukung perkembangan fisik pada pendidikan usia dini."
+      "Aktivitas yang mendorong anak-anak untuk melompat dengan satu kaki dan menjaga keseimbangan dapat mendukung perkembangan fisik pada pendidikan usia dini."
     ],
     "col": [
-      "berjingkat dengan satu kaki",
+      "melompat dengan satu kaki",
       "naik bus dengan cepat",
       "turun dengan cepat",
       "perjalanan singkat"
@@ -340,7 +340,7 @@
       "berbagi; memakai bersama (bentuk lampau)"
     ],
     "ex": [
-      "Dapur bersama kami selalu ramai menjelang waktu makan malam.",
+      "Dapur bersama kami jadi ramai sekitar waktu makan malam.",
       "Tanggung jawab bersama atas pekerjaan rumah tangga dapat mengurangi stres dan memperbaiki hubungan antaranggota keluarga."
     ],
     "col": [
@@ -355,7 +355,7 @@
     "src": "4c294a8fd90c",
     "senses": [
       "awalnya; semula",
-      "asalnya; berasal dari"
+      "asalnya; aslinya"
     ],
     "ex": [
       "Kafe ini awalnya adalah toko bunga kecil.",
@@ -373,7 +373,7 @@
     "senses": [
       "menilai; menghakimi",
       "hakim",
-      "juri; wasit"
+      "juri"
     ],
     "ex": [
       "Jangan menilai sup itu sebelum kamu mencicipinya.",
@@ -842,7 +842,7 @@
       "kurang memiliki; tidak memiliki"
     ],
     "ex": [
-      "Kekurangan tidur membuatku lelah sepanjang pagi.",
+      "Kurang tidur membuatku lelah sepanjang pagi.",
       "Banyak sekolah di pedesaan tidak memiliki sumber daya yang dibutuhkan untuk menyediakan pelajaran praktik sains bagi siswa."
     ],
     "col": [
@@ -963,7 +963,7 @@
     ],
     "ex": [
       "Kami memindahkan meja makan lebih dekat ke jendela.",
-      "Ruang makan bersama di asrama mahasiswa dapat mendorong interaksi sosial dan membantu penghuni baru menumbuhkan rasa memiliki."
+      "Ruang makan bersama di asrama mahasiswa dapat mendorong interaksi sosial dan membantu penghuni baru merasa menjadi bagian dari komunitas."
     ],
     "col": [
       "ruang makan",
@@ -1084,7 +1084,7 @@
     ],
     "ex": [
       "Pemagang itu memperhatikan dengan saksama saat koki memotong sayuran.",
-      "Menugaskan mentor berpengalaman bagi setiap peserta pelatihan dapat meningkatkan pembelajaran di tempat kerja dan mengurangi kesalahan yang mahal."
+      "Menugaskan mentor berpengalaman bagi setiap peserta pelatihan dapat meningkatkan pembelajaran di tempat kerja dan mengurangi kesalahan yang merugikan."
     ],
     "col": [
       "guru magang",
@@ -1154,7 +1154,7 @@
     ],
     "ex": [
       "Aku menyadari kunciku tertinggal di rumah.",
-      "Pelatihan yang terjangkau dapat membantu kaum muda mewujudkan potensi mereka dan memperoleh akses ke karier yang lebih menjanjikan."
+      "Pelatihan yang terjangkau dapat membantu kaum muda mewujudkan potensi mereka dan memperoleh akses ke karier yang lebih memuaskan."
     ],
     "col": [
       "menyadari bahwa",
@@ -1480,7 +1480,7 @@
     "col": [
       "memecahkan teka-teki",
       "permainan susun gambar",
-      "memikirkan sesuatu dengan keras",
+      "berpikir keras tentang sesuatu",
       "teka-teki silang"
     ],
     "tip": "puzzled dipakai untuk orang yang merasa bingung, sedangkan puzzling untuk sesuatu yang membingungkan."
@@ -1510,7 +1510,7 @@
     ],
     "ex": [
       "Jariku mulai berdarah setelah tergores kertas sedikit.",
-      "Kursus pertolongan pertama mengajarkan orang cara bertindak dengan aman ketika luka ringan menyebabkan seseorang berdarah."
+      "Kursus pertolongan pertama mengajari orang cara bertindak dengan aman ketika luka ringan menyebabkan seseorang berdarah."
     ],
     "col": [
       "berdarah hebat",
@@ -1544,7 +1544,7 @@
     ],
     "ex": [
       "Rempah daun segar adalah unsur utama sup ini.",
-      "Kepercayaan publik merupakan unsur penting dalam setiap kebijakan yang berhasil meningkatkan kesehatan masyarakat."
+      "Kepercayaan publik merupakan unsur penting dalam keberhasilan setiap kebijakan yang bertujuan meningkatkan kesehatan masyarakat."
     ],
     "col": [
       "unsur utama",
@@ -1679,7 +1679,7 @@
     "src": "6faaeabb21f4",
     "senses": [
       "kabut",
-      "berembun; mengaburkan"
+      "berembun; membuat berembun"
     ],
     "ex": [
       "Kabut tebal menyembunyikan perbukitan di belakang rumah kami.",
@@ -1697,7 +1697,7 @@
     "src": "c78ccdf18e44",
     "senses": [
       "menyalahkan",
-      "kesalahan; celaan"
+      "kesalahan; tanggung jawab (atas kesalahan)"
     ],
     "ex": [
       "Jangan menyalahkanku atas kursi dapur yang patah itu.",
@@ -1705,7 +1705,7 @@
     ],
     "col": [
       "menyalahkan seseorang atas sesuatu",
-      "menimpakan kesalahan sesuatu kepada seseorang",
+      "menimpakan kesalahan atas sesuatu kepada seseorang",
       "menanggung kesalahan",
       "patut disalahkan"
     ],
@@ -1722,7 +1722,7 @@
       "Tentunya pemerintah harus memprioritaskan air minum bersih sebelum menginvestasikan dana publik untuk fasilitas olahraga yang mahal."
     ],
     "col": [
-      "tentu saja tidak",
+      "rasanya tidak mungkin",
       "pelan tetapi pasti",
       "pasti akan mengarah pada"
     ],

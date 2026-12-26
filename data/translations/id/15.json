@@ -93,7 +93,7 @@
       "keseluruhan"
     ],
     "ex": [
-      "Kami menghabiskan seluruh sore dengan memanggang roti bersama.",
+      "Kami menghabiskan waktu sepanjang sore dengan memanggang roti bersama.",
       "Kebijakan transportasi hendaknya mempertimbangkan kebutuhan seluruh masyarakat, bukan hanya berfokus pada pemilik mobil."
     ],
     "col": [
@@ -102,7 +102,7 @@
       "pada umumnya; secara keseluruhan",
       "berbagai macam"
     ],
-    "tip": "Perhatikan urutan katanya: the berada di depan whole (the whole day), sedangkan dengan all, the berada di belakang (all the day)."
+    "tip": "Perhatikan urutan katanya: the berada di depan whole (the whole class), sedangkan dengan all, the berada di belakangnya (all the students)."
   },
   "thought": {
     "src": "a6031088e501",
@@ -503,7 +503,7 @@
     "src": "41725c96ba44",
     "senses": [
       "tambahan; ekstra",
-      "secara tambahan; lebih dari biasanya",
+      "ekstra; lebih dari biasanya",
       "tambahan (barang atau biaya); figuran"
     ],
     "ex": [
@@ -560,7 +560,7 @@
       "menuntut; memaksakan"
     ],
     "ex": [
-      "Bisakah kamu memberitahuku waktu tepatnya kita harus tiba?",
+      "Bisakah kamu memberitahuku jam berapa tepatnya kita harus tiba?",
       "Para peneliti memerlukan pengukuran yang akurat untuk menentukan apakah perubahan kualitas udara berkaitan dengan kebijakan transportasi baru."
     ],
     "col": [
@@ -629,7 +629,7 @@
     ],
     "ex": [
       "Kami membandingkan beberapa ransel sebelum memilih yang paling ringan.",
-      "Para peneliti sebaiknya membandingkan biaya jangka panjang energi terbarukan dengan sumber energi tradisional."
+      "Para peneliti sebaiknya membandingkan biaya jangka panjang energi terbarukan dengan biaya jangka panjang sumber energi tradisional."
     ],
     "col": [
       "membandingkan harga",
@@ -678,7 +678,7 @@
       "poster"
     ],
     "ex": [
-      "Dia memasang poster penuh warna di atas meja belajarnya.",
+      "Dia memasang poster penuh warna di atas mejanya.",
       "Poster yang dirancang dengan baik dapat mendorong orang untuk mendaur ulang dengan menyampaikan pesan lingkungan secara jelas dan menarik."
     ],
     "col": [
@@ -714,7 +714,7 @@
     ],
     "ex": [
       "Dia mengenakan blus biru dengan celana panjang abu-abu kesukaannya.",
-      "Memilih blus yang tahan lama alih-alih pilihan buatan murah dapat mengurangi limbah pakaian seiring waktu."
+      "Memilih blus yang tahan lama alih-alih blus murah yang dibuat asal-asalan dapat mengurangi limbah pakaian seiring waktu."
     ],
     "col": [
       "blus sutra",
@@ -1031,7 +1031,7 @@
       "Koki televisi dapat mendorong pola makan lebih sehat dengan mendemonstrasikan cara menyiapkan hidangan bergizi menggunakan satu wajan saja."
     ],
     "col": [
-      "wajan penggorengan",
+      "wajan",
       "loyang panggang",
       "dikritik habis-habisan oleh kritikus",
       "menggerakkan kamera menyusuri latar"
@@ -1104,7 +1104,7 @@
     ],
     "col": [
       "memasang karpet",
-      "karpet penuh lantai",
+      "karpet yang menutup seluruh lantai",
       "pembersihan karpet"
     ],
     "tip": "carpet biasanya merujuk pada karpet besar yang menutup seluruh lantai, sedangkan rug adalah karpet kecil yang mudah dipindahkan."
@@ -1193,7 +1193,7 @@
     "col": [
       "lem batang",
       "lem kayu",
-      "merekatkan bersama",
+      "merekatkan menjadi satu",
       "terpaku menatap layar"
     ],
     "tip": "Sebagai kata benda, glue biasanya tidak dapat dihitung. Ungkapan be glued to berarti 'menatap tanpa berpaling'."
@@ -1281,7 +1281,7 @@
       "Meskipun komunikasi digital telah mengurangi kebiasaan menulis surat, mengumpulkan prangko tetap menjadi cara untuk mengenal sejarah dan budaya."
     ],
     "col": [
-      "prangko pos",
+      "prangko",
       "mengumpulkan prangko",
       "mencap paspor",
       "mengentakkan kaki"
@@ -1419,7 +1419,7 @@
     "col": [
       "pada tengah hari",
       "sekitar tengah hari",
-      "sebelum tengah hari"
+      "paling lambat tengah hari"
     ],
     "tip": "Gunakan preposisi at pada at noon, bukan in noon. Waktu noon merujuk pada pukul 12.00 siang (12 p.m.)."
   },
@@ -1565,7 +1565,7 @@
     "src": "ce9f2c210b0b",
     "senses": [
       "terburuk; paling parah",
-      "dengan paling buruk; paling parah",
+      "paling buruk; paling parah",
       "hal terburuk; kemungkinan terburuk"
     ],
     "ex": [
@@ -1591,7 +1591,7 @@
       "Siswa yang belajar dengan tenang di ruang belajar bersama membantu menciptakan lingkungan yang mendukung konsentrasi."
     ],
     "col": [
-      "berbicara pelan-pelan",
+      "berbicara dengan suara pelan",
       "duduk dengan tenang",
       "percaya diri tanpa pamer"
     ],

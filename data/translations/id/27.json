@@ -116,7 +116,7 @@
       "memperpanjang keanggotaan",
       "keanggotaan serikat pekerja"
     ],
-    "tip": "Untuk menyatakan keanggotaan dalam suatu organisasi, biasanya diikuti preposisi of (membership of a club)."
+    "tip": "Untuk menyatakan keanggotaan dalam suatu organisasi, bahasa Inggris UK biasanya memakai of (membership of a club), sedangkan US memakai in (membership in a club)."
   },
   "unpack": {
     "src": "8b1aaace4b70",
@@ -500,7 +500,7 @@
       "mengedit video",
       "menghapus; memotong bagian"
     ],
-    "tip": "edit berarti 'menyunting' atau 'mengubah' isi teks maupun video, sedangkan 'menerbitkan' atau 'mempublikasikan' adalah publish."
+    "tip": "edit berarti 'menyunting' atau 'mengubah' isi teks maupun video, sedangkan 'menerbitkan' atau 'memublikasikan' adalah publish."
   },
   "fully": {
     "src": "c7ab525f6b46",
@@ -513,7 +513,7 @@
     ],
     "col": [
       "sadar sepenuhnya",
-      "berperlengkapan lengkap",
+      "dilengkapi sepenuhnya",
       "memahami sepenuhnya",
       "terpesan penuh"
     ],
@@ -580,7 +580,7 @@
     ],
     "ex": [
       "Dia menyeka sup di dagunya dengan serbet.",
-      "Restoran dapat mengurangi sampah dengan mengganti serbet kertas sekali pakai menjadi serbet kain yang dapat digunakan ulang, asalkan pencuciannya dikelola secara efisien."
+      "Restoran dapat mengurangi sampah dengan mengganti serbet kertas sekali pakai dengan serbet kain yang dapat digunakan ulang, asalkan pencuciannya dikelola secara efisien."
     ],
     "col": [
       "serbet kertas",
@@ -597,7 +597,7 @@
     ],
     "ex": [
       "Kamu berani berbicara di depan semua orang.",
-      "Diperlukan kepemimpinan yang berani untuk menerapkan reformasi lingkungan yang mendesak ketika kelompok-kelompok kuat menentangnya dengan keras."
+      "Dibutuhkan kepemimpinan yang berani untuk menerapkan reformasi lingkungan yang diperlukan ketika kelompok-kelompok kuat menentangnya dengan keras."
     ],
     "col": [
       "keputusan yang berani",
@@ -612,11 +612,11 @@
       "jelas; tampak jelas"
     ],
     "ex": [
-      "Anak anjing itu tampak jelas kelelahan setelah berjalan jauh.",
+      "Anak anjing itu jelas kelelahan setelah berjalan jauh.",
       "Meskipun energi terbarukan jelas bermanfaat bagi lingkungan, biaya awalnya dapat menghambat investasi di wilayah yang lebih miskin."
     ],
     "col": [
-      "tampak jelas senang",
+      "jelas terlihat senang",
       "jelas salah",
       "jelas penting"
     ],
@@ -859,7 +859,7 @@
     "col": [
       "bepergian dengan kereta api",
       "jaringan kereta api",
-      "berpegangan pada pegangan",
+      "berpegangan pada palang",
       "mengecam keras"
     ],
     "tip": "Frasa by rail berarti 'dengan kereta api' tanpa artikel a atau the. Sebagai kata kerja, rail biasanya diikuti against."
@@ -899,7 +899,7 @@
   "canoeing": {
     "src": "2a52bfcdc597",
     "senses": [
-      "berkano; olahraga kano"
+      "olahraga kano; kegiatan berkano"
     ],
     "ex": [
       "Kami pergi berkano di danau sebelum makan siang.",
@@ -958,7 +958,7 @@
     ],
     "ex": [
       "Aku puas dengan sepatu ini; ukurannya pas sekali.",
-      "Karyawan yang merasa puas dengan kondisi kerja mereka cenderung lebih bertahan di organisasi yang sama."
+      "Karyawan yang merasa puas dengan kondisi kerja mereka lebih cenderung bertahan di organisasi yang sama."
     ],
     "col": [
       "puas dengan",
@@ -1027,7 +1027,7 @@
     ],
     "ex": [
       "Boleh aku minta bantuanmu untuk menyiram tanamanku?",
-      "Banyak warga mendukung investasi pada transportasi umum karena dapat mengurangi kemacetan dan mempermudah akses menuju tempat kerja."
+      "Banyak warga mendukung investasi pada transportasi umum karena dapat mengurangi kemacetan dan meningkatkan akses ke lapangan kerja."
     ],
     "col": [
       "membantu seseorang",
@@ -1095,7 +1095,7 @@
       "menjadi awak kapal"
     ],
     "ex": [
-      "Para awak pesawat menyambut kami naik dengan senyum hangat.",
+      "Para awak pesawat menyambut kami di dalam pesawat dengan senyum hangat.",
       "Maskapai penerbangan harus memastikan setiap anggota awak pesawat menerima pelatihan keselamatan secara rutin untuk melindungi penumpang dalam keadaan darurat."
     ],
     "col": [
@@ -1537,7 +1537,7 @@
       "pembimbing pribadi",
       "membimbing seseorang dalam matematika"
     ],
-    "tip": "tutor menekankan pengajaran perorangan atau kelompok kecil, bukan harus dosen atau profesor."
+    "tip": "tutor menekankan pengajaran perorangan atau kelompok kecil, dan orangnya tidak harus dosen atau profesor."
   },
   "allergy": {
     "src": "cc9839647cbc",
@@ -1667,7 +1667,7 @@
     "senses": [
       "fisik; jasmani",
       "fisik (berwujud); nyata",
-      "fisika; fisis"
+      "fisis; bersifat fisika"
     ],
     "ex": [
       "Berkebun memberiku banyak latihan fisik setiap akhir pekan.",

@@ -142,7 +142,7 @@
   "consistency": {
     "src": "a164f604ec13",
     "senses": [
-      "konsistensi; keajegan",
+      "konsistensi; keajekan",
       "kekentalan; tekstur"
     ],
     "ex": [
@@ -286,8 +286,8 @@
     ],
     "col": [
       "sampai batas tertentu",
-      "seluruh tingkat atau cakupan",
-      "sampai tingkat yang besar"
+      "seluruh cakupan",
+      "sebagian besar"
     ],
     "tip": "Untuk menyatakan 'sampai batas tertentu', gunakan frasa to some extent. Sering dipakai dalam pola the extent to which."
   },
@@ -437,7 +437,7 @@
     ],
     "ex": [
       "Aku memperoleh kesenangan besar dari menanam sayuran di balkonku.",
-      "Banyak masyarakat pesisir memperoleh sebagian besar pendapatan mereka dari pariwisata dan perikanan."
+      "Banyak masyarakat pesisir memperoleh porsi yang signifikan dari pendapatan mereka melalui pariwisata dan perikanan."
     ],
     "col": [
       "memperoleh kesenangan dari",
@@ -582,7 +582,7 @@
       "pemberian (obat atau perawatan)"
     ],
     "ex": [
-      "Dia mengurus administrasi untuk klub olahraga setempat kami.",
+      "Dia mengurus administrasi klub olahraga di daerah kami.",
       "Administrasi yang efisien memungkinkan rumah sakit pemerintah mengalokasikan sumber daya secara adil dan merespons kebutuhan pasien lebih cepat."
     ],
     "col": [
@@ -614,7 +614,7 @@
     "senses": [
       "penuh harapan; optimistis",
       "menjanjikan; memberi harapan",
-      "calon; peserta yang berpeluang"
+      "orang yang berharap sukses; calon"
     ],
     "ex": [
       "Dia merasa penuh harapan setelah pelajaran mengemudi pertamanya berjalan lancar.",
@@ -647,16 +647,16 @@
     "src": "3993a1c3c5fa",
     "senses": [
       "burung merpati; merpati",
-      "tokoh pro-perdamaian; pendukung jalan damai"
+      "tokoh properdamaian; pendukung jalan damai"
     ],
     "ex": [
       "Seekor merpati putih hinggap pelan di tembok taman kami.",
-      "Para tokoh pro-perdamaian berpendapat bahwa sengketa internasional seharusnya diselesaikan melalui negosiasi, bukan intervensi militer."
+      "Para tokoh properdamaian berpendapat bahwa sengketa internasional seharusnya diselesaikan melalui negosiasi, bukan intervensi militer."
     ],
     "col": [
       "merpati putih",
       "simbol perdamaian",
-      "tokoh politik pro-perdamaian"
+      "tokoh politik properdamaian"
     ],
     "tip": "Dalam konteks politik, dove berarti 'pendukung jalan damai', berlawanan dengan hawk yang mendukung tindakan keras atau militer."
   },
@@ -702,7 +702,7 @@
     ],
     "ex": [
       "Sepatu bot ini punya daya cengkeram yang lebih unggul di jalan basah.",
-      "Transportasi umum dapat menjadi alternatif yang lebih unggul daripada mobil pribadi apabila layanannya sering dan andal."
+      "Transportasi umum dapat menjadi alternatif yang lebih unggul daripada mobil pribadi apabila jadwalnya kerap dan layanannya andal."
     ],
     "col": [
       "kualitas yang lebih unggul",
@@ -803,7 +803,7 @@
   "stubborn": {
     "src": "b8c672e0f343",
     "senses": [
-      "keras kepala; bebal",
+      "keras kepala",
       "membandel; sulit dihilangkan"
     ],
     "ex": [
@@ -903,7 +903,7 @@
       "kapsul antariksa",
       "kapsul waktu"
     ],
-    "tip": "Untuk obat, capsule berbentuk selongsong yang berisi obat, sedangkan tablet biasanya berbentuk pil padat yang dipadatkan."
+    "tip": "Untuk obat, capsule berupa selongsong kecil yang berisi obat, sedangkan tablet adalah obat yang dipadatkan tanpa selongsong."
   },
   "comprehension": {
     "src": "8aae224723c4",
@@ -1568,11 +1568,11 @@
     ],
     "ex": [
       "Kami menginap di resor yang tenang di tepi danau.",
-      "Pemerintah seharusnya tidak menempuh pemangkasan anggaran pendidikan ketika mencari solusi atas masalah keuangan jangka pendek."
+      "Pemerintah seharusnya tidak menempuh jalan pemangkasan anggaran pendidikan ketika mencari solusi atas masalah keuangan jangka pendek."
     ],
     "col": [
       "resor tepi laut",
-      "menempuh kekerasan",
+      "menempuh jalan kekerasan",
       "sebagai jalan terakhir"
     ],
     "tip": "Dalam frasa resort to, to adalah kata depan sehingga harus diikuti kata benda atau kata kerja berakhiran -ing, bukan bentuk dasar."
@@ -1592,7 +1592,7 @@
       "garansi produsen",
       "membatalkan garansi"
     ],
-    "tip": "Untuk menyatakan 'dalam masa garansi', gunakan under warranty, bukan in warranty."
+    "tip": "Untuk menyatakan 'dalam masa garansi', bentuk yang paling umum adalah under warranty; setelah masa garansi habis, gunakan out of warranty."
   },
   "expose": {
     "src": "5bc52282de9e",
@@ -1725,6 +1725,6 @@
       "memberikan tanda tentang",
       "sedikit indikasi"
     ],
-    "tip": "Sering diikuti pola indication of sesuatu atau klausa indication that."
+    "tip": "Sering diikuti of + kata benda atau klausa dengan that, misalnya an indication of change atau an indication that habits are changing."
   }
 }

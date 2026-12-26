@@ -79,7 +79,7 @@
     ],
     "ex": [
       "Dia mengupas pisang dan mengirisnya di atas serealnya.",
-      "Budidaya pisang menyediakan sumber pendapatan penting bagi banyak keluarga di wilayah tropis."
+      "Budi daya pisang menyediakan sumber pendapatan penting bagi banyak keluarga di wilayah tropis."
     ],
     "col": [
       "pisang matang",
@@ -165,7 +165,7 @@
     ],
     "ex": [
       "Gambarlah garis lurus melintasi halaman dengan penggarismu.",
-      "Perpanjangan jalur kereta api dapat menghubungkan masyarakat pedesaan dengan peluang kerja di kota-kota terdekat."
+      "Perpanjangan jalur kereta api dapat menghubungkan masyarakat pedesaan dengan peluang kerja di kota-kota di sekitarnya."
     ],
     "col": [
       "garis lurus",
@@ -250,7 +250,7 @@
       "Meskipun transportasi umum telah meningkat secara signifikan, masih terdapat ruang untuk investasi lebih lanjut pada layanan di pedesaan."
     ],
     "col": [
-      "ruang tamu",
+      "ruang keluarga",
       "memberi ruang untuk",
       "ruang untuk perbaikan"
     ],
@@ -288,7 +288,7 @@
       "bibi dari pihak ibu",
       "bibi dari pihak ayah"
     ],
-    "tip": "Kata aunt tidak membedakan pihak ayah atau ibu; dalam bahasa Inggris Amerika, kata ini juga sering dilafalkan /ɑːnt/ seperti dalam bahasa Inggris Britania."
+    "tip": "Kata aunt tidak membedakan pihak ayah atau ibu. Dalam bahasa Inggris Britania kata ini dilafalkan /ɑːnt/, sedangkan dalam bahasa Inggris Amerika umumnya /ænt/."
   },
   "watch": {
     "src": "65fefe02f2d7",
@@ -312,7 +312,7 @@
   "exciting": {
     "src": "7098ccca08c9",
     "senses": [
-      "menarik; seru; mengasyikkan"
+      "seru; mengasyikkan; menarik"
     ],
     "ex": [
       "Menit-menit terakhir pertandingan itu luar biasa seru.",
@@ -546,12 +546,12 @@
       "mengamalkan; menjalankan"
     ],
     "ex": [
-      "Aku berlatih biola dengan pelan seusai makan malam setiap petang.",
+      "Setiap malam, aku berlatih biola dengan suara pelan setelah makan malam.",
       "Pembelajar bahasa sebaiknya berlatih berbicara secara rutin daripada bergantung sepenuhnya pada menghafal kosakata dan aturan tata bahasa."
     ],
     "col": [
       "berlatih berbicara",
-      "berpraktik kedokteran",
+      "berpraktik sebagai dokter",
       "berlatih secara rutin",
       "menjalankan apa yang dikatakan"
     ],
@@ -649,7 +649,7 @@
     ],
     "ex": [
       "Kami bermain sepak bola di taman setiap Sabtu pagi.",
-      "Klub sepak bola lokal dapat mempererat hubungan masyarakat dengan mempertemukan orang-orang dari berbagai latar belakang sosial."
+      "Klub sepak bola lokal dapat mempererat hubungan antarwarga dengan mempertemukan orang-orang dari berbagai latar belakang sosial."
     ],
     "col": [
       "bermain sepak bola",
@@ -724,7 +724,7 @@
       "Dewasa ini, banyak universitas menawarkan program kuliah yang fleksibel sehingga mahasiswa dapat memadukan pekerjaan dengan pendidikan lanjutan."
     ],
     "col": [
-      "sebelumnya hari ini",
+      "tadi (hari ini)",
       "masyarakat masa kini",
       "mulai hari ini"
     ],
@@ -862,7 +862,7 @@
     ],
     "ex": [
       "Suaminya membawakannya makan siang saat giliran kerjanya sedang sibuk.",
-      "Ketika para suami berbagi tanggung jawab rumah tangga secara setara, kedua pasangan memiliki lebih banyak kesempatan untuk mengejar karier mereka."
+      "Ketika para suami berbagi tanggung jawab rumah tangga secara setara, kedua belah pihak memiliki lebih banyak kesempatan untuk mengejar karier mereka."
     ],
     "col": [
       "suaminya",
@@ -1016,7 +1016,7 @@
       "kaki meja",
       "tahap terakhir perjalanan"
     ],
-    "tip": "Dalam bahasa Inggris, leg adalah kaki dari pinggul ke pergelangan, sedangkan foot adalah telapak kaki. leg juga berarti kaki furnitur atau satu tahap perjalanan."
+    "tip": "Dalam bahasa Inggris, leg adalah bagian kaki dari pinggul sampai pergelangan, sedangkan foot adalah bagian dari pergelangan ke bawah. leg juga berarti kaki furnitur atau satu tahap perjalanan."
   },
   "tomato": {
     "src": "abe738da5702",
@@ -1109,12 +1109,12 @@
   "foot": {
     "src": "9e6e2529aee5",
     "senses": [
-      "kaki; telapak kaki",
+      "kaki (dari pergelangan ke bawah)",
       "kaki (satuan panjang)",
       "kaki (bagian bawah); dasar"
     ],
     "ex": [
-      "Batu kecil di sepatuku melukai kakiku.",
+      "Batu kecil di dalam sepatuku membuat kakiku sakit.",
       "Membuat layanan penting dapat diakses dengan berjalan kaki dapat mendorong aktivitas fisik dan mengurangi ketergantungan pada mobil pribadi."
     ],
     "col": [
@@ -1251,7 +1251,7 @@
       "bahwa"
     ],
     "ex": [
-      "Bisa tolong berikan mangkuk itu yang di sebelah jendela padaku?",
+      "Bisa tolong ambilkan aku mangkuk yang di sebelah jendela itu?",
       "Penelitian menunjukkan bahwa akses ke ruang terbuka hijau dapat meningkatkan kesehatan mental penduduk perkotaan."
     ],
     "col": [
@@ -1320,7 +1320,7 @@
     "src": "9524a2bcfd81",
     "senses": [
       "kedua",
-      "detik; sejenak",
+      "detik",
       "mendukung (usulan); menyetujui"
     ],
     "ex": [
@@ -1361,7 +1361,7 @@
       "bertani; beternak"
     ],
     "ex": [
-      "Kami membeli telur segar dari peternakan terdekat.",
+      "Kami membeli telur segar dari peternakan di dekat situ.",
       "Usaha pertanian kecil dapat mendukung pasokan pangan lokal sekaligus menciptakan lapangan kerja di masyarakat pedesaan."
     ],
     "col": [
@@ -1484,7 +1484,7 @@
     "src": "3bc63f430d5f",
     "senses": [
       "daftar",
-      "mendaftar; mencantumkan"
+      "mencantumkan; menyebutkan satu per satu"
     ],
     "ex": [
       "Aku membuat daftar belanja sebelum berangkat dari rumah.",
@@ -1663,7 +1663,7 @@
     ],
     "ex": [
       "Desa kami punya toko roti di samping jembatan tua.",
-      "Transportasi umum yang andal dapat membantu warga desa mengakses pekerjaan, pendidikan, dan layanan kesehatan di kota terdekat."
+      "Transportasi umum yang andal dapat membantu warga desa mengakses pekerjaan, pendidikan, dan layanan kesehatan di kota-kota di sekitarnya."
     ],
     "col": [
       "desa terpencil",

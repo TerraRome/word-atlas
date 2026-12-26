@@ -3,7 +3,7 @@
     "src": "6b3e8fdf4ef9",
     "senses": [
       "kelelahan berat; kepayahan",
-      "kehabisan; terkurasnya (sumber daya)"
+      "habisnya; terkurasnya (sumber daya)"
     ],
     "ex": [
       "Setelah pendakian panjang itu, dia tertidur karena kelelahan berat.",
@@ -171,11 +171,11 @@
   "directory": {
     "src": "710d34b2ab88",
     "senses": [
-      "direktori (daftar kontak); buku petunjuk",
+      "direktori (daftar kontak); buku alamat",
       "direktori (komputer); folder"
     ],
     "ex": [
-      "Aku menemukan tukang ledeng terdekat di direktori setempat.",
+      "Aku menemukan tukang ledeng di sekitar sini lewat direktori setempat.",
       "Direktori daring layanan masyarakat dapat membantu penduduk baru menemukan bantuan penting dengan lebih mudah."
     ],
     "col": [
@@ -311,7 +311,7 @@
     "src": "0781b16f10d5",
     "senses": [
       "mulia; luhur",
-      "berdarah bangsawan; kebangsawanan",
+      "berdarah bangsawan; ningrat",
       "bangsawan"
     ],
     "ex": [
@@ -631,7 +631,7 @@
       "tempat ibadah",
       "kebebasan beribadah",
       "ibadah keagamaan",
-      "pemujaan terhadap pahlawan"
+      "pemujaan berlebihan terhadap seorang idola"
     ],
     "tip": "Bentuk lampau dalam ejaan Inggris (UK) adalah worshipped dengan huruf p ganda, sedangkan dalam ejaan Amerika (US) umumnya worshiped."
   },
@@ -744,7 +744,7 @@
     ],
     "ex": [
       "Dia menabung setengah dari penghasilannya untuk membeli sepeda.",
-      "Pekerja dengan penghasilan tidak stabil dapat kesulitan membeli rumah, meskipun upah rata-rata dalam perekonomian sedang meningkat."
+      "Pekerja dengan penghasilan tidak stabil dapat kesulitan menjangkau biaya tempat tinggal, meskipun upah rata-rata dalam perekonomian sedang meningkat."
     ],
     "col": [
       "penghasilan tahunan",
@@ -1037,7 +1037,7 @@
   "compartment": {
     "src": "588b125f57dc",
     "senses": [
-      "kompartemen; sekat; ruang terpisah"
+      "kompartemen; ruang terpisah"
     ],
     "ex": [
       "Simpan kuncimu di kompartemen kecil di dalam tasmu.",
@@ -1048,7 +1048,7 @@
       "laci dasbor mobil",
       "kompartemen kereta"
     ],
-    "tip": "compartment merujuk pada bagian terpisah di dalam ruang atau wadah yang lebih besar, seperti sekat tas atau ruang di kereta."
+    "tip": "compartment merujuk pada bagian terpisah di dalam ruang atau wadah yang lebih besar, seperti kantong di dalam tas atau ruang di kereta, bukan pada sekat pembatasnya."
   },
   "villain": {
     "src": "44b0cbfa93b9",
@@ -1110,7 +1110,7 @@
       "tiruan; buatan"
     ],
     "ex": [
-      "Peniruannya terhadap kucing yang mengantuk membuat kami tertawa.",
+      "Aksinya menirukan kucing yang mengantuk membuat kami tertawa.",
       "Anak usia dini memperoleh banyak keterampilan sosial melalui peniruan, sehingga perilaku positif orang dewasa sangat penting dalam pendidikan awal."
     ],
     "col": [
@@ -1562,7 +1562,7 @@
   "gulp": {
     "src": "12bef4aec7fd",
     "senses": [
-      "meneguk cepat; menelan lahap",
+      "meneguk dengan cepat; melahap",
       "menelan ludah (karena gugup)",
       "tegukan besar"
     ],
@@ -1572,7 +1572,7 @@
     ],
     "col": [
       "meneguk habis dengan cepat",
-      "mengambil tegukan besar",
+      "minum seteguk besar",
       "menelan ludah dengan gugup"
     ],
     "tip": "gulp down menekankan minum atau makan dengan cepat dalam jumlah besar, sedangkan sip berarti 'menyeruput sedikit demi sedikit'."

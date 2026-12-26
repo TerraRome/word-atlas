@@ -92,7 +92,7 @@
     "src": "40b7a6daf13d",
     "senses": [
       "suara; bunyi",
-      "terdengar; membunyikan",
+      "terdengar; berbunyi; membunyikan",
       "masuk akal; andal; baik"
     ],
     "ex": [
@@ -255,7 +255,7 @@
     "src": "7093e2956a8f",
     "senses": [
       "siapa saja; siapa pun",
-      "seseorang"
+      "seseorang; siapa pun (dalam kalimat negatif)"
     ],
     "ex": [
       "Siapa saja boleh ikut jalan santai akhir pekan kami di tepi sungai.",
@@ -341,7 +341,7 @@
     "src": "09ff01b4e397",
     "senses": [
       "kelompok; rombongan; golongan",
-      "mengelompokkan; berkumpul"
+      "mengelompokkan; menggolongkan"
     ],
     "ex": [
       "Sekelompok pesepeda berhenti di luar toko roti desa itu.",
@@ -518,7 +518,7 @@
       "Merancang alas kaki yang nyaman dapat melindungi kaki para pekerja yang menghabiskan sebagian besar harinya dengan berdiri."
     ],
     "col": [
-      "bertelanjang kaki",
+      "kaki telanjang",
       "dalam posisi berdiri",
       "tinggi enam kaki",
       "bangkit berdiri"
@@ -534,7 +534,7 @@
     ],
     "ex": [
       "Tolong cuci tanganmu sebelum membantu menyiapkan makan malam.",
-      "Sekolah sebaiknya mengajarkan anak-anak cara mencuci tangan dengan benar untuk mengurangi penyebaran penyakit menular."
+      "Sekolah sebaiknya mengajari anak-anak cara mencuci tangan dengan benar untuk mengurangi penyebaran penyakit menular."
     ],
     "col": [
       "mencuci tangan",
@@ -921,7 +921,7 @@
     ],
     "ex": [
       "Roti yang baru dipanggang sedang didinginkan di samping jendela dapur.",
-      "Memilih roti gandum utuh alih-alih jenis olahan dapat meningkatkan asupan serat dan mendukung pola makan seimbang."
+      "Memilih roti gandum utuh alih-alih roti dari tepung rafinasi dapat meningkatkan asupan serat dan mendukung pola makan seimbang."
     ],
     "col": [
       "sebuah roti utuh",
@@ -959,7 +959,7 @@
     ],
     "ex": [
       "Kami berjalan begitu jauh sampai kaki kami mulai pegal.",
-      "Transportasi umum yang andal dapat membuat perjalanan kerja jauh lebih terjangkau bagi orang yang tinggal di luar pusat kota besar."
+      "Transportasi umum yang andal dapat membuat perjalanan pergi-pulang kerja jauh lebih terjangkau bagi orang yang tinggal di luar pusat kota besar."
     ],
     "col": [
       "sangat jauh",
@@ -1297,7 +1297,7 @@
   "dinner": {
     "src": "86a483bc6402",
     "senses": [
-      "makan malam; hidangan utama",
+      "makan malam; santapan utama",
       "jamuan makan malam"
     ],
     "ex": [
@@ -1510,7 +1510,7 @@
       "sudah bangun"
     ],
     "ex": [
-      "Anak itu mendongak ke atas melihat balon merah cerah itu.",
+      "Anak itu mendongak melihat balon merah cerah itu.",
       "Seiring naiknya biaya perumahan, banyak orang dewasa muda merasa semakin sulit untuk hidup mandiri."
     ],
     "col": [
@@ -1572,7 +1572,7 @@
       "Meksiko selatan",
       "pesisir Meksiko"
     ],
-    "tip": "Nama negara ini tidak diawali artikel the. Bentuk kata sifat dan sebutannya untuk warga negaranya adalah Mexican."
+    "tip": "Nama negara ini tidak diawali artikel the. Bentuk kata sifat dan sebutan untuk warga negaranya adalah Mexican."
   },
   "grey": {
     "src": "f34d346fab57",
@@ -1634,7 +1634,7 @@
     "src": "59ecbeac8a26",
     "senses": [
       "selatan",
-      "bagian selatan; menghadap ke selatan",
+      "di bagian selatan; menghadap ke selatan",
       "ke selatan; di selatan"
     ],
     "ex": [

@@ -289,7 +289,7 @@
     ],
     "ex": [
       "Dia memotong adonan biskuit menjadi bentuk bintang.",
-      "Pengalaman masa kanak-kanak dini dapat membentuk sikap terhadap belajar dan memengaruhi pencapaian pendidikan di masa depan."
+      "Pengalaman pada masa kanak-kanak awal dapat membentuk sikap terhadap belajar dan memengaruhi pencapaian pendidikan di masa depan."
     ],
     "col": [
       "berbentuk",
@@ -321,12 +321,12 @@
       "mengejutkan; tidak terduga"
     ],
     "ex": [
-      "Toko roti mungil itu menawarkan beragam roti segar yang mengejutkan.",
+      "Keragaman roti segar di toko roti mungil itu mengejutkan.",
       "Survei tersebut mengungkap penurunan kepemilikan mobil yang mengejutkan di kalangan dewasa muda yang tinggal di kota-kota besar."
     ],
     "col": [
       "hasil yang mengejutkan",
-      "jumlah yang sangat mengejutkan",
+      "jumlah yang mengejutkan",
       "tidak mengherankan"
     ],
     "tip": "surprising menjelaskan hal atau kejadian yang 'mengejutkan', sedangkan surprised menjelaskan perasaan orang yang 'terkejut'."
@@ -346,7 +346,7 @@
       "pegunungan tertutup salju",
       "musim dingin bersalju"
     ],
-    "tip": "snowy dapat menggambarkan cuaca yang sering turun salju maupun permukaan yang tertutup salju."
+    "tip": "snowy dapat menggambarkan cuaca saat turun salju, tempat yang sering bersalju, maupun permukaan yang tertutup salju."
   },
   "soda": {
     "src": "6d1f9d4eaadd",
@@ -356,7 +356,7 @@
     ],
     "ex": [
       "Aku menumpahkan minuman bersoda rasa jeruk ke seluruh lantai dapur.",
-      "Mengganti minuman bersoda bergula dengan air putih dapat membantu mengurangi asupan gula harian dan menjaga kesehatan gigi yang lebih baik."
+      "Mengganti minuman bersoda bergula dengan air putih dapat membantu mengurangi asupan gula harian dan mendukung kesehatan gigi yang lebih baik."
     ],
     "col": [
       "sekaleng minuman bersoda",
@@ -562,7 +562,7 @@
       "menstruasi; haid"
     ],
     "ex": [
-      "Kami tetap di dalam ruangan selama periode singkat hujan deras.",
+      "Kami tetap di dalam ruangan selama masa hujan deras yang singkat.",
       "Periode pengangguran yang berkepanjangan dapat memengaruhi keamanan finansial sekaligus kesehatan mental."
     ],
     "col": [
@@ -642,7 +642,7 @@
       "menjulang di atas",
       "menjulang jauh di atas"
     ],
-    "tip": "Sebagai kata kerja, tower sering diikuti preposisi over atau above untuk menyatakan sesuatu yang menjulang jauh lebih tinggi di sekitarnya."
+    "tip": "Sebagai kata kerja, tower sering diikuti preposisi over atau above untuk menyatakan sesuatu yang menjulang jauh lebih tinggi daripada hal-hal di sekitarnya."
   },
   "stupid": {
     "src": "155e698e7038",
@@ -669,7 +669,7 @@
     ],
     "ex": [
       "Pernahkah kamu melihat matahari terbit dari gunung?",
-      "Transportasi umum kini lebih penting dari kapan pun sebelumnya seiring kota-kota yang terus berkembang menghadapi kemacetan dan polusi udara."
+      "Transportasi umum kini lebih penting daripada sebelumnya seiring kota-kota yang terus berkembang menghadapi kemacetan dan polusi udara."
     ],
     "col": [
       "sejak saat itu",
@@ -836,7 +836,7 @@
     ],
     "ex": [
       "Pemandangan dari gunung itu benar-benar menakjubkan.",
-      "Penelitian medis terkini telah menghasilkan capaian yang luar biasa, memberi harapan baru bagi pasien dengan penyakit yang sebelumnya tidak dapat disembuhkan."
+      "Penelitian medis terkini telah memberikan hasil yang luar biasa, memberi harapan baru bagi pasien dengan penyakit yang sebelumnya tidak dapat diobati."
     ],
     "col": [
       "benar-benar menakjubkan",
@@ -940,7 +940,7 @@
       "Situs web sering menggunakan cookie untuk mengingat preferensi pengguna, tetapi sebagian juga melacak perilaku penelusuran."
     ],
     "col": [
-      "kue kering cokelat cip",
+      "kue kering dengan butiran cokelat",
       "stoples kue kering",
       "menerima cookie",
       "menghapus cookie"
@@ -968,7 +968,7 @@
   "left-hand": {
     "src": "a91ca91e7fb6",
     "senses": [
-      "sebelah kiri; sisi kiri"
+      "sebelah kiri; kiri"
     ],
     "ex": [
       "Simpan tiketmu di saku sebelah kiri jaketmu.",
@@ -1003,7 +1003,7 @@
   "total": {
     "src": "97f832ccb41f",
     "senses": [
-      "keseluruhan; total; sepenuhnya",
+      "total; keseluruhan; menyeluruh",
       "jumlah total; keseluruhan",
       "berjumlah; menjumlahkan"
     ],
@@ -1187,7 +1187,7 @@
       "akhir yang mengejutkan",
       "akhiran kata kerja"
     ],
-    "tip": "Gunakan ending untuk akhir sebuah cerita atau film, sedangkan frasa at the end berarti 'di bagian akhir' atau 'pada akhirnya'."
+    "tip": "Gunakan ending untuk bagian akhir sebuah cerita atau film. Frasa at the end berarti 'di bagian akhir', sedangkan in the end berarti 'pada akhirnya'."
   },
   "support": {
     "src": "d0cc0aa7d025",
@@ -1408,7 +1408,7 @@
       "memberikan; menambah"
     ],
     "ex": [
-      "Bolehkah kamu meminjamkan payungmu sampai besok?",
+      "Bisakah kamu meminjamkan payungmu kepadaku sampai besok?",
       "Bank lokal dapat meminjamkan uang kepada usaha kecil untuk berinvestasi dalam metode produksi yang lebih bersih."
     ],
     "col": [
@@ -1582,7 +1582,7 @@
       "menerima undangan",
       "mengakui bahwa"
     ],
-    "tip": "accept berarti bersedia menerima sesuatu, berbeda dengan receive yang hanya berarti sekadar menerima atau mendapatkan."
+    "tip": "accept berarti bersedia menerima sesuatu, sedangkan receive hanya berarti mendapatkan sesuatu, belum tentu menyetujuinya."
   },
   "abroad": {
     "src": "c92a57b1a944",
@@ -1633,7 +1633,7 @@
       "mengangkat piring",
       "mencabut hak seseorang"
     ],
-    "tip": "take away (dipisah) adalah frasa kerja, sedangkan takeaway (disambung) adalah kata benda untuk makanan bungkus atau restoran cepat saji."
+    "tip": "take away (dipisah) adalah frasa verba, sedangkan takeaway (disambung) adalah kata benda untuk makanan yang dibawa pulang atau restoran yang menjualnya."
   },
   "candy": {
     "src": "654987ab19d7",
@@ -1659,7 +1659,7 @@
       "sederhana; standar"
     ],
     "ex": [
-      "Kursus ini mengajarkan keterampilan memasak dasar untuk pemula.",
+      "Kursus ini mengajarkan keterampilan memasak dasar untuk orang yang benar-benar pemula.",
       "Pemerintah harus memastikan semua warga negara memiliki akses ke layanan kesehatan dasar tanpa memandang pendapatan mereka."
     ],
     "col": [
@@ -1708,7 +1708,7 @@
   "rubbish": {
     "src": "736f150da2c8",
     "senses": [
-      "sampah; barang bekas",
+      "sampah",
       "omong kosong"
     ],
     "ex": [

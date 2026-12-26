@@ -2,7 +2,7 @@
   "depressed": {
     "src": "8b1d032c7235",
     "senses": [
-      "depresi; tertekan; murung",
+      "tertekan; murung; mengalami depresi",
       "lesu (ekonomi); terpuruk"
     ],
     "ex": [
@@ -11,7 +11,7 @@
     ],
     "col": [
       "merasa tertekan",
-      "depresi berat",
+      "mengalami depresi berat",
       "wilayah yang ekonominya lesu"
     ],
     "tip": "depressed menggambarkan perasaan orang, sedangkan depressing menggambarkan hal yang membuat murung atau tertekan."
@@ -217,7 +217,7 @@
     ],
     "ex": [
       "Aku mengandalkan sepedaku untuk berangkat kerja.",
-      "Masyarakat yang sangat bergantung pada pariwisata dapat menghadapi kesulitan ekonomi ketika jumlah pengunjung menurun drastis."
+      "Masyarakat yang sangat bergantung pada pariwisata dapat menghadapi kesulitan ekonomi ketika jumlah pengunjung tiba-tiba menurun."
     ],
     "col": [
       "bergantung pada; mengandalkan",
@@ -415,7 +415,7 @@
       "titik merah",
       "tepat waktu",
       "garis putus-putus",
-      "dipenuhi secara tersebar"
+      "bertabur; dipenuhi (di berbagai tempat)"
     ],
     "tip": "Frasa on the dot berarti 'tepat waktu' dan biasa diletakkan setelah jam tertentu, misalnya at 7 o'clock on the dot."
   },
@@ -561,7 +561,7 @@
   "diving": {
     "src": "d41acdccbe89",
     "senses": [
-      "menyelam; selam",
+      "penyelaman; selam",
       "loncat indah"
     ],
     "ex": [
@@ -786,7 +786,7 @@
     "senses": [
       "mencentang; berdetak",
       "tanda centang; bunyi detak",
-      "kutu; caplak"
+      "caplak; kutu (pengisap darah)"
     ],
     "ex": [
       "Jam tua itu berdetak pelan di samping tempat tidurku.",
@@ -1159,12 +1159,12 @@
     ],
     "ex": [
       "Sikuku terbentur pintu dapur.",
-      "Penumpang terkadang menyikut jalan masuk ke kereta yang penuh sesak sehingga membuat transportasi umum tidak nyaman bagi orang lain."
+      "Penumpang terkadang menyikut orang lain agar bisa masuk ke kereta yang penuh sesak sehingga membuat transportasi umum tidak nyaman bagi penumpang lain."
     ],
     "col": [
       "menekuk siku",
       "meletakkan siku di atas",
-      "menyikut jalan menerobos"
+      "menerobos dengan menyikut"
     ],
     "tip": "Sebagai kata kerja, elbow sering dipakai dalam pola elbow one's way untuk menggambarkan tindakan menerobos keramaian dengan menyikut."
   },
@@ -1415,7 +1415,7 @@
       "tanda; pertanda (masalah)"
     ],
     "ex": [
-      "Sakit tenggorokan adalah gejala pertama dia sakit.",
+      "Sakit tenggorokan adalah gejala pertama penyakitnya.",
       "Tingginya pergantian staf dapat menjadi tanda manajemen yang buruk, bukan kekurangan pekerja terampil."
     ],
     "col": [
@@ -1503,7 +1503,7 @@
     ],
     "ex": [
       "Petinju itu mengenakan sarung tangannya sebelum berlatih.",
-      "Seorang petinju profesional membutuhkan latihan disiplin dan waktu pemulihan yang cukup untuk menjaga performa serta kesehatan jangka panjang."
+      "Seorang petinju profesional membutuhkan latihan yang disiplin dan waktu pemulihan yang cukup untuk menjaga performa serta kesehatan jangka panjang."
     ],
     "col": [
       "petinju profesional",
@@ -1516,7 +1516,7 @@
     "src": "fb5fc48fa81e",
     "senses": [
       "baterai; aki",
-      "serangkaian; sekumpulan"
+      "rangkaian (tes atau pertanyaan); kumpulan"
     ],
     "ex": [
       "Senter itu butuh baterai baru sebelum perjalanan kita.",
@@ -1538,7 +1538,7 @@
     ],
     "ex": [
       "Toko itu menjual barang buatan tangan dari desa-desa sekitar.",
-      "Mengangkut barang dengan kereta api daripada jalan raya dapat menurunkan emisi dan mengurangi kemacetan di wilayah perkotaan."
+      "Mengangkut barang dengan kereta api alih-alih melalui jalan raya dapat menurunkan emisi dan mengurangi kemacetan di wilayah perkotaan."
     ],
     "col": [
       "barang konsumsi",
@@ -1696,7 +1696,7 @@
       "komunitas; kalangan"
     ],
     "ex": [
-      "Warga setempat kami berkumpul setiap musim semi untuk membersihkan taman.",
+      "Warga di lingkungan kami berkumpul setiap musim semi untuk membersihkan taman.",
       "Perpustakaan umum memperkuat masyarakat setempat dengan menyediakan ruang belajar gratis dan kesempatan berinteraksi sosial."
     ],
     "col": [

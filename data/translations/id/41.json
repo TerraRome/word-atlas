@@ -6,7 +6,7 @@
       "keberatan"
     ],
     "ex": [
-      "Semua orang menyukai sup itu, dengan pengecualian kakakku.",
+      "Semua orang menyukai sup itu, kecuali saudara laki-lakiku.",
       "Meskipun transportasi umum umumnya terjangkau, masyarakat pedesaan sering menjadi pengecualian karena layanannya terbatas."
     ],
     "col": [
@@ -568,7 +568,7 @@
     "src": "808af35cbd2b",
     "senses": [
       "kelegaan; rasa lega",
-      "pereda; pengurangan rasa sakit",
+      "peredaan (rasa sakit); berkurangnya rasa sakit",
       "bantuan (bencana); bantuan sosial"
     ],
     "ex": [
@@ -852,7 +852,7 @@
     "col": [
       "meninggalkan jejak kaki",
       "jejak karbon",
-      "area yang ditempati kecil"
+      "luas area yang kecil"
     ],
     "tip": "carbon footprint merujuk pada dampak emisi karbon terhadap lingkungan, bukan jejak kaki secara harfiah."
   },
@@ -862,7 +862,7 @@
       "ternak; hewan ternak"
     ],
     "ex": [
-      "Petani itu memindahkan ternak ke ladang yang terlindung.",
+      "Petani itu memindahkan ternak ke padang rumput yang terlindung.",
       "Memelihara ternak membutuhkan sumber daya lahan dan air yang besar, yang dapat meningkatkan tekanan pada ekosistem di wilayah kering."
     ],
     "col": [
@@ -1016,7 +1016,7 @@
     ],
     "ex": [
       "Gordennya terbuka sebagian sehingga sinar matahari masuk.",
-      "Meskipun daur ulang dapat mengurangi sampah sebagian, perubahan dalam produksi dan konsumsi juga diperlukan."
+      "Meskipun daur ulang dapat mengurangi sebagian sampah, perubahan dalam produksi dan konsumsi juga diperlukan."
     ],
     "col": [
       "terbuka sebagian",
@@ -1192,7 +1192,7 @@
     ],
     "ex": [
       "Dugaanku, kucing itu yang menyenggol cangkirnya sampai jatuh.",
-      "Siswa memperoleh manfaat dari mata kuliah yang menghubungkan teori ilmiah dengan eksperimen praktis dan masalah dalam kehidupan sehari-hari."
+      "Mahasiswa memperoleh manfaat dari mata kuliah yang menghubungkan teori ilmiah dengan eksperimen praktis dan masalah dalam kehidupan sehari-hari."
     ],
     "col": [
       "secara teori",
@@ -1227,7 +1227,7 @@
     ],
     "ex": [
       "Penyesuaian diri kami terhadap cuaca yang lebih dingin memakan waktu beberapa minggu.",
-      "Adaptasi iklim menuntut pemerintah untuk meningkatkan pertahanan banjir dan mendukung masyarakat yang menghadapi cuaca ekstrem yang kian sering terjadi."
+      "Adaptasi iklim menuntut pemerintah untuk meningkatkan perlindungan terhadap banjir dan mendukung masyarakat yang menghadapi cuaca ekstrem yang kian sering terjadi."
     ],
     "col": [
       "adaptasi terhadap perubahan",
@@ -1266,7 +1266,7 @@
       "Lapisan tipis lilin dapat melindungi buah segar dan mengurangi hilangnya kelembapan selama pengangkutan."
     ],
     "col": [
-      "bahan lilin",
+      "lilin (bahan pembuat lilin)",
       "selapis lilin",
       "memoles lantai dengan lilin",
       "pasang surut"
@@ -1298,7 +1298,7 @@
       "pembaruan; revitalisasi"
     ],
     "ex": [
-      "Keanggotaan gym-ku sudah waktunya perpanjangan bulan depan.",
+      "Keanggotaan gym-ku harus diperpanjang bulan depan.",
       "Proyek pembaruan kota seharusnya memperbaiki ruang publik tanpa memaksa warga yang ada meninggalkan lingkungan tempat tinggal mereka."
     ],
     "col": [
@@ -1312,7 +1312,7 @@
   "illustration": {
     "src": "b4b0d5d06ece",
     "senses": [
-      "ilustrasi; gambar penjelasan",
+      "ilustrasi; gambar penjelas",
       "contoh; gambaran"
     ],
     "ex": [
@@ -1383,7 +1383,7 @@
     "src": "1ac53223b4fd",
     "senses": [
       "pusat; penghubung utama",
-      "poros roda; nap roda",
+      "nap roda; bagian tengah roda",
       "hub (jaringan komputer)"
     ],
     "ex": [
@@ -1589,7 +1589,7 @@
     "col": [
       "bernapas tersengal-sengal",
       "menarik napas karena terkejut",
-      "mengeluarkan tarikan napas terkejut"
+      "menarik napas tiba-tiba karena terkejut"
     ],
     "tip": "gasp menekankan tarikan napas yang tiba-tiba karena kaget atau kekurangan udara, sedangkan pant berarti terengah-engah secara terus-menerus."
   },
@@ -1675,7 +1675,7 @@
     ],
     "ex": [
       "Aku tersandung batu yang lepas di jalan setapak taman.",
-      "Mahasiswa mungkin berbicara terbata-bata saat mengucapkan kata-kata asing dalam presentasi, tetapi latihan rutin dapat meningkatkan rasa percaya diri mereka."
+      "Mahasiswa mungkin berbicara terbata-bata saat mengucapkan kata-kata yang belum mereka kenal dalam presentasi, tetapi latihan rutin dapat meningkatkan rasa percaya diri mereka."
     ],
     "col": [
       "tersandung batu",
@@ -1720,15 +1720,15 @@
   "ounce": {
     "src": "7a1c310c50c0",
     "senses": [
-      "ons (satuan berat Inggris, sekitar 28,35 gram)",
+      "ounce (satuan berat, sekitar 28,35 gram)",
       "sedikit; secuil"
     ],
     "ex": [
-      "Aku menambahkan satu ons mentega ke dalam wajan.",
+      "Aku menambahkan satu ounce mentega ke dalam wajan.",
       "Atlet sering membutuhkan segenap tekad untuk mempertahankan jadwal latihan yang berat sekaligus menjalani studi mereka."
     ],
     "col": [
-      "satu ons; sedikit",
+      "satu ounce; sedikit",
       "segenap tenaga",
       "tidak sedikit pun"
     ],

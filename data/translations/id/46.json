@@ -260,7 +260,7 @@
       "menyakiti hati (dengan sengaja); membuat kesal"
     ],
     "ex": [
-      "Dia menyembunyikan mainan kesayangan adiknya karena kedengkian.",
+      "Dia menyembunyikan mainan kesayangan adiknya karena dengki.",
       "Meskipun dananya terbatas, pusat komunitas itu terus memberikan dukungan berharga bagi keluarga setempat."
     ],
     "col": [
@@ -293,7 +293,7 @@
     ],
     "ex": [
       "Setiap pemilih memasukkan surat suara yang terlipat ke dalam kotak tersegel.",
-      "Informasi yang jelas mengenai kebijakan publik memungkinkan setiap pemilih membuat pilihan yang lebih tepat saat pemilu."
+      "Informasi yang jelas mengenai kebijakan publik memungkinkan setiap pemilih menentukan pilihan dengan pemahaman yang lebih baik saat pemilu."
     ],
     "col": [
       "pemilih terdaftar",
@@ -345,7 +345,7 @@
       "pedesaan"
     ],
     "ex": [
-      "Kakek dan nenekku tinggal di sebuah desa di daerah pedesaan yang tenang.",
+      "Kakek dan nenekku tinggal di sebuah desa yang tenang di daerah pedesaan.",
       "Akses internet yang andal dapat meningkatkan peluang pendidikan bagi anak-anak yang tinggal di daerah pedesaan terpencil."
     ],
     "col": [
@@ -396,7 +396,7 @@
     ],
     "ex": [
       "Giling tipis adonan pastri sebelum menutupi isian apel.",
-      "Kursus kuliner mengajarkan siswa membuat adonan pastri sambil mengembangkan keterampilan praktis untuk berkarier di bidang perhotelan."
+      "Kursus kuliner mengajari siswa membuat adonan pastri sambil mengembangkan keterampilan praktis untuk berkarier di bidang perhotelan."
     ],
     "col": [
       "pastri lapis",
@@ -413,7 +413,7 @@
     ],
     "ex": [
       "Pekerjaan jangka pendek ini akan menutup pengeluaranku selama musim panas.",
-      "Solusi jangka pendek mungkin dapat mengurangi tekanan sesaat, tetapi gagal mengatasi akar penyebab pengangguran."
+      "Solusi jangka pendek mungkin dapat mengurangi tekanan yang mendesak, tetapi gagal mengatasi akar penyebab pengangguran."
     ],
     "col": [
       "solusi jangka pendek",
@@ -543,7 +543,7 @@
       "komet yang melintas",
       "mengamati komet"
     ],
-    "tip": "comet berarti 'komet' (benda es yang mengorbit matahari), berbeda dengan meteor yang merupakan 'meteor' atau bintang jatuh di atmosfer."
+    "tip": "comet adalah benda es yang mengorbit matahari, sedangkan meteor adalah kilatan cahaya di atmosfer yang sering disebut 'bintang jatuh'."
   },
   "sacred": {
     "src": "362f3b9a3583",
@@ -753,7 +753,7 @@
       "membangkitkan (energi); menghasilkan listrik"
     ],
     "ex": [
-      "Penjualan kue kami akhir pekan lalu menghasilkan cukup uang untuk membeli buku baru.",
+      "Bazar kue akhir pekan kami menghasilkan cukup uang untuk membeli buku baru.",
       "Investasi pada energi terbarukan dapat menciptakan lapangan kerja sekaligus mengurangi ketergantungan pada bahan bakar fosil impor."
     ],
     "col": [
@@ -840,7 +840,7 @@
     ],
     "ex": [
       "Anak-anak melambaikan tangan saat komidi putar membawa mereka berputar.",
-      "Informasi yang jelas di dekat setiap ban berjalan bagasi dapat membantu penumpang yang baru tiba menavigasi bandara asing dengan lebih efisien."
+      "Informasi yang jelas di dekat setiap ban berjalan bagasi dapat membantu penumpang yang baru tiba menemukan arah dengan lebih efisien di bandara yang belum mereka kenal."
     ],
     "col": [
       "naik komidi putar",
@@ -1299,7 +1299,7 @@
     ],
     "ex": [
       "Suaranya bergetar penuh emosi saat melihat saudara laki-lakinya.",
-      "Mengajarkan anak-anak untuk mengenali dan mengelola emosi dapat memperbaiki hubungan mereka serta mendukung kesehatan mental jangka panjang."
+      "Mengajari anak-anak untuk mengenali dan mengelola emosi dapat memperbaiki hubungan mereka serta mendukung kesehatan mental jangka panjang."
     ],
     "col": [
       "mengungkapkan emosi",
@@ -1346,8 +1346,8 @@
   "grin": {
     "src": "49f517d1cd63",
     "senses": [
-      "menyeringai; tersenyum lebar",
-      "seringai; senyum lebar"
+      "tersenyum lebar; menyeringai",
+      "senyum lebar; seringai"
     ],
     "ex": [
       "Dia tersenyum lebar saat anak anjingnya membawa kembali bola itu.",
@@ -1398,16 +1398,16 @@
   "resume": {
     "src": "641cc1125e87",
     "senses": [
-      "melanjutkan kembali; memulai lagi"
+      "melanjutkan; memulai lagi"
     ],
     "ex": [
-      "Kita akan melanjutkan jalan kaki lagi setelah hujan berhenti.",
-      "Sekolah dapat melanjutkan kembali kegiatan belajar normal setelah bangunan yang rusak diperbaiki dan pemeriksaan keselamatan yang penting selesai dilakukan."
+      "Kita akan melanjutkan jalan kaki setelah hujan berhenti.",
+      "Sekolah dapat melanjutkan kegiatan belajar normal setelah bangunan yang rusak diperbaiki dan pemeriksaan keselamatan yang penting selesai dilakukan."
     ],
     "col": [
-      "melanjutkan kembali pekerjaan",
-      "melanjutkan kembali pembicaraan",
-      "melanjutkan kembali layanan normal"
+      "melanjutkan pekerjaan",
+      "melanjutkan pembicaraan",
+      "melanjutkan layanan normal"
     ],
     "tip": "Sebagai kata kerja, resume diikuti kata benda atau kata kerja bentuk -ing; jangan tertukar dengan kata benda résumé yang berarti 'daftar riwayat hidup'."
   },
@@ -1557,7 +1557,7 @@
     ],
     "ex": [
       "Aku membuka buku resep itu pada halaman acak.",
-      "Para peneliti memilih sampel acak dari berbagai rumah tangga untuk menilai sikap masyarakat terhadap energi terbarukan."
+      "Para peneliti memilih sampel acak rumah tangga untuk menilai sikap masyarakat terhadap energi terbarukan."
     ],
     "col": [
       "sampel acak",
@@ -1577,7 +1577,7 @@
       "Banyak masyarakat mengasinkan sayuran musiman untuk memperpanjang masa simpannya dan mengurangi limbah makanan rumah tangga."
     ],
     "col": [
-      "sayuran acar",
+      "acar sayuran",
       "setoples acar",
       "dalam kesulitan"
     ],
@@ -1687,7 +1687,7 @@
   "statistical": {
     "src": "b08e5b2aaa86",
     "senses": [
-      "statistik; statistis"
+      "statistis; berkaitan dengan statistik"
     ],
     "ex": [
       "Dia memakai perangkat lunak statistik untuk membandingkan hasil survei.",

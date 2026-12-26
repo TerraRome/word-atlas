@@ -18,7 +18,7 @@
     "src": "8ecd8530388a",
     "senses": [
       "sakit; tidak enak badan",
-      "buruk; tidak ramah"
+      "dengan buruk; secara tidak ramah"
     ],
     "ex": [
       "Aku merasa tidak enak badan setelah perjalanan bus yang panjang itu.",
@@ -57,7 +57,7 @@
     ],
     "ex": [
       "Kami berjalan-jalan di sekitar pelabuhan di Bristol kemarin.",
-      "Bristol memberikan contoh menarik tentang bagaimana kawasan tepi laut bersejarah dapat diadaptasi untuk kehidupan perkotaan modern."
+      "Bristol memberikan contoh menarik tentang bagaimana kawasan tepi air bersejarah dapat diadaptasi untuk kehidupan perkotaan modern."
     ],
     "col": [
       "Pelabuhan Bristol",
@@ -126,7 +126,7 @@
     ],
     "ex": [
       "Dia mengeluarkan sisir dari tasnya lalu merapikan rambutnya.",
-      "Para sukarelawan menyisir pantai untuk mencari sampah plastik sebelum musim wisata panas dimulai."
+      "Para sukarelawan menyisir pantai untuk mencari sampah plastik sebelum musim wisata pada musim panas dimulai."
     ],
     "col": [
       "menyisir rambut",
@@ -166,7 +166,7 @@
       "lingkungan yang bising",
       "kerumunan yang gaduh"
     ],
-    "tip": "noisy adalah kata sifat ('berisik'), sedangkan kata bendanya adalah noise ('kebisingan'). Jangan tertukar dengan nosy ('usil')."
+    "tip": "noisy adalah kata sifat ('berisik'), sedangkan kata bendanya adalah noise ('kebisingan'). Jangan tertukar dengan nosy ('suka ingin tahu urusan orang')."
   },
   "bench": {
     "src": "a42be729b386",
@@ -176,7 +176,7 @@
       "mencadangkan (pemain)"
     ],
     "ex": [
-      "Kami duduk bersama di bangku panjang taman sambil melihat bebek-bebek.",
+      "Kami duduk bersama di bangku taman sambil melihat bebek-bebek.",
       "Memasang bangku panjang di sepanjang jalur pejalan kaki dapat membuat pusat kota lebih mudah diakses oleh warga lanjut usia dan penyandang keterbatasan mobilitas."
     ],
     "col": [
@@ -412,7 +412,7 @@
     ],
     "ex": [
       "Aku membuatkan roti lapis untuk diriku sendiri sebelum berjalan-jalan.",
-      "Dengan menjadi sukarelawan di kebun komunitas, saya melatih diri sendiri berbagai keterampilan praktis yang jarang diberikan pendidikan formal."
+      "Dengan menjadi sukarelawan di kebun komunitas, saya belajar sendiri berbagai keterampilan praktis yang jarang diberikan pendidikan formal."
     ],
     "col": [
       "sendirian; secara mandiri",
@@ -766,7 +766,7 @@
       "sangat; amat"
     ],
     "ex": [
-      "Aku tidur dengan buruk karena kamarnya terlalu panas.",
+      "Tidurku buruk karena kamarnya terlalu panas.",
       "Jalan yang tidak terawat dapat berdampak parah bagi masyarakat pedesaan dengan membatasi akses ke sekolah, rumah sakit, dan pasar."
     ],
     "col": [
@@ -1149,7 +1149,7 @@
       "kemampuan berbicara; ujaran"
     ],
     "ex": [
-      "Leila berlatih pidatonya di depan cermin.",
+      "Leila berlatih membawakan pidatonya di depan cermin.",
       "Dalam pidatonya, peneliti itu menjelaskan bagaimana akses ke ruang hijau dapat meningkatkan kesehatan mental anak-anak."
     ],
     "col": [
@@ -1337,7 +1337,7 @@
     ],
     "ex": [
       "Dia mengaduk supnya dengan sendok kayu.",
-      "Mengajarkan anak-anak menggunakan sendok secara mandiri dapat membantu mengembangkan koordinasi dan rasa percaya diri mereka."
+      "Mengajari anak-anak menggunakan sendok secara mandiri dapat membantu mengembangkan koordinasi dan rasa percaya diri mereka."
     ],
     "col": [
       "sendok kayu",
@@ -1369,8 +1369,8 @@
       "kode pos Amerika Serikat"
     ],
     "ex": [
-      "Tolong cantumkan kode pos Amerika Serikat saat kamu mengisi alamat.",
-      "Para peneliti mengelompokkan rumah tangga berdasarkan kode pos Amerika Serikat untuk meneliti perbedaan geografis dalam akses layanan kesehatan."
+      "Tolong cantumkan kode posmu saat mengisi alamat.",
+      "Para peneliti mengelompokkan rumah tangga berdasarkan kode pos untuk meneliti perbedaan geografis dalam akses layanan kesehatan."
     ],
     "col": [
       "memasukkan kode pos",
@@ -1388,7 +1388,7 @@
     ],
     "ex": [
       "Penulis itu menjawab pertanyaan tentang novel petualangan barunya.",
-      "Seorang penulis dapat menantang pandangan sosial dengan menyajikan masalah yang sudah dikenal melalui pengalaman tokoh yang tidak biasa."
+      "Seorang penulis dapat menantang pandangan sosial dengan menyajikan masalah yang sudah dikenal melalui pengalaman tokoh yang masih asing."
     ],
     "col": [
       "penulis sebuah novel",
@@ -1436,7 +1436,7 @@
     "src": "e164144bbfeb",
     "senses": [
       "berwarna-warni; penuh warna",
-      "menarik dan hidup; beragam"
+      "menarik dan hidup"
     ],
     "ex": [
       "Balon-balon berwarna-warni melayang di atas meja pada pesta itu.",
@@ -1476,7 +1476,7 @@
     ],
     "ex": [
       "Lempar bolanya ke aku sebelum anjing itu menangkapnya.",
-      "Sekolah dapat mengajarkan anak-anak cara melempar dan menangkap dengan aman melalui permainan yang melatih koordinasi dan kerja sama tim."
+      "Sekolah dapat mengajari anak-anak cara melempar dan menangkap dengan aman melalui permainan yang melatih koordinasi dan kerja sama tim."
     ],
     "col": [
       "melempar bola",
@@ -1512,7 +1512,7 @@
     ],
     "ex": [
       "Bisakah kamu menjelaskan cara kerja mesin kopi ini?",
-      "Perbedaan akses layanan kesehatan mungkin sebagian menjelaskan penyebab angka harapan hidup sangat bervariasi antarwilayah."
+      "Perbedaan akses layanan kesehatan mungkin dapat menjelaskan sebagian penyebab angka harapan hidup sangat bervariasi antarwilayah."
     ],
     "col": [
       "menjelaskan sesuatu kepada seseorang",
@@ -1520,7 +1520,7 @@
       "menjelaskan secara rinci",
       "menjelaskan perbedaannya"
     ],
-    "tip": "Gunakan pola explain something to someone, bukan explain someone."
+    "tip": "Gunakan pola explain something to someone, bukan explain someone something; misalnya, explain the problem to me, bukan explain me the problem."
   },
   "possibly": {
     "src": "9d7cf8b13cb8",
@@ -1588,7 +1588,7 @@
       "Bepergian ke luar negeri dapat memperluas wawasan pelajar dengan memperkenalkan mereka pada beragam adat dan gaya hidup."
     ],
     "col": [
-      "pergi bepergian",
+      "bepergian",
       "bepergian ke luar negeri",
       "biaya perjalanan",
       "pameran keliling"

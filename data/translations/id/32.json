@@ -21,7 +21,7 @@
     "src": "5c96df6e29a4",
     "senses": [
       "karakter; sifat; ciri khas",
-      "tokoh; pemeran",
+      "tokoh; karakter (dalam cerita)",
       "aksara; huruf"
     ],
     "ex": [
@@ -58,7 +58,7 @@
     "src": "2a753126cc2d",
     "senses": [
       "tidak satu pun (dari dua)",
-      "tidak keduanya",
+      "tidak satu pun dari keduanya",
       "juga tidak"
     ],
     "ex": [
@@ -187,7 +187,7 @@
     ],
     "ex": [
       "Ahli kimia itu menuangkan cairan ke dalam tabung kaca dengan hati-hati.",
-      "Para ahli kimia sedang mengembangkan bahan yang lebih aman untuk mengurangi dampak lingkungan dari produksi industri."
+      "Para ahli kimia sedang mengembangkan bahan lebih aman yang dapat mengurangi dampak lingkungan dari produksi industri."
     ],
     "col": [
       "ahli kimia analitik",
@@ -222,7 +222,7 @@
       "Para peneliti takjub melihat betapa cepatnya anak-anak mempelajari kosakata baru melalui permainan interaktif."
     ],
     "col": [
-      "terkejut pada",
+      "takjub akan",
       "terkejut oleh",
       "terkejut mendapati"
     ],
@@ -259,7 +259,7 @@
     "col": [
       "badai petir hebat",
       "peringatan badai petir",
-      "badai petir lokal"
+      "badai petir di beberapa tempat"
     ],
     "tip": "thunder berarti 'guntur', lightning berarti 'petir', sedangkan thunderstorm berarti 'badai petir'."
   },
@@ -310,7 +310,7 @@
     "col": [
       "pegawai administrasi kantor",
       "pegawai bank",
-      "petugas resepsionis",
+      "resepsionis hotel",
       "panitera pengadilan"
     ],
     "tip": "Dalam bahasa Inggris UK, clerk dilafalkan dengan bunyi vokal /ɑː/; dalam bahasa Inggris US, kata ini juga sering berarti 'pramuniaga'."
@@ -655,7 +655,7 @@
     ],
     "ex": [
       "Aku masih berutang uang tiket kepada kakak perempuanku.",
-      "Banyak siswa berprestasi memperoleh kemajuan mereka berkat latihan yang konsisten, bukan semata bakat alami yang luar biasa."
+      "Banyak siswa berprestasi memperoleh kemajuan mereka berkat latihan yang konsisten, bukan berkat bakat alami yang luar biasa."
     ],
     "col": [
       "berutang uang kepada seseorang",
@@ -1007,7 +1007,7 @@
       "adat setempat",
       "adat kuno",
       "perabotan buatan khusus",
-      "langganan tetap"
+      "kunjungan rutin pelanggan"
     ],
     "tip": "custom berarti 'adat' atau 'kebiasaan', sedangkan customs (dengan -s) juga bisa berarti 'bea cukai'."
   },
@@ -1031,7 +1031,7 @@
     "src": "9abededdb555",
     "senses": [
       "siang hari",
-      "pada siang hari; waktu siang"
+      "siang hari (sebagai penjelas kata benda)"
     ],
     "ex": [
       "Kucing itu biasanya tidur di dalam rumah pada siang hari.",
@@ -1042,7 +1042,7 @@
       "suhu siang hari",
       "siaran televisi siang hari"
     ],
-    "tip": "Sering dipakai dalam frasa in the daytime atau during the daytime; jika diletakkan di depan kata benda, jangan pakai the."
+    "tip": "Sering dipakai dalam frasa in the daytime atau during the daytime. Kata ini juga bisa diletakkan langsung di depan kata benda, misalnya daytime temperatures."
   },
   "wherever": {
     "src": "4c1ca83fedd0",
@@ -1403,12 +1403,12 @@
     ],
     "ex": [
       "Tetangga kami yang murah hati membagikan sayuran segarnya kepada kami.",
-      "Sumbangan yang dermawan dari pelaku usaha lokal dapat membantu pusat komunitas menyediakan kegiatan terjangkau bagi anak-anak dan warga lanjut usia."
+      "Sumbangan yang besar dari pelaku usaha lokal dapat membantu pusat komunitas menyediakan kegiatan terjangkau bagi anak-anak dan warga lanjut usia."
     ],
     "col": [
-      "sumbangan yang dermawan",
+      "sumbangan yang besar",
       "porsi yang banyak",
-      "murah hati dengan waktu"
+      "murah hati dalam meluangkan waktu"
     ],
     "tip": "Gunakan pola be generous with something untuk menyatakan sikap murah hati dalam hal tertentu, seperti waktu atau uang."
   },
@@ -1439,7 +1439,7 @@
     ],
     "ex": [
       "Seekor rubah menyelinap melewati kebun sebelum matahari terbit.",
-      "Rubah merah dapat beradaptasi dengan lingkungan perkotaan di mana makanan mudah tersedia dari aktivitas manusia."
+      "Rubah merah dapat beradaptasi dengan lingkungan perkotaan yang menyediakan banyak makanan dari aktivitas manusia."
     ],
     "col": [
       "rubah merah",

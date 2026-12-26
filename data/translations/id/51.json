@@ -377,7 +377,7 @@
       "memasuki masa resesi",
       "penyusutan gusi"
     ],
-    "tip": "Umumnya merujuk pada perlambatan ekonomi secara menyeluruh, bukan sekadar penurunan harga barang."
+    "tip": "Umumnya merujuk pada kemerosotan kegiatan ekonomi secara menyeluruh, bukan sekadar penurunan harga barang."
   },
   "pest": {
     "src": "76b38d295bd8",
@@ -446,7 +446,7 @@
       "menentukan hasil",
       "bertekad untuk"
     ],
-    "tip": "determine whether berarti 'memastikan apakah' dan diikuti oleh klausa; bentuk pasif be determined to berarti 'bertekad untuk'."
+    "tip": "determine whether berarti 'memastikan apakah' dan diikuti oleh klausa. Dalam be determined to yang berarti 'bertekad untuk', determined adalah kata sifat, bukan bentuk pasif."
   },
   "outcome": {
     "src": "18ea217b9f85",
@@ -489,7 +489,7 @@
       "perangkat kecil; gawai"
     ],
     "ex": [
-      "Perangkat kecil yang praktis ini bisa membuang biji apel dalam hitungan detik.",
+      "Perangkat kecil yang praktis ini bisa membuang bagian tengah apel dalam hitungan detik.",
       "Meskipun gawai elektronik baru dapat menawarkan kemudahan, penggantian yang terlalu sering turut menambah jumlah limbah elektronik."
     ],
     "col": [
@@ -545,7 +545,7 @@
     ],
     "col": [
       "tertawa terbahak-bahak",
-      "tepuk tangan yang gemuruh",
+      "gemuruh tepuk tangan",
       "deru mesin"
     ],
     "tip": "roar tidak hanya dipakai untuk auman singa, tetapi juga deru mesin atau sorakan kerumunan yang keras."
@@ -570,7 +570,7 @@
   "comparative": {
     "src": "819111028dc6",
     "senses": [
-      "komparatif; perbandingan",
+      "komparatif; bersifat membandingkan",
       "relatif",
       "bentuk komparatif"
     ],
@@ -598,7 +598,7 @@
       "Menanam pohon asli dapat membantu memulihkan ekosistem yang rusak dan menyediakan habitat penting bagi satwa liar setempat."
     ],
     "col": [
-      "memulihkan kepercayaan diri",
+      "memulihkan kepercayaan",
       "memulihkan aliran listrik",
       "memugar bangunan bersejarah",
       "mengembalikan sesuatu kepada pemiliknya"
@@ -609,7 +609,7 @@
     "src": "945bd67e6d8a",
     "senses": [
       "yang terakhir (dari dua hal)",
-      "akhir; paruh akhir"
+      "akhir; menjelang akhir"
     ],
     "ex": [
       "Kami mencoba berenang dan bersepeda, tetapi lebih menyukai yang terakhir.",
@@ -955,7 +955,7 @@
       "menstimulasi; merangsang (fisiologis)"
     ],
     "ex": [
-      "Teka-teki warna-warni ini selalu merangsang rasa ingin tahu anak perempuanku setiap pagi.",
+      "Teka-teki warna-warni ini merangsang rasa ingin tahu anak perempuanku setiap pagi.",
       "Biaya pinjaman yang lebih rendah dapat mendorong pertumbuhan ekonomi dengan memacu pelaku usaha berinvestasi pada peralatan baru."
     ],
     "col": [
@@ -973,7 +973,7 @@
       "kolektif; bersama"
     ],
     "ex": [
-      "Kakak perempuanku mengurus perjalanan bisnis korporasi di sebuah perusahaan kecil.",
+      "Kakak perempuanku mengurus perjalanan dinas untuk sebuah perusahaan kecil.",
       "Transparansi perusahaan yang lebih besar memungkinkan konsumen menilai apakah pelaku usaha benar-benar memenuhi komitmen lingkungan dan sosialnya."
     ],
     "col": [
@@ -1144,7 +1144,7 @@
   "automobile": {
     "src": "0ae35e7c3b04",
     "senses": [
-      "mobil; kendaraan bermotor"
+      "mobil"
     ],
     "ex": [
       "Kakekku menyimpan sebuah mobil antik di garasinya.",
@@ -1337,10 +1337,10 @@
     ],
     "ex": [
       "Kami merasa sesak napas karena ketinggian tempat itu.",
-      "Pada ketinggian yang lebih tinggi, kadar oksigen yang lebih rendah dapat memengaruhi performa fisik dan memerlukan masa penyesuaian."
+      "Di tempat yang lebih tinggi, kadar oksigen yang berkurang dapat memengaruhi performa fisik dan memerlukan masa penyesuaian."
     ],
     "col": [
-      "di ketinggian tinggi",
+      "di tempat yang sangat tinggi",
       "menambah ketinggian",
       "ketinggian jelajah"
     ],
@@ -1368,7 +1368,7 @@
   "feminine": {
     "src": "1ed484d9a151",
     "senses": [
-      "feminin; kewanitaan",
+      "feminin; bersifat kewanitaan",
       "feminin (tata bahasa)"
     ],
     "ex": [
@@ -1426,7 +1426,7 @@
     ],
     "ex": [
       "Tarik tuas ini untuk menaikkan kursi sedikit.",
-      "Kebijakan pajak dapat menjadi alat pendorong yang kuat untuk mendorong pelaku usaha berinvestasi pada teknologi yang lebih bersih."
+      "Kebijakan pajak dapat menjadi alat pendorong yang kuat agar pelaku usaha berinvestasi pada teknologi yang lebih bersih."
     ],
     "col": [
       "menarik tuas",
@@ -1443,7 +1443,7 @@
       "kerak; lapisan keras"
     ],
     "ex": [
-      "Roti segar ini punya kulit roti yang sangat renyah.",
+      "Roti segar ini punya kulit yang renyah sekali.",
       "Pergerakan di dalam kerak bumi dapat menyebabkan gempa bumi yang merusak bangunan dan jaringan transportasi secara parah."
     ],
     "col": [
@@ -1675,7 +1675,7 @@
     ],
     "ex": [
       "Perpustakaan mengenakan denda kecil untuk buku-bukuku yang terlambat dikembalikan.",
-      "Pemerintah dapat mengenakan pajak lebih tinggi pada minuman bergula untuk mendorong pilihan yang lebih sehat dan menekan biaya kesehatan masyarakat."
+      "Pemerintah dapat mengenakan pajak lebih tinggi pada minuman bergula untuk mendorong pilihan yang lebih sehat dan menekan biaya layanan kesehatan publik."
     ],
     "col": [
       "memberlakukan pembatasan pada",

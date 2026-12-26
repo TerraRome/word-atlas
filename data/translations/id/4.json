@@ -6,7 +6,7 @@
       "lebih awal; sebelum waktunya"
     ],
     "ex": [
-      "Kami naik kereta awal dan tiba sebelum sarapan.",
+      "Kami naik kereta yang berangkat lebih awal dan tiba sebelum sarapan.",
       "Investasi sejak dini pada pendidikan masa kanak-kanak dapat mengurangi ketimpangan dan meningkatkan prospek kerja di kemudian hari."
     ],
     "col": [
@@ -32,7 +32,7 @@
       "hal-hal ini",
       "dalam keadaan seperti ini"
     ],
-    "tip": "these adalah bentuk jamak dari this dan selalu diikuti kata benda jamak, misalnya these books, bukan these book."
+    "tip": "these adalah bentuk jamak dari this. Sebelum kata benda, kata bendanya harus jamak: these books, bukan these book. these juga bisa berdiri sendiri, misalnya These are mine."
   },
   "favourite": {
     "src": "15a1c4ecf738",
@@ -170,7 +170,7 @@
       "hidangan bergizi seimbang",
       "menyiapkan hidangan",
       "melewatkan waktu makan",
-      "makan utama"
+      "waktu makan utama"
     ],
     "tip": "meal dapat dihitung dan merujuk pada satu waktu makan atau hidangannya, sedangkan food merujuk pada makanan secara umum dan biasanya tidak dapat dihitung."
   },
@@ -200,10 +200,10 @@
     ],
     "ex": [
       "Aku tidak pernah keluar rumah tanpa botol minumku.",
-      "Transportasi umum tidak pernah dapat sepenuhnya menggantikan berjalan kaki dan bersepeda sebagai bentuk olahraga harian yang mudah diakses."
+      "Transportasi umum tidak akan pernah dapat sepenuhnya menggantikan berjalan kaki dan bersepeda sebagai bentuk olahraga harian yang mudah diakses."
     ],
     "col": [
-      "tidak akan lagi",
+      "tidak akan pernah lagi",
       "hampir tidak pernah",
       "belum pernah sebelumnya"
     ],
@@ -293,8 +293,8 @@
     "col": [
       "hal yang tepat untuk dilakukan",
       "barang pribadi",
-      "hal pertama di pagi hari",
-      "satu hal pada satu waktu"
+      "pagi-pagi sekali",
+      "satu per satu"
     ],
     "tip": "thing maknanya sangat umum. Dalam tulisan formal IELTS, sebisa mungkin ganti dengan kata benda yang lebih spesifik."
   },
@@ -349,7 +349,7 @@
       "apa pun juga",
       "sama sekali bukan"
     ],
-    "tip": "Dalam kalimat tanya dan negatif, anything berarti 'sesuatu' atau 'apa saja'; dalam kalimat positif, berarti 'apa pun'."
+    "tip": "Dalam kalimat tanya, anything biasanya berarti 'sesuatu' atau 'apa saja'. Dalam kalimat negatif dan positif, artinya 'apa pun', misalnya I don't want anything."
   },
   "player": {
     "src": "71dc51a8cf69",
@@ -555,12 +555,12 @@
     ],
     "ex": [
       "Kita punya cukup beras untuk memberi makan semua orang malam ini.",
-      "Banyak sekolah pedesaan kekurangan sumber daya yang cukup untuk menyediakan beragam mata pelajaran bagi siswa."
+      "Banyak sekolah pedesaan tidak memiliki sumber daya yang cukup untuk menyediakan beragam mata pelajaran bagi siswa."
     ],
     "col": [
       "waktu yang cukup",
       "cukup baik",
-      "cukup untuk dimakan"
+      "makanan yang cukup"
     ],
     "tip": "Letakkan enough sebelum kata benda (enough time), tetapi setelah kata sifat atau kata keterangan (good enough)."
   },
@@ -586,7 +586,7 @@
   "few": {
     "src": "e19d5b13b0c2",
     "senses": [
-      "sedikit; beberapa",
+      "sedikit; tidak banyak",
       "sedikit orang atau hal; sebagian kecil"
     ],
     "ex": [
@@ -696,7 +696,7 @@
     "senses": [
       "piring",
       "pelat; lempeng",
-      "melapisi (logam); menyepuh"
+      "melapisi (dengan logam); menyepuh"
     ],
     "ex": [
       "Dia meletakkan panekuk hangat di piringku.",
@@ -839,7 +839,7 @@
       "sup"
     ],
     "ex": [
-      "Dia menghangatkan tangannya di sekeliling semangkuk sup.",
+      "Dia menghangatkan tangannya dengan memegang semangkuk sup.",
       "Dapur komunitas dapat menyediakan sup sayuran yang terjangkau untuk membantu warga memperoleh makanan bergizi pada masa sulit secara ekonomi."
     ],
     "col": [
@@ -911,11 +911,11 @@
       "melatih; berlatih"
     ],
     "ex": [
-      "Kami sempat naik kereta api terakhir pulang setelah makan malam.",
+      "Kami naik kereta api terakhir untuk pulang setelah makan malam.",
       "Pemerintah sebaiknya melatih lebih banyak tenaga kesehatan untuk memenuhi kebutuhan penduduk yang menua."
     ],
     "col": [
-      "mengejar kereta api",
+      "naik kereta api",
       "stasiun kereta api",
       "melatih staf",
       "berlatih untuk maraton"
@@ -952,7 +952,7 @@
       "Jika kota berinvestasi pada jalur sepeda yang aman, lebih banyak warga mungkin memilih bersepeda untuk perjalanan sehari-hari."
     ],
     "col": [
-      "meskipun; walaupun",
+      "bahkan jika; sekalipun",
       "hanya jika",
       "seolah-olah",
       "jika perlu"
@@ -1036,7 +1036,7 @@
     "src": "93c5784f5fd5",
     "senses": [
       "mengetahui; tahu",
-      "mengenal; akrab dengan"
+      "mengenal"
     ],
     "ex": [
       "Kamu tahu cara memperbaiki sepeda ini?",
@@ -1060,7 +1060,7 @@
       "Anak-anak yang rutin menghabiskan waktu bersama sepupu mereka dapat membangun ikatan keluarga yang kuat di luar keluarga inti."
     ],
     "col": [
-      "sepupu kandung",
+      "sepupu sekali",
       "sepupu jauh",
       "sepupu yang lebih muda"
     ],
@@ -1102,7 +1102,7 @@
     "src": "cec881e04af7",
     "senses": [
       "tinggal; hidup",
-      "langsung; siaran langsung",
+      "langsung (siaran atau pertunjukan)",
       "hidup (bernyawa)"
     ],
     "ex": [
@@ -1188,7 +1188,7 @@
     "src": "2f79a672a93e",
     "senses": [
       "tas; kantong",
-      "memasukkan ke kantong; mengantongi"
+      "memasukkan ke dalam tas atau kantong"
     ],
     "ex": [
       "Dia memasukkan apel-apel itu ke dalam tas pakai ulang.",
@@ -1240,7 +1240,7 @@
     "senses": [
       "tempat; lokasi",
       "menempatkan; meletakkan",
-      "tempat duduk; kuota"
+      "kursi; tempat (bagi peserta)"
     ],
     "ex": [
       "Sudut yang teduh ini tempat yang pas sekali untuk piknik.",
@@ -1250,7 +1250,7 @@
       "tempat umum",
       "membuat pesanan",
       "berlangsung; terjadi",
-      "kuota di universitas"
+      "kursi di universitas"
     ],
     "tip": "Frasa take place berarti 'berlangsung' atau 'terjadi' dan tidak dipakai dalam bentuk pasif (bukan is taken place)."
   },
@@ -1347,16 +1347,16 @@
     "src": "a8410486cc6a",
     "senses": [
       "menangkap",
-      "mengejar (kendaraan); menaiki",
+      "sempat naik (kendaraan); tidak ketinggalan",
       "tertular; terkena (penyakit)"
     ],
     "ex": [
       "Bisakah kamu menangkap bola itu hanya dengan satu tangan?",
-      "Layanan bus yang lebih sering akan membantu para komuter mengejar kereta lanjutan tanpa bergantung pada mobil pribadi."
+      "Layanan bus yang lebih sering akan membantu para komuter agar tidak ketinggalan kereta lanjutan tanpa bergantung pada mobil pribadi."
     ],
     "col": [
       "menangkap bola",
-      "mengejar kereta",
+      "naik kereta",
       "terserang pilek",
       "menarik perhatian seseorang"
     ],
@@ -1540,7 +1540,7 @@
       "memakai kacamata",
       "mengenakan seragam",
       "menjadi aus",
-      "keausan pemakaian"
+      "keausan akibat pemakaian"
     ],
     "tip": "wear menekankan keadaan sedang memakai, sedangkan put on menekankan tindakan memakainya. Bentuk lampaunya adalah wore."
   },
@@ -1626,7 +1626,7 @@
     ],
     "ex": [
       "Aku mengunci sepedaku di luar toko roti kecil itu.",
-      "Bepergian dengan sepeda dapat mengurangi polusi udara perkotaan sekaligus memberi warga olahraga fisik yang teratur."
+      "Bepergian dengan sepeda dapat mengurangi polusi udara perkotaan sekaligus membuat warga berolahraga secara teratur."
     ],
     "col": [
       "mengendarai sepeda",
@@ -1774,7 +1774,7 @@
     "col": [
       "membaca nyaring",
       "membaca peta",
-      "membaca secara luas"
+      "membaca beragam bacaan"
     ],
     "tip": "Bentuk lampau dan bentuk ketiga read ejaannya tetap sama, tetapi pelafalannya berubah dari /riːd/ menjadi /red/."
   }

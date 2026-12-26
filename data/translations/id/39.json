@@ -22,7 +22,7 @@
     "src": "e2bd41030275",
     "senses": [
       "kecerdasan; inteligensi",
-      "intelijen"
+      "informasi intelijen; informasi rahasia"
     ],
     "ex": [
       "Kecerdasannya membantunya memecahkan teka-teki itu dengan cepat.",
@@ -31,7 +31,7 @@
     "col": [
       "kecerdasan buatan",
       "kecerdasan emosional",
-      "mengumpulkan intelijen",
+      "mengumpulkan informasi intelijen",
       "badan intelijen"
     ],
     "tip": "Umumnya tidak dapat dihitung; intelligence agency berarti 'badan intelijen'."
@@ -110,7 +110,7 @@
     ],
     "ex": [
       "Psikolog itu membantuku memahami mengapa ujian membuatku cemas.",
-      "Psikolog sekolah dapat mendukung siswa yang mengalami kesulitan emosional sehingga mengganggu belajar dan perkembangan sosialnya."
+      "Psikolog sekolah dapat mendukung siswa yang kesulitan emosionalnya mengganggu proses belajar dan perkembangan sosial mereka."
     ],
     "col": [
       "psikolog klinis",
@@ -140,7 +140,7 @@
   "literary": {
     "src": "a556fc5e691b",
     "senses": [
-      "kesusastraan; sastra",
+      "berkaitan dengan sastra; sastra",
       "bernuansa sastra; bersifat sastra"
     ],
     "ex": [
@@ -374,7 +374,7 @@
     ],
     "ex": [
       "Semua orang terdiam saat dia memulai solo biolanya.",
-      "Perjalanan seorang diri dapat mendorong kemandirian karena mengharuskan individu menangani situasi asing tanpa bergantung pada teman."
+      "Perjalanan seorang diri dapat mendorong kemandirian karena mengharuskan individu menangani situasi yang belum dikenal tanpa bergantung pada teman."
     ],
     "col": [
       "solo piano",
@@ -492,7 +492,7 @@
     "src": "1abcc94787c7",
     "senses": [
       "wilayah; teritori",
-      "daerah kekuasaan (hewan); wilayah teritorial",
+      "daerah kekuasaan (hewan)",
       "bidang; ranah"
     ],
     "ex": [
@@ -522,7 +522,7 @@
       "ruang gudang",
       "gudang otomatis"
     ],
-    "tip": "Kata warehouse merujuk pada bangunan besar penyimpan barang dagangan. Pemakaiannya sebagai kata kerja tergolong formal."
+    "tip": "Kata warehouse merujuk pada bangunan besar penyimpan barang dagangan. Sebagai kata kerja, kata ini lebih jarang dipakai dan umumnya muncul dalam konteks bisnis atau logistik."
   },
   "fame": {
     "src": "b8684a783ea8",
@@ -582,7 +582,7 @@
     ],
     "ex": [
       "Pakai rasio sayur terhadap nasi yang lebih tinggi.",
-      "Rasio siswa terhadap guru yang lebih rendah memungkinkan sekolah memberikan pendampingan individual yang lebih baik di kelas."
+      "Rasio siswa terhadap guru yang lebih rendah dapat memungkinkan sekolah memberikan lebih banyak pendampingan individual di kelas."
     ],
     "col": [
       "rasio A terhadap B",
@@ -740,7 +740,7 @@
     ],
     "ex": [
       "Aku sangat takut menyetir di jalan yang licin karena es setelah gelap.",
-      "Banyak karyawan mencemaskan kehilangan pekerjaan ketika teknologi baru mulai menggantikan tugas-tugas rutin di tempat kerja."
+      "Banyak karyawan sangat takut kehilangan pekerjaan ketika teknologi baru mulai menggantikan tugas-tugas yang sudah biasa mereka kerjakan di tempat kerja."
     ],
     "col": [
       "sangat takut melakukan sesuatu",
@@ -753,7 +753,7 @@
     "src": "cfa89344e59e",
     "senses": [
       "narasi; kisah",
-      "narasi (sudut pandang); sudut pandang",
+      "narasi (versi penjelasan atas peristiwa)",
       "naratif"
     ],
     "ex": [
@@ -817,7 +817,7 @@
       "berlangganan saluran",
       "menyetujui pandangan bahwa"
     ],
-    "tip": "Baik untuk arti 'berlangganan' maupun 'menyetujui', kata ini selalu diikuti preposisi to, yakni subscribe to."
+    "tip": "Gunakan preposisi to sebelum hal yang dilanggani atau pandangan yang disetujui: subscribe to a magazine, subscribe to a view. Tanpa objek, subscribe dapat berdiri sendiri."
   },
   "beak": {
     "src": "9aa78ae5b348",
@@ -876,7 +876,7 @@
     ],
     "ex": [
       "Aku benar-benar kelelahan setelah mengangkat kotak-kotak berat itu.",
-      "Tanpa akses internet yang andal, sebagian siswa di pedesaan merasa sama sekali tersisih dari peluang yang ditawarkan pendidikan daring."
+      "Tanpa akses internet yang andal, sebagian siswa di pedesaan merasa benar-benar tersisih dari peluang yang ditawarkan pendidikan daring."
     ],
     "col": [
       "benar-benar kelelahan",
@@ -1079,10 +1079,10 @@
   "recreational": {
     "src": "83290e6b49b5",
     "senses": [
-      "bersifat rekreasi; rekreasi"
+      "bersifat rekreasi; untuk rekreasi"
     ],
     "ex": [
-      "Danau itu tempat populer untuk memancing rekreasi.",
+      "Danau itu tempat populer untuk memancing sebagai rekreasi.",
       "Menyediakan fasilitas rekreasi yang terjangkau dapat meningkatkan kesehatan masyarakat dan memperkuat hubungan sosial di dalam komunitas perkotaan."
     ],
     "col": [
@@ -1099,7 +1099,7 @@
       "gertakan; pernyataan mengancam"
     ],
     "ex": [
-      "Air sungai yang meluap menjadi ancaman bagi desa kami.",
+      "Air sungai yang terus naik menjadi ancaman bagi desa kami.",
       "Kerusakan habitat tetap menjadi ancaman utama bagi keanekaragaman hayati, terutama di wilayah yang mengalami perluasan pertanian secara cepat."
     ],
     "col": [
@@ -1208,7 +1208,7 @@
     ],
     "ex": [
       "Dia menjawab pertanyaanku dengan sikap yang tenang.",
-      "Sekolah sebaiknya mengajarkan anak-anak menyampaikan ketidaksetujuan dengan cara yang sopan sekaligus mendorong pemikiran mandiri."
+      "Sekolah sebaiknya mengajari anak-anak menyampaikan ketidaksetujuan dengan cara yang sopan sekaligus mendorong pemikiran mandiri."
     ],
     "col": [
       "dengan cara yang profesional",

@@ -59,7 +59,7 @@
       "pengambil risiko"
     ],
     "ex": [
-      "Penjudi itu meninggalkan meja setelah kehabisan uangnya.",
+      "Penjudi itu meninggalkan meja setelah kehilangan uangnya.",
       "Layanan dukungan dapat membantu penjudi bermasalah memulihkan stabilitas keuangan dan membangun kembali hubungan dengan anggota keluarga."
     ],
     "col": [
@@ -256,7 +256,7 @@
     ],
     "ex": [
       "Sungguh gegabah berangkat tanpa memeriksa cuaca dulu.",
-      "Keputusan yang gegabah mengenai pembangunan perkotaan dapat membuat masyarakat kekurangan transportasi yang memadai dan akses terbatas ke ruang terbuka hijau."
+      "Keputusan yang gegabah mengenai pembangunan perkotaan dapat membuat masyarakat tidak memiliki transportasi yang memadai dan hanya memiliki akses terbatas ke ruang terbuka hijau."
     ],
     "col": [
       "keputusan yang gegabah",
@@ -428,7 +428,7 @@
       "ketidakadilan"
     ],
     "ex": [
-      "Kami menentang ketidakadilan karena mengeluarkannya dari tim.",
+      "Kami memprotes ketidakadilan yang dialaminya karena dia tidak diikutkan dalam tim.",
       "Akses terhadap nasihat hukum yang terjangkau sangat penting bagi orang yang ingin melawan ketidakadilan di tempat kerja."
     ],
     "col": [
@@ -529,7 +529,7 @@
     "src": "3c2b5d7cda27",
     "senses": [
       "embun beku; ibun",
-      "membeku; menyelimuti dengan embun beku",
+      "tertutup embun beku; menyelimuti dengan embun beku",
       "melapisi (kue) dengan krim gula"
     ],
     "ex": [
@@ -537,7 +537,7 @@
       "Embun beku musim semi yang tidak terduga dapat merusak tanaman muda, menurunkan hasil panen, dan meningkatkan tekanan finansial bagi petani."
     ],
     "col": [
-      "embun beku tebal",
+      "embun beku yang parah",
       "embun beku permukaan tanah",
       "kerusakan akibat embun beku",
       "melapisi kue dengan krim gula"
@@ -585,7 +585,7 @@
       "kombinasi (kode kunci)"
     ],
     "ex": [
-      "Sup ini punya perpaduan rempah dan sayuran yang lezat.",
+      "Sup ini punya perpaduan herba dan sayuran yang lezat.",
       "Kombinasi perumahan terjangkau dan transportasi umum yang andal dapat meningkatkan taraf hidup di kota-kota yang sedang berkembang."
     ],
     "col": [
@@ -742,7 +742,7 @@
     "src": "62af7302c1a8",
     "senses": [
       "organisasional; berkaitan dengan organisasi",
-      "berkaitan dengan pengorganisasian; penataan"
+      "berkaitan dengan pengorganisasian"
     ],
     "ex": [
       "Manajer baru mengumumkan beberapa perubahan organisasi pagi ini.",
@@ -782,7 +782,7 @@
     ],
     "ex": [
       "Olahraga dalam jumlah sedang membantuku tidur lebih nyenyak.",
-      "Peningkatan kepadatan perumahan yang sedang dapat menampung pertumbuhan perkotaan tanpa memberi tekanan berlebihan pada infrastruktur setempat."
+      "Peningkatan kepadatan perumahan pada tingkat sedang dapat menampung pertumbuhan perkotaan tanpa memberi tekanan berlebihan pada infrastruktur setempat."
     ],
     "col": [
       "olahraga sedang",
@@ -1124,7 +1124,7 @@
     "src": "01e9cfe802cd",
     "senses": [
       "kain kanvas",
-      "kanvas (lukisan); lukisan cat minyak"
+      "kanvas (untuk melukis); lukisan di atas kanvas"
     ],
     "ex": [
       "Dia memasukkan makan siangnya ke dalam tas kanvas yang kuat.",
@@ -1289,7 +1289,7 @@
     ],
     "ex": [
       "Seekor burung pipit membawa ranting kecil kembali ke sarangnya.",
-      "Membiarkan ranting kecil yang gugur di lantai hutan memberi tempat berlindung bagi serangga dan mendukung daur ulang nutrisi alami."
+      "Membiarkan ranting kecil yang gugur di lantai hutan memberi tempat berlindung bagi serangga dan mendukung pendaurulangan nutrisi secara alami."
     ],
     "col": [
       "ranting kering",
@@ -1504,7 +1504,7 @@
     "col": [
       "menatap",
       "memandang ke luar jendela",
-      "bertemu tatapan seseorang",
+      "membalas tatapan seseorang",
       "mengalihkan pandangan"
     ],
     "tip": "Sebagai kata kerja biasanya diikuti at; lebih lama daripada glance dan umumnya bernuansa lebih lembut daripada stare."
@@ -1579,7 +1579,7 @@
       "kondisi kekeringan",
       "bantuan kekeringan"
     ],
-    "tip": "Dilafalkan /draʊt/ (berima dengan out). Jangan tertukar dengan draught yang berarti 'hembusan angin' atau 'draf'."
+    "tip": "Dilafalkan /draʊt/ (berima dengan out). Jangan tertukar dengan draught (ejaan UK, dilafalkan seperti draft) yang berarti 'embusan angin'."
   },
   "engage": {
     "src": "f20e7b7ef67a",
@@ -1674,7 +1674,7 @@
       "negosiasi; perundingan"
     ],
     "ex": [
-      "Setelah beberapa kali negosiasi, kami menyepakati harga yang adil.",
+      "Setelah bernegosiasi, kami menyepakati harga yang adil.",
       "Perundingan yang berhasil antara pemberi kerja dan pekerja dapat mencegah perselisihan serta memperbaiki kondisi di seluruh industri."
     ],
     "col": [
@@ -1738,7 +1738,7 @@
   "expiry": {
     "src": "8793f3f26824",
     "senses": [
-      "kedaluwarsa; berakhirnya masa berlaku"
+      "berakhirnya masa berlaku; habisnya masa berlaku"
     ],
     "ex": [
       "Pasporku sudah mendekati tanggal kedaluwarsanya.",

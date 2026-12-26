@@ -79,7 +79,7 @@
       "Tawa bersama dapat mempererat ikatan sosial dan membantu orang mengelola stres di lingkungan kerja yang menuntut."
     ],
     "col": [
-      "meledak dalam tawa",
+      "tiba-tiba tertawa terbahak-bahak",
       "tertawa terbahak-bahak",
       "ledakan tawa",
       "tawa yang menular"
@@ -204,7 +204,7 @@
     ],
     "ex": [
       "Dia mengiris buah persik matang ke dalam mangkuk sarapannya.",
-      "Petani persik dapat menghadapi penurunan hasil panen ketika musim dingin yang hangat secara tidak biasa mengganggu siklus berbunga alami pohon tersebut."
+      "Petani persik dapat menghadapi penurunan hasil panen ketika musim dingin yang luar biasa hangat mengganggu siklus berbunga alami pohon tersebut."
     ],
     "col": [
       "buah persik matang",
@@ -421,7 +421,7 @@
   "dislike": {
     "src": "4b86f3203428",
     "senses": [
-      "tidak menyukai; membenci",
+      "tidak menyukai; tidak suka",
       "ketidaksukaan; rasa tidak suka"
     ],
     "ex": [
@@ -506,7 +506,7 @@
       "dengan syarat bahwa",
       "gangguan kesehatan; penyakit"
     ],
-    "tip": "Untuk arti 'keadaan', condition biasanya tidak dapat dihitung. Untuk 'kondisi kerja' atau 'lingkungan hidup', gunakan bentuk jamak conditions."
+    "tip": "Untuk arti 'keadaan', condition biasanya tidak dapat dihitung. Untuk 'kondisi kerja' atau 'kondisi hidup', gunakan bentuk jamak: working conditions, living conditions."
   },
   "separate": {
     "src": "1581d5c85045",
@@ -530,7 +530,7 @@
     "src": "f25d62405c84",
     "senses": [
       "murni",
-      "sepenuhnya; semata-mata",
+      "semata; belaka",
       "murni (teoretis)"
     ],
     "ex": [
@@ -566,7 +566,7 @@
     "src": "26dfc0eb9167",
     "senses": [
       "cabai",
-      "masakan daging dan kacang pedas"
+      "masakan pedas dari daging, kacang, dan tomat"
     ],
     "ex": [
       "Tambahkan satu cabai cincang kalau kamu suka makanan pedas.",
@@ -604,7 +604,7 @@
     ],
     "ex": [
       "Tolong taruh sepatu bau itu di luar pintu depan.",
-      "Warga sering menggambarkan tempat sampah yang terabaikan sebagai berbau tak sedap, yang menyoroti dampak buruk pengangkutan sampah terhadap kehidupan sehari-hari."
+      "Warga sering menggambarkan tempat sampah yang terabaikan sebagai berbau tak sedap, yang menyoroti bagaimana pengangkutan sampah yang buruk memengaruhi kehidupan sehari-hari."
     ],
     "col": [
       "kaus kaki bau",
@@ -696,7 +696,7 @@
       "perlengkapan P3K",
       "perangkat perkakas",
       "perlengkapan perbaikan",
-      "melengkapi perlengkapan seseorang"
+      "membekali seseorang dengan perlengkapan"
     ],
     "tip": "Kata kit merujuk pada satu set perlengkapan, sedangkan frasa kerja kit someone out berarti 'melengkapi seseorang dengan perlengkapan'."
   },
@@ -747,14 +747,14 @@
     "col": [
       "nyonya rumah yang ramah",
       "nyonya rumah yang sempurna",
-      "penyambut tamu restoran perempuan"
+      "penyambut tamu perempuan di restoran"
     ],
     "tip": "Kata hostess khusus untuk perempuan, sedangkan host kini umum dipakai untuk semua gender."
   },
   "easy-going": {
     "src": "e12009eb824c",
     "senses": [
-      "santai; mudah bergaul"
+      "santai; tidak mudah marah"
     ],
     "ex": [
       "Tetangga kami yang santai tidak pernah mengeluh saat anjing kami menggonggong.",
@@ -810,11 +810,11 @@
       "kesepakatan"
     ],
     "ex": [
-      "Kami sudah membuat pengaturan agar ada orang yang memberi makan kucing.",
+      "Kami sudah mengatur agar ada orang yang memberi makan kucing.",
       "Pengaturan kerja yang fleksibel dapat membantu orang tua menyeimbangkan tanggung jawab pekerjaan dengan kebutuhan kehidupan keluarga."
     ],
     "col": [
-      "membuat pengaturan",
+      "mengatur persiapan",
       "pengaturan perjalanan",
       "rangkaian bunga",
       "mencapai kesepakatan"
@@ -977,7 +977,7 @@
     "col": [
       "tangki air",
       "tangki bahan bakar",
-      "akuarium ikan",
+      "akuarium",
       "mengisi penuh tangki"
     ],
     "tip": "fish tank berarti 'akuarium', sedangkan tangki bahan bakar kendaraan disebut fuel tank."
@@ -1002,10 +1002,10 @@
     "src": "56d3f83ab371",
     "senses": [
       "dasar; tingkat pemula",
-      "sekolah dasar"
+      "tingkat sekolah dasar (tentang pendidikan)"
     ],
     "ex": [
-      "Kursus ini mengajarkan keterampilan memasak dasar untuk pemula.",
+      "Kursus ini mengajarkan keterampilan memasak dasar untuk orang yang benar-benar pemula.",
       "Pendidikan sekolah dasar seharusnya mengembangkan rasa ingin tahu anak-anak di samping kemampuan membaca dan berhitung."
     ],
     "col": [
@@ -1133,7 +1133,7 @@
       "terlepas dari; selain"
     ],
     "ex": [
-      "Kami menanam pohon-pohon muda itu berjarak dua meter.",
+      "Kami menanam pohon-pohon muda itu dengan jarak dua meter satu sama lain.",
       "Tinggal terpisah dari keluarga dapat membuat mahasiswa internasional lebih mandiri, tetapi juga dapat menimbulkan rasa kesepian."
     ],
     "col": [
@@ -1335,7 +1335,7 @@
       "tuna sirip biru",
       "cadangan ikan tuna"
     ],
-    "tip": "Sebagai bahan makanan, tuna tidak dapat dihitung; sebagai nama ikan, bentuk jamaknya tetap tuna."
+    "tip": "Sebagai bahan makanan, tuna tidak dapat dihitung; sebagai nama ikan, bentuk jamaknya biasanya tetap tuna, meskipun tunas juga dipakai."
   },
   "landing": {
     "src": "f0f8a6b00a70",
@@ -1482,7 +1482,7 @@
     ],
     "ex": [
       "Suara guntur yang tiba-tiba membuat jendela bergetar.",
-      "Acara olahraga luar ruangan sebaiknya ditunda ketika suara guntur menandakan badai sudah sangat dekat dan berbahaya."
+      "Acara olahraga luar ruangan sebaiknya dihentikan sementara ketika suara guntur menandakan bahwa badai sudah sangat dekat dan berbahaya."
     ],
     "col": [
       "gelegar guntur",
@@ -1575,7 +1575,7 @@
     "col": [
       "membuat pernyataan",
       "mengeluarkan pernyataan resmi",
-      "rekening koran bank",
+      "rekening koran",
       "pernyataan saksi"
     ],
     "tip": "Dalam arti 'pernyataan', kata ini dapat dihitung; dalam konteks perbankan, bank statement berarti 'rekening koran'."
@@ -1604,7 +1604,7 @@
     ],
     "ex": [
       "Aku merasa bingung saat kedua pintu itu ternyata mengarah ke luar.",
-      "Siswa dapat menjadi bingung jika guru memperkenalkan terlalu banyak konsep asing dalam satu pelajaran."
+      "Siswa dapat menjadi bingung jika guru memperkenalkan terlalu banyak konsep yang belum dikenal dalam satu pelajaran."
     ],
     "col": [
       "bingung tentang",
@@ -1654,7 +1654,7 @@
       "minimum; paling rendah"
     ],
     "ex": [
-      "Tolong jaga suara tetap di batas minimum malam ini.",
+      "Tolong jaga agar kebisingan tetap minimum malam ini.",
       "Upah minimum yang lebih tinggi dapat meningkatkan standar hidup pekerja di sektor jasa bergaji rendah."
     ],
     "col": [

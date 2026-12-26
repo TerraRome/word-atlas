@@ -24,7 +24,7 @@
     ],
     "ex": [
       "Satu kelinci yang sakit bisa menulari kelinci lain di kandangnya.",
-      "Virus dapat lebih mudah menginfeksi pasien yang rentan apabila rumah sakit kekurangan langkah kebersihan yang efektif dan ventilasi yang memadai."
+      "Virus dapat lebih mudah menginfeksi pasien yang rentan apabila rumah sakit tidak memiliki langkah kebersihan yang efektif dan ventilasi yang memadai."
     ],
     "col": [
       "menulari seseorang dengan virus",
@@ -41,7 +41,7 @@
       "memasukkan benang; menyusupkan"
     ],
     "ex": [
-      "Aku butuh sedikit benang biru untuk menambal kemeja ini.",
+      "Aku butuh benang biru untuk memperbaiki kemeja ini.",
       "Transisi yang jelas membantu pembaca mengikuti alur argumen dalam esai akademik yang kompleks."
     ],
     "col": [
@@ -175,7 +175,7 @@
   "grammatical": {
     "src": "835062784679",
     "senses": [
-      "gramatikal; tata bahasa",
+      "gramatikal; berkaitan dengan tata bahasa",
       "sesuai tata bahasa"
     ],
     "ex": [
@@ -230,7 +230,7 @@
     ],
     "ex": [
       "Bunga-bunga yang dapat dimakan ini membuat saladnya terlihat sangat berwarna.",
-      "Mendistribusikan kembali makanan layak makan yang seharusnya dibuang toko dapat mengurangi limbah dan membantu keluarga berpenghasilan rendah."
+      "Mendistribusikan kembali makanan layak makan yang jika tidak disalurkan akan dibuang toko dapat mengurangi limbah dan membantu keluarga berpenghasilan rendah."
     ],
     "col": [
       "tanaman yang dapat dimakan",
@@ -246,7 +246,7 @@
     ],
     "ex": [
       "Salju lebat bisa mengganggu perjalanan kereta kita besok.",
-      "Pemadaman listrik yang sering terjadi mengganggu pembelajaran daring, terutama di masyarakat pedesaan yang akses internetnya sudah terbatas."
+      "Pemadaman listrik yang sering terjadi mengganggu pembelajaran daring, terutama di masyarakat pedesaan yang aksesnya ke internet yang andal sudah terbatas."
     ],
     "col": [
       "mengganggu lalu lintas",
@@ -262,7 +262,7 @@
       "contoh; kejadian; kasus"
     ],
     "ex": [
-      "Beberapa buah cocok dibekukan; beri, misalnya, tetap menjaga rasanya.",
+      "Beberapa buah cocok dibekukan; rasa buah beri, misalnya, tetap terjaga.",
       "Proyek ini memberikan contoh kerja sama yang berhasil antara pelaku usaha lokal dan kelompok penelitian lingkungan."
     ],
     "col": [
@@ -486,7 +486,7 @@
   "obese": {
     "src": "128864f35f38",
     "senses": [
-      "obesitas; sangat gemuk"
+      "sangat gemuk; mengalami obesitas"
     ],
     "ex": [
       "Dokter hewan bilang kucing kami mengalami obesitas dan perlu banyak bergerak.",
@@ -494,7 +494,7 @@
     ],
     "col": [
       "mengalami obesitas secara klinis",
-      "menjadi obesitas",
+      "mengalami obesitas",
       "pasien obesitas"
     ],
     "tip": "obese adalah istilah medis yang tingkatannya lebih berat daripada overweight; hindari menggunakannya secara sembarangan untuk mengomentari orang lain."
@@ -665,7 +665,7 @@
       "kitab suci",
       "hari suci"
     ],
-    "tip": "holy menekankan kesucian dalam konteks agama, dan pelafalannya sama persis dengan wholly."
+    "tip": "holy menekankan kesucian dalam konteks agama. Pelafalannya sangat mirip dengan wholly yang berarti 'sepenuhnya', jadi perhatikan ejaannya."
   },
   "embarrassment": {
     "src": "ac8729875a37",
@@ -675,7 +675,7 @@
     ],
     "ex": [
       "Wajahku memerah karena malu saat aku lupa nama tetanggaku.",
-      "Rasa takut merasa malu dapat menghalangi pembelajar bahasa untuk melatih kemampuan berbicara di depan orang lain."
+      "Ketakutan akan rasa malu dapat menghalangi pembelajar bahasa untuk melatih kemampuan berbicara di depan orang lain."
     ],
     "col": [
       "yang membuatku malu",
@@ -775,7 +775,7 @@
     "src": "7cd76a955816",
     "senses": [
       "berkilau; berkelap-kelip",
-      "kilauan; semangat hidup"
+      "kilauan; semarak"
     ],
     "ex": [
       "Kristal-kristal kecil itu berkilau setiap kali sinar matahari masuk ke ruangan.",
@@ -929,7 +929,7 @@
     ],
     "ex": [
       "Dengan lalu lintas sepadat ini, keterlambatan tampaknya tak terelakkan.",
-      "Hilangnya sebagian pekerjaan mungkin tak terelakkan seiring pabrik memperkenalkan mesin yang menjalankan tugas rutin dengan lebih efisien."
+      "Hilangnya sebagian pekerjaan mungkin tak terelakkan ketika pabrik mulai menggunakan mesin yang menjalankan tugas rutin dengan lebih efisien."
     ],
     "col": [
       "konsekuensi yang tak terelakkan",
@@ -1140,7 +1140,7 @@
     ],
     "ex": [
       "Cerita tentang sepeda terbang itu benar-benar omong kosong.",
-      "Sekolah sebaiknya mengajarkan siswa membedakan bukti yang dapat dipercaya dari omong kosong yang beredar di platform media sosial."
+      "Sekolah sebaiknya mengajari siswa membedakan bukti yang dapat dipercaya dari omong kosong yang beredar di platform media sosial."
     ],
     "col": [
       "berbicara omong kosong",
@@ -1175,7 +1175,7 @@
     ],
     "ex": [
       "Kami memperkirakan perbaikannya akan memakan waktu sekitar tiga hari.",
-      "Para peneliti memperkirakan bahwa peningkatan transportasi umum dapat mengurangi jumlah mobil yang masuk ke pusat kota secara signifikan."
+      "Para peneliti memperkirakan bahwa peningkatan transportasi umum dapat secara signifikan mengurangi jumlah mobil yang masuk ke pusat kota."
     ],
     "col": [
       "memperkirakan biaya",
@@ -1346,7 +1346,7 @@
       "penggundulan hutan; deforestasi"
     ],
     "ex": [
-      "Penggundulan hutan membuat lereng bukit itu gundul dan berdebu.",
+      "Deforestasi membuat lereng bukit itu gundul dan berdebu.",
       "Mengurangi penggundulan hutan dapat melindungi habitat satwa liar dan membantu membatasi dampak perubahan iklim."
     ],
     "col": [
@@ -1420,7 +1420,7 @@
       "menonaktifkan alarm",
       "menonaktifkan pelacakan lokasi"
     ],
-    "tip": "Dalam konteks teknologi, disable berarti 'menonaktifkan' fitur sementara, bukan menghapus atau merusaknya."
+    "tip": "Dalam konteks teknologi, disable berarti 'menonaktifkan' suatu fitur atau perangkat, bukan menghapusnya. Lawan katanya adalah enable yang berarti 'mengaktifkan'."
   },
   "recall": {
     "src": "8d50998966c0",
@@ -1551,7 +1551,7 @@
     ],
     "ex": [
       "Seorang pemuda yang ramah membantu kami membawakan tas.",
-      "Saat masih menjadi anak laki-laki, novelis tersebut mengalami kemiskinan di pedesaan yang kelak menjadi tema utama dalam karyanya."
+      "Sebagai anak laki-laki belia, novelis tersebut mengalami kemiskinan di pedesaan, yang kelak menjadi tema utama dalam karyanya."
     ],
     "col": [
       "seorang pemuda",
