@@ -660,6 +660,879 @@
     ],
     "tip": "Dilafalkan /ɡeɪdʒ/, berima dengan page. Perhatikan urutan huruf au dalam ejaannya."
   },
+  "signify": {
+    "src": "4989e6b20017",
+    "senses": [
+      "menandakan; berarti",
+      "menyatakan; mengisyaratkan"
+    ],
+    "ex": [
+      "Awan gelap seperti ini biasanya menandakan hujan akan turun.",
+      "Meningkatnya angka melek huruf dapat menandakan membaiknya akses pendidikan, terutama di kalangan masyarakat yang sebelumnya kurang beruntung."
+    ],
+    "col": [
+      "menandakan perubahan",
+      "menyatakan persetujuan",
+      "menandakan bahwa"
+    ],
+    "tip": "Signify cukup formal dan biasanya diikuti kata benda atau klausa that."
+  },
+  "permeate": {
+    "src": "ef3191c6b097",
+    "senses": [
+      "menyebar ke seluruh; memenuhi; merasuki",
+      "meresap; merembes"
+    ],
+    "ex": [
+      "Aroma roti yang baru matang memenuhi seisi rumah.",
+      "Teknologi digital kini merasuki hampir setiap aspek pendidikan, mengubah cara siswa mengakses informasi dan bekerja sama dengan orang lain."
+    ],
+    "col": [
+      "merasuki seluruh masyarakat",
+      "merasuki setiap aspek dari",
+      "merembes melalui"
+    ],
+    "tip": "Permeate bisa langsung diikuti objek tanpa preposisi: the smell permeated the room."
+  },
+  "paranoia": {
+    "src": "e62128598299",
+    "senses": [
+      "paranoia; kecurigaan berlebihan"
+    ],
+    "ex": [
+      "Paranoianya yang makin parah membuat percakapan biasa pun terasa mengancam.",
+      "Layanan kesehatan mental semestinya memberikan dukungan penuh kasih kepada orang yang mengalami paranoia, bukan memperkuat stereotip yang merugikan."
+    ],
+    "col": [
+      "mengalami paranoia",
+      "perasaan curiga bahwa diri terancam",
+      "ketakutan berlebihan akan diawasi"
+    ],
+    "tip": "Paranoia umumnya tidak dapat dihitung dan merujuk pada kondisinya. Orang yang mengalaminya tidak disebut a paranoia."
+  },
+  "conqueror": {
+    "src": "01a5d6059656",
+    "senses": [
+      "penakluk"
+    ],
+    "ex": [
+      "Museum itu memajang helm seorang penakluk di samping pedangnya.",
+      "Seorang penakluk dapat memaksakan hukum dan adat istiadat baru sehingga sangat mengubah identitas budaya masyarakat setempat."
+    ],
+    "col": [
+      "penakluk asing",
+      "penakluk militer"
+    ],
+    "tip": "Conqueror merujuk pada orang yang menaklukkan lewat kekuatan militer. Perhatikan ejaannya: conquer ditambah -or, bukan -er."
+  },
+  "cape": {
+    "src": "f7a56184159b",
+    "senses": [
+      "tanjung",
+      "jubah tanpa lengan; mantel tanpa lengan"
+    ],
+    "ex": [
+      "Kami berjalan mengitari tanjung itu sebelum air laut pasang.",
+      "Pembangunan mercusuar di tanjung itu meningkatkan keselamatan kapal yang mendekati pelabuhan."
+    ],
+    "col": [
+      "tanjung berbatu",
+      "berlayar mengitari tanjung",
+      "jubah wol tanpa lengan"
+    ],
+    "tip": "Cape punya dua arti yang berbeda jauh: 'tanjung' dan 'jubah tanpa lengan'. Perhatikan konteksnya."
+  },
+  "tinge": {
+    "src": "447dcdd8ebd5",
+    "senses": [
+      "semburat; sedikit nuansa",
+      "memberi semburat; mewarnai (dengan sedikit perasaan)"
+    ],
+    "ex": [
+      "Awan-awan itu bersemburat merah muda setelah matahari terbenam.",
+      "Bagi banyak lulusan, semangat memasuki dunia kerja diwarnai kecemasan akan kemandirian finansial."
+    ],
+    "col": [
+      "sedikit rasa sedih",
+      "semburat merah muda",
+      "diwarnai sedikit penyesalan"
+    ],
+    "tip": "A tinge of berarti 'sedikit' warna atau perasaan. Bentuk pasifnya be tinged with, artinya 'diwarnai'."
+  },
+  "endurance": {
+    "src": "aaaf39acc2aa",
+    "senses": [
+      "daya tahan; ketahanan"
+    ],
+    "ex": [
+      "Berenang setiap pagi benar-benar meningkatkan daya tahanku.",
+      "Aktivitas fisik yang teratur membangun daya tahan dan membantu orang menghadapi tuntutan gaya hidup yang makin banyak duduk."
+    ],
+    "col": [
+      "membangun daya tahan",
+      "daya tahan fisik",
+      "latihan ketahanan",
+      "ujian ketahanan"
+    ],
+    "tip": "Endurance umumnya tidak dapat dihitung dan menekankan kemampuan bertahan saat lelah atau sulit. Kata kerjanya endure."
+  },
+  "undermine": {
+    "src": "d7965d4ea73e",
+    "senses": [
+      "melemahkan; merongrong",
+      "menggerus bagian bawah"
+    ],
+    "ex": [
+      "Kritik yang terus-menerus bisa melemahkan rasa percaya dirimu saat memasak.",
+      "Kurangnya transparansi dapat merongrong kepercayaan publik terhadap lembaga dan mengurangi dukungan bagi perubahan kebijakan penting."
+    ],
+    "col": [
+      "melemahkan kepercayaan diri",
+      "merongrong wewenang",
+      "merongrong kepercayaan publik",
+      "melemahkan upaya"
+    ],
+    "tip": "Undermine sering dipakai dengan confidence atau trust, dengan kesan melemahkan secara bertahap atau diam-diam."
+  },
+  "tentacle": {
+    "src": "0dcad3dc4b7a",
+    "senses": [
+      "tentakel"
+    ],
+    "ex": [
+      "Gurita itu melilitkan salah satu tentakelnya pada sebuah cangkang kecil.",
+      "Setiap tentakel membantu gurita menjelajahi sekitarnya dan menangkap makanan di habitat laut yang kompleks."
+    ],
+    "col": [
+      "tentakel panjang",
+      "tentakel gurita",
+      "menjulurkan tentakel"
+    ],
+    "tip": "Tentacle dipakai untuk hewan seperti gurita atau ubur-ubur. Antena serangga disebut antenna."
+  },
+  "uniformly": {
+    "src": "cc6b74b723f0",
+    "senses": [
+      "secara merata; secara seragam",
+      "tanpa kecuali; secara sama rata"
+    ],
+    "ex": [
+      "Oleskan mentega secara merata pada roti yang masih hangat.",
+      "Peraturan lingkungan harus diterapkan secara sama rata kepada semua perusahaan demi menjamin persaingan yang adil."
+    ],
+    "col": [
+      "tersebar merata",
+      "diterapkan secara seragam",
+      "tinggi tanpa kecuali"
+    ],
+    "tip": "Uniformly menekankan kesamaan di semua bagian atau kasus, bukan seberapa sering sesuatu terjadi."
+  },
+  "reproduction": {
+    "src": "5b68659e1e69",
+    "senses": [
+      "reproduksi; perkembangbiakan",
+      "reproduksi (penggandaan gambar atau suara); penggandaan",
+      "tiruan; replika"
+    ],
+    "ex": [
+      "Kami menonton film dokumenter tentang perkembangbiakan penyu.",
+      "Naiknya suhu laut dapat mengganggu reproduksi spesies laut sehingga mengancam kestabilan jangka panjang ekosistem pesisir."
+    ],
+    "col": [
+      "reproduksi seksual",
+      "reproduksi aseksual",
+      "reproduksi suara",
+      "tiruan sebuah lukisan"
+    ],
+    "tip": "Reproduction tidak dapat dihitung bila berarti proses, tetapi dapat dihitung bila berarti sebuah tiruan."
+  },
+  "deem": {
+    "src": "7eb4ba9d1608",
+    "senses": [
+      "menganggap; menilai"
+    ],
+    "ex": [
+      "Pemeriksa itu menilai boiler lama kami tidak aman dipakai.",
+      "Transportasi umum semestinya dianggap sebagai layanan pokok, bukan sekadar sumber keuntungan."
+    ],
+    "col": [
+      "menganggap perlu",
+      "menganggap pantas",
+      "dinilai tidak aman"
+    ],
+    "tip": "Kata formal dengan pola deem + objek + kata sifat, sering dalam bentuk pasif: be deemed unsafe."
+  },
+  "fellowship": {
+    "src": "0b08e1eb9b2c",
+    "senses": [
+      "beasiswa penelitian; posisi peneliti berbeasiswa",
+      "persahabatan; kebersamaan",
+      "perkumpulan; persekutuan"
+    ],
+    "ex": [
+      "Saudara perempuanku mendapat beasiswa penelitian untuk mempelajari kehidupan laut.",
+      "Beasiswa penelitian dapat memungkinkan ilmuwan di awal karier meneliti masalah lingkungan tanpa menghadapi tekanan keuangan yang mendesak."
+    ],
+    "col": [
+      "beasiswa atau posisi penelitian",
+      "memberikan beasiswa penelitian",
+      "rasa kebersamaan"
+    ],
+    "tip": "Dalam arti beasiswa, fellowship biasanya dapat dihitung. Dalam arti kebersamaan, biasanya tidak dapat dihitung."
+  },
+  "mourning": {
+    "src": "7f8b9692a40a",
+    "senses": [
+      "perkabungan; duka cita"
+    ],
+    "ex": [
+      "Para tetangga membawakan makanan hangat untuk keluarga yang sedang berkabung.",
+      "Upacara publik dapat menyediakan ruang bersama untuk berkabung dan membantu masyarakat mendukung mereka yang kehilangan."
+    ],
+    "col": [
+      "sedang berkabung",
+      "masa berkabung",
+      "hari berkabung nasional"
+    ],
+    "tip": "Jangan tertukar dengan morning 'pagi', yang bunyinya sama atau sangat mirip. In mourning berarti 'sedang berkabung'."
+  },
+  "premier": {
+    "src": "c7e564fdefe2",
+    "senses": [
+      "perdana menteri; kepala pemerintahan daerah",
+      "utama; terkemuka"
+    ],
+    "ex": [
+      "Perdana menteri mengunjungi desa kami setelah sungai meluap.",
+      "Perdana menteri mengumumkan langkah-langkah baru untuk memperluas akses terhadap perumahan terjangkau di kota-kota yang berkembang pesat."
+    ],
+    "col": [
+      "kepala pemerintahan yang baru terpilih",
+      "kepala pemerintahan provinsi",
+      "lembaga penelitian terkemuka"
+    ],
+    "tip": "Bedakan premier 'kepala pemerintahan' atau 'terkemuka' dengan premiere 'pemutaran atau pertunjukan perdana'."
+  },
+  "acceleration": {
+    "src": "1d23da917fbc",
+    "senses": [
+      "percepatan; akselerasi",
+      "percepatan (laju perubahan kecepatan)"
+    ],
+    "ex": [
+      "Mobil yang tiba-tiba melaju kencang membuatku terdorong ke sandaran kursi.",
+      "Pesatnya percepatan pertumbuhan kota telah meningkatkan permintaan akan perumahan terjangkau dan transportasi umum yang andal."
+    ],
+    "col": [
+      "percepatan yang pesat",
+      "percepatan pertumbuhan",
+      "percepatan konstan"
+    ],
+    "tip": "Dalam fisika, acceleration adalah laju perubahan velocity, sehingga perubahan arah saja sudah termasuk percepatan."
+  },
+  "deviate": {
+    "src": "69a356f38e8b",
+    "senses": [
+      "menyimpang; melenceng"
+    ],
+    "ex": [
+      "Kami tidak lewat rute biasa untuk menghindari macet.",
+      "Peneliti harus menjelaskan alasan mereka menyimpang dari prosedur yang disepakati karena perubahan tak terduga dapat memengaruhi keandalan hasil."
+    ],
+    "col": [
+      "menyimpang dari rencana",
+      "menyimpang dari kelaziman",
+      "melenceng dari rute"
+    ],
+    "tip": "Deviate umumnya tidak diikuti objek langsung. Gunakan deviate from untuk 'menyimpang dari'."
+  },
+  "courteous": {
+    "src": "3d266bb9483b",
+    "senses": [
+      "sopan; santun"
+    ],
+    "ex": [
+      "Sopir yang sopan itu menunggu selagi aku mencari tiketku.",
+      "Komunikasi yang santun antara tenaga kesehatan dan pasien dapat meningkatkan kepercayaan dan membuat kunjungan berobat tidak terlalu menegangkan."
+    ],
+    "col": [
+      "pelayanan yang santun",
+      "sikap yang sopan",
+      "sopan kepada pelanggan"
+    ],
+    "tip": "Courteous lebih formal daripada polite. 'Sopan kepada seseorang' dinyatakan dengan courteous to."
+  },
+  "reproach": {
+    "src": "18de48eec8eb",
+    "senses": [
+      "menegur; mencela",
+      "teguran; celaan"
+    ],
+    "ex": [
+      "Dia menegur saudara laki-lakinya karena membiarkan pintu pagar terbuka.",
+      "Guru sebaiknya memberikan bimbingan yang membangun, bukan mencela siswa atas kesalahan yang dibuat selama proses belajar."
+    ],
+    "col": [
+      "menegur seseorang karena",
+      "tanpa cela",
+      "tatapan menyalahkan"
+    ],
+    "tip": "Polanya reproach somebody for doing something, artinya 'menegur seseorang karena melakukan sesuatu'."
+  },
+  "regime": {
+    "src": "5fcd64f7ed39",
+    "senses": [
+      "rezim; pemerintahan",
+      "sistem aturan; program rutin"
+    ],
+    "ex": [
+      "Rezim baru itu berjanji akan membuka kembali perpustakaan umum.",
+      "Rezim otoriter dapat membatasi perdebatan publik sehingga warga makin sulit memengaruhi keputusan pemerintah."
+    ],
+    "col": [
+      "rezim otoriter",
+      "sistem perpajakan",
+      "program olahraga rutin"
+    ],
+    "tip": "Untuk pemerintahan, regime sering bernada negatif. Kata ini juga bisa berarti sistem pajak atau program olahraga, bukan hanya 'rezim'."
+  },
+  "duet": {
+    "src": "741e947ee9e7",
+    "senses": [
+      "duet"
+    ],
+    "ex": [
+      "Kakak beradik itu menyanyikan duet yang indah di konser.",
+      "Membawakan duet mendorong mahasiswa musik untuk menyimak dengan saksama dan menyelaraskan tempo dengan musisi lain."
+    ],
+    "col": [
+      "menyanyikan duet",
+      "duet piano",
+      "membawakan duet"
+    ],
+    "tip": "Duet berarti karya atau penampilan untuk dua penyanyi atau pemain, bukan pasangan orangnya."
+  },
+  "extraction": {
+    "src": "05daa3c1cfe5",
+    "senses": [
+      "ekstraksi; penambangan; pencabutan"
+    ],
+    "ex": [
+      "Dokter gigi menjelaskan mengapa pencabutan gigi itu perlu dilakukan.",
+      "Penambangan mineral dapat merusak ekosistem setempat kecuali jika perlindungan lingkungan yang ketat diberlakukan."
+    ],
+    "col": [
+      "penambangan mineral",
+      "pencabutan gigi",
+      "pengambilan minyak bumi",
+      "ekstraksi data"
+    ],
+    "tip": "Kata kerjanya extract. Extraction berarti proses mengambil atau mengeluarkan sesuatu, bukan ringkasan atau sari hasilnya."
+  },
+  "mishandle": {
+    "src": "08272947d00a",
+    "senses": [
+      "salah menangani",
+      "memperlakukan dengan ceroboh; salah menggunakan"
+    ],
+    "ex": [
+      "Hotel itu salah mengurus pesanan kami dan memberikan kamar kami kepada orang lain.",
+      "Ketika pihak berwenang salah menangani keluhan masyarakat, warga dapat kehilangan kepercayaan pada lembaga setempat dan menjadi kurang bersedia bekerja sama."
+    ],
+    "col": [
+      "salah menangani keluhan",
+      "salah menangani krisis",
+      "menangani bagasi dengan ceroboh"
+    ],
+    "tip": "Awalan mis- berarti 'salah' atau 'buruk'. Mishandle bisa dipakai untuk urusan yang salah ditangani maupun barang yang diperlakukan sembarangan."
+  },
+  "waken": {
+    "src": "c651ea84e68b",
+    "senses": [
+      "terbangun; membangunkan"
+    ],
+    "ex": [
+      "Kicauan burung membangunkanku sebelum matahari terbit.",
+      "Penduduk yang tinggal di dekat bandara mungkin berulang kali terbangun karena kebisingan pesawat, yang dapat memengaruhi kesehatan mereka secara keseluruhan."
+    ],
+    "col": [
+      "membangunkan seseorang dari tidur",
+      "bangun saat fajar",
+      "terbangun oleh kicauan burung"
+    ],
+    "tip": "Waken lebih jarang dipakai dan lebih formal daripada wake. Bentuk lampau dan partisipnya wakened."
+  },
+  "reel": {
+    "src": "06c4dd2117b8",
+    "senses": [
+      "gulungan; kumparan",
+      "terhuyung-huyung; terguncang"
+    ],
+    "ex": [
+      "Dia menggulung tali pancing yang kendur ke kumparannya.",
+      "Usaha-usaha setempat masih terus terguncang akibat penutupan mendadak pabrik terbesar di wilayah itu."
+    ],
+    "col": [
+      "satu gulungan film",
+      "kumparan pancing",
+      "terguncang karena syok",
+      "menyebutkan daftar dengan lancar tanpa jeda"
+    ],
+    "tip": "Reel from berarti 'terguncang akibat sesuatu', sedangkan reel off berarti 'menyebutkan banyak hal dengan cepat dan lancar'."
+  },
+  "manor": {
+    "src": "9b498a8ae0dc",
+    "senses": [
+      "rumah besar di pedesaan; rumah bangsawan",
+      "tanah milik bangsawan; wilayah kekuasaan tuan tanah"
+    ],
+    "ex": [
+      "Kami mengunjungi sebuah rumah bangsawan tua yang dikelilingi pohon apel.",
+      "Pemugaran rumah bangsawan bersejarah dapat menarik wisatawan dan menciptakan lapangan kerja bagi masyarakat pedesaan."
+    ],
+    "col": [
+      "rumah utama milik tuan tanah",
+      "tuan tanah penguasa wilayah",
+      "tanah bangsawan abad pertengahan"
+    ],
+    "tip": "Manor berkaitan dengan tanah dan rumah bangsawan di pedesaan. Manor house merujuk pada rumah utamanya."
+  },
+  "conceivable": {
+    "src": "88a6c443725c",
+    "senses": [
+      "terbayangkan; mungkin"
+    ],
+    "ex": [
+      "Kami mencari kunci yang hilang di setiap tempat yang terpikirkan.",
+      "Mungkin saja kemajuan energi terbarukan dapat mengurangi ketergantungan dunia pada bahan bakar fosil secara signifikan."
+    ],
+    "col": [
+      "setiap cara yang terpikirkan",
+      "setiap pilihan yang terbayangkan",
+      "mungkin saja bahwa"
+    ],
+    "tip": "Conceivable berarti bisa dibayangkan atau mungkin terjadi, tetapi belum tentu besar kemungkinannya."
+  },
+  "defendant": {
+    "src": "7df439b72fd7",
+    "senses": [
+      "terdakwa; tergugat"
+    ],
+    "ex": [
+      "Terdakwa duduk dengan tenang di samping pengacaranya di pengadilan.",
+      "Setiap terdakwa atau tergugat seharusnya bisa mendapatkan nasihat hukum, apa pun tingkat pendapatan atau latar belakang sosialnya."
+    ],
+    "col": [
+      "terdakwa dalam perkara pidana",
+      "pengacara terdakwa",
+      "hak-hak terdakwa"
+    ],
+    "tip": "Defendant mencakup terdakwa (pidana) dan tergugat (perdata), dan belum tentu bersalah. Lawannya dalam perkara perdata adalah plaintiff, 'penggugat'."
+  },
+  "irrigate": {
+    "src": "26f77f60d99d",
+    "senses": [
+      "mengairi"
+    ],
+    "ex": [
+      "Para petani mengairi ladang-ladang ini dengan air dari sungai.",
+      "Penggunaan air limbah yang telah diolah untuk mengairi tanaman dapat mengurangi tekanan pada pasokan air tawar di daerah kering."
+    ],
+    "col": [
+      "mengairi tanaman",
+      "mengairi lahan pertanian",
+      "sistem irigasi"
+    ],
+    "tip": "Objek irrigate biasanya lahan atau tanaman, bukan airnya: irrigate the fields."
+  },
+  "proximity": {
+    "src": "b3931ad11ca1",
+    "senses": [
+      "kedekatan"
+    ],
+    "ex": [
+      "Kami memilih apartemen ini karena dekat dengan taman.",
+      "Tinggal sangat dekat dengan jalan yang ramai dapat membuat penduduk lebih banyak terpapar kebisingan dan polusi udara."
+    ],
+    "col": [
+      "kedekatan dengan",
+      "sangat dekat dengan",
+      "kedekatan geografis"
+    ],
+    "tip": "Polanya proximity to diikuti kata benda. Kata ini lebih formal daripada nearness."
+  },
+  "residue": {
+    "src": "82183a1063c7",
+    "senses": [
+      "residu; sisa; endapan"
+    ],
+    "ex": [
+      "Stiker itu meninggalkan sisa lengket pada stoples.",
+      "Proses industri dapat meninggalkan residu beracun di tanah, sehingga menimbulkan risiko jangka panjang bagi ekosistem dan masyarakat di sekitarnya."
+    ],
+    "col": [
+      "sisa yang lengket",
+      "residu kimia",
+      "residu pestisida",
+      "meninggalkan residu"
+    ],
+    "tip": "Residue adalah zat yang tertinggal setelah suatu proses atau pembersihan. Bentuk jamak residues dipakai untuk berbagai jenis residu."
+  },
+  "analogy": {
+    "src": "2a9082fa224a",
+    "senses": [
+      "analogi; perumpamaan"
+    ],
+    "ex": [
+      "Dalam perumpamaannya, dia menyamakan dapur kami yang sibuk dengan stasiun kereta.",
+      "Guru sering membuat analogi antara rangkaian listrik dan air yang mengalir untuk menjelaskan konsep ilmiah yang masih asing."
+    ],
+    "col": [
+      "membuat analogi",
+      "analogi antara",
+      "analogi yang berguna"
+    ],
+    "tip": "Pola yang lazim adalah draw an analogy between A and B, artinya 'membuat analogi antara A dan B'."
+  },
+  "flicker": {
+    "src": "45d47e1e565b",
+    "senses": [
+      "berkedip-kedip; bergoyang (nyala api)",
+      "kedipan cahaya; kerlip",
+      "secercah; sekilas (perasaan)"
+    ],
+    "ex": [
+      "Nyala lilin itu bergoyang-goyang saat dia membuka pintu dapur.",
+      "Ketika lampu jalan berkedip-kedip atau mati, pejalan kaki mungkin merasa kurang aman di ruang publik perkotaan."
+    ],
+    "col": [
+      "cahaya yang berkedip-kedip",
+      "secercah harapan",
+      "sekilas tanda mengenali"
+    ],
+    "tip": "Pola a flicker of diikuti kata seperti hope atau doubt berarti perasaan kecil yang muncul sebentar."
+  },
+  "aerodynamics": {
+    "src": "aaf62c11d4aa",
+    "senses": [
+      "aerodinamika",
+      "sifat aerodinamis"
+    ],
+    "ex": [
+      "Kami mempelajari aerodinamika dengan menguji pesawat kertas di taman.",
+      "Kemajuan dalam aerodinamika memungkinkan produsen pesawat mengurangi konsumsi bahan bakar tanpa banyak mengorbankan kapasitas penumpang atau kecepatan terbang."
+    ],
+    "col": [
+      "prinsip-prinsip aerodinamika",
+      "meningkatkan sifat aerodinamis",
+      "aerodinamika kendaraan"
+    ],
+    "tip": "Sebagai nama bidang ilmu, aerodynamics memakai kata kerja tunggal walaupun berakhiran -s. Kata sifatnya aerodynamic."
+  },
+  "recurrence": {
+    "src": "a74bafd7cac1",
+    "senses": [
+      "terulangnya kembali; kekambuhan"
+    ],
+    "ex": [
+      "Peregangan secara teratur mungkin membantu mencegah kambuhnya sakit punggung.",
+      "Sistem drainase yang lebih baik dapat mengurangi risiko terulangnya banjir parah di daerah perkotaan."
+    ],
+    "col": [
+      "mencegah terulangnya kejadian",
+      "risiko kambuh",
+      "kambuhnya gejala"
+    ],
+    "tip": "Sering diikuti of dan dipakai untuk penyakit yang kambuh atau masalah yang terulang. Kata kerjanya recur."
+  },
+  "oasis": {
+    "src": "80d69d12e913",
+    "senses": [
+      "oasis",
+      "tempat yang tenang dan nyaman"
+    ],
+    "ex": [
+      "Setelah berjalan berjam-jam, kami tiba di sebuah oasis kecil.",
+      "Taman umum menjadi tempat yang menenangkan bagi penduduk yang tinggal di kawasan perkotaan padat."
+    ],
+    "col": [
+      "oasis di gurun",
+      "tempat yang penuh ketenangan"
+    ],
+    "tip": "Bentuk jamaknya oases. Kata ini juga dipakai secara kiasan untuk tempat tenang di tengah keadaan yang tidak menyenangkan."
+  },
+  "defraud": {
+    "src": "b11ae9ee352b",
+    "senses": [
+      "menipu (untuk mengambil uang atau harta)"
+    ],
+    "ex": [
+      "Penelepon itu mencoba menipunya untuk menguras tabungannya.",
+      "Undang-undang perlindungan konsumen yang lebih kuat dapat mencegah bisnis yang tidak jujur mencoba menipu pelanggan yang rentan."
+    ],
+    "col": [
+      "menipu seseorang hingga kehilangan uang",
+      "menipu investor",
+      "persekongkolan untuk menipu"
+    ],
+    "tip": "Polanya defraud somebody of something. Preposisinya of, bukan from."
+  },
+  "turnover": {
+    "src": "342c79c88d65",
+    "senses": [
+      "omzet",
+      "tingkat pergantian karyawan"
+    ],
+    "ex": [
+      "Omzet toko roti kami naik setelah kami mulai menjual roti lapis.",
+      "Tingkat pergantian karyawan yang tinggi dapat menambah biaya perekrutan dan menyulitkan perusahaan menjaga mutu layanan yang konsisten."
+    ],
+    "col": [
+      "omzet tahunan",
+      "tingkat pergantian karyawan",
+      "tingkat pergantian tinggi; omzet tinggi"
+    ],
+    "tip": "Turnover dalam arti omzet bukan laba (profit). Dalam bahasa Inggris Amerika, arti ini biasanya disebut revenue."
+  },
+  "embroidery": {
+    "src": "27ec86ae8717",
+    "senses": [
+      "seni bordir; sulaman",
+      "hiasan bordir; hasil sulaman"
+    ],
+    "ex": [
+      "Aku berlatih menyulam dengan membordir bunga pada bantal polos.",
+      "Lokakarya sulam di masyarakat dapat melestarikan keterampilan tradisional sekaligus membuka kesempatan bagi berbagai generasi untuk belajar bersama."
+    ],
+    "col": [
+      "sulaman tangan",
+      "benang sulam",
+      "pemidang sulam",
+      "sulaman yang rumit"
+    ],
+    "tip": "Embroidery umumnya tidak dapat dihitung. Kata kerjanya embroider."
+  },
+  "attributable": {
+    "src": "e8ff16c1f874",
+    "senses": [
+      "dapat dikaitkan (sebagai akibat); disebabkan oleh"
+    ],
+    "ex": [
+      "Bercak lembap itu disebabkan oleh pipa yang bocor.",
+      "Sebagian besar peningkatan kesehatan masyarakat disebabkan oleh air minum yang lebih bersih dan sanitasi yang lebih baik."
+    ],
+    "col": [
+      "dapat dikaitkan dengan",
+      "secara langsung disebabkan oleh",
+      "sebagian besar disebabkan oleh"
+    ],
+    "tip": "Polanya be attributable to, dengan penyebab disebut setelah to."
+  },
+  "vain": {
+    "src": "9ea9f6195dd7",
+    "senses": [
+      "sia-sia",
+      "angkuh; sombong; suka membanggakan diri"
+    ],
+    "ex": [
+      "Kami mencoba memperbaiki payung itu, tetapi sia-sia.",
+      "Tanpa transportasi umum yang terjangkau, kampanye untuk mengurangi pemakaian mobil pribadi bisa jadi merupakan upaya yang sia-sia."
+    ],
+    "col": [
+      "upaya yang sia-sia",
+      "dengan sia-sia",
+      "harapan yang sia-sia"
+    ],
+    "tip": "in vain berarti 'sia-sia' dan menerangkan kata kerja. vain juga bisa berarti terlalu bangga pada penampilan atau prestasi sendiri."
+  },
+  "wrench": {
+    "src": "c18348be5a0a",
+    "senses": [
+      "kunci pas; kunci inggris",
+      "merenggut; memuntir dengan keras; membuat terkilir",
+      "rasa berat saat berpisah; puntiran keras"
+    ],
+    "ex": [
+      "Dia mengencangkan baut yang longgar dengan kunci pas.",
+      "Meninggalkan komunitas yang akrab bisa terasa sangat berat bagi mahasiswa yang pindah ke luar negeri untuk kuliah."
+    ],
+    "col": [
+      "kunci inggris",
+      "membuka paksa sesuatu dengan sentakan kuat",
+      "membuat bahumu terkilir",
+      "perpisahan yang terasa sangat berat"
+    ],
+    "tip": "Dalam bahasa Inggris British, kunci pas biasanya disebut spanner. wrench juga bisa menjadi kata kerja."
+  },
+  "affirm": {
+    "src": "7775bc3de9b5",
+    "senses": [
+      "menegaskan; menyatakan dengan tegas"
+    ],
+    "ex": [
+      "Kedua orang tuanya menegaskan bahwa mereka mendukung pilihan kariernya.",
+      "Sekolah sebaiknya menegaskan nilai keberagaman budaya dengan memastikan bahan ajar mencerminkan beragam latar belakang dan pengalaman."
+    ],
+    "col": [
+      "menegaskan komitmen",
+      "menyatakan dukungan terhadap",
+      "menegaskan bahwa",
+      "menegaskan nilai dari"
+    ],
+    "tip": "affirm bernada formal dan menekankan pernyataan yang tegas. Bisa diikuti klausa that."
+  },
+  "denote": {
+    "src": "10ed8b916822",
+    "senses": [
+      "menandakan; melambangkan; menunjukkan"
+    ],
+    "ex": [
+      "Di peta ini, garis biru menandakan sungai dan anak sungai.",
+      "Dalam diagram ilmiah, warna yang berbeda sering melambangkan bahan yang berbeda sehingga pembaca lebih mudah memahami struktur yang rumit."
+    ],
+    "col": [
+      "menandakan suatu kategori",
+      "menunjukkan adanya perubahan",
+      "dilambangkan dengan"
+    ],
+    "tip": "Sering dipakai untuk simbol, warna, atau kata yang mewakili makna tertentu."
+  },
+  "lag": {
+    "src": "d0bb63219c1e",
+    "senses": [
+      "tertinggal; lambat berkembang",
+      "jeda; selang waktu; keterlambatan"
+    ],
+    "ex": [
+      "Aku selalu tertinggal di belakang saudara perempuanku di tanjakan yang curam.",
+      "Investasi transportasi perdesaan sering tertinggal dari pembangunan perkotaan sehingga membatasi akses ke pekerjaan dan layanan penting."
+    ],
+    "col": [
+      "tertinggal dari",
+      "jeda waktu",
+      "keterlambatan pembangunan"
+    ],
+    "tip": "lag behind berarti 'tertinggal dari'. Bentuk lampaunya lagged, dengan huruf g ganda."
+  },
+  "formulate": {
+    "src": "aba0536ffaf4",
+    "senses": [
+      "menyusun; merumuskan",
+      "mengungkapkan (gagasan) dengan jelas dan tepat"
+    ],
+    "ex": [
+      "Kita perlu menyusun rencana sebelum pindah rumah.",
+      "Pemerintah sebaiknya merumuskan kebijakan transportasi yang mengurangi kemacetan sekaligus memastikan akses yang terjangkau bagi semua warga."
+    ],
+    "col": [
+      "menyusun rencana",
+      "merumuskan kebijakan",
+      "merumuskan hipotesis",
+      "menyusun tanggapan"
+    ],
+    "tip": "Lebih formal daripada make. Sering dipasangkan dengan plan, policy, dan hypothesis."
+  },
+  "captive": {
+    "src": "8f105de58881",
+    "senses": [
+      "ditawan; dikurung; dalam penangkaran",
+      "tawanan",
+      "tidak bisa pergi atau memilih yang lain"
+    ],
+    "ex": [
+      "Burung yang dikurung itu membentangkan sayapnya di dalam sangkar.",
+      "Membiakkan hewan di penangkaran dapat mendukung konservasi, tetapi melindungi habitat alaminya tetap penting demi kelangsungan hidup jangka panjang."
+    ],
+    "col": [
+      "menawan seseorang",
+      "hewan dalam penangkaran",
+      "pendengar yang terpaksa menyimak karena tidak bisa pergi",
+      "pembiakan di penangkaran"
+    ],
+    "tip": "captive audience berarti pendengar yang tidak bisa pergi begitu saja, bukan pendengar yang terpikat."
+  },
+  "manipulate": {
+    "src": "7ceb02d3bbc8",
+    "senses": [
+      "memanipulasi; memperdaya",
+      "menangani atau menggerakkan dengan terampil"
+    ],
+    "ex": [
+      "Dia mencoba memperdaya saudara laki-lakinya supaya mau mencuci piring.",
+      "Platform daring dapat memanipulasi pilihan konsumen dengan menampilkan produk secara selektif dan mengendalikan akses terhadap informasi."
+    ],
+    "col": [
+      "memanipulasi data",
+      "memanipulasi opini publik",
+      "memperdaya seseorang agar melakukan sesuatu"
+    ],
+    "tip": "Untuk memperdaya orang agar melakukan sesuatu, pakai pola manipulate somebody into doing something."
+  },
+  "timidity": {
+    "src": "f43a0d16a6de",
+    "senses": [
+      "sifat penakut; rasa kurang percaya diri"
+    ],
+    "ex": [
+      "Sifatnya yang penakut membuatnya sulit meminta bantuan pada awalnya.",
+      "Lingkungan kelas yang suportif dapat mengurangi rasa takut siswa dan mendorong mereka lebih aktif berpartisipasi dalam diskusi."
+    ],
+    "col": [
+      "mengatasi rasa takut",
+      "sifat penakut bawaan",
+      "rasa takut dan ragu"
+    ],
+    "tip": "Kata benda tak terhitung. Kata sifatnya timid, artinya penakut atau kurang percaya diri."
+  },
+  "verdict": {
+    "src": "7cace83ec420",
+    "senses": [
+      "vonis; putusan (pengadilan)",
+      "penilaian; pendapat"
+    ],
+    "ex": [
+      "Bagaimana penilaianmu soal sup buatanku?",
+      "Juri seharusnya mengambil putusan hanya berdasarkan bukti yang diajukan selama persidangan."
+    ],
+    "col": [
+      "mencapai putusan",
+      "vonis bersalah",
+      "menyampaikan putusan",
+      "penilaian terhadap sesuatu"
+    ],
+    "tip": "verdict adalah putusan bersalah atau tidak, sedangkan sentence dalam hukum adalah hukuman yang dijatuhkan."
+  },
+  "aero": {
+    "src": "baf79a2d91fc",
+    "senses": [
+      "berkaitan dengan penerbangan; berkaitan dengan pesawat terbang"
+    ],
+    "ex": [
+      "Kami melihat mesin pesawat tua di museum.",
+      "Penyempurnaan desain mesin pesawat dapat mengurangi konsumsi bahan bakar dan emisi pesawat komersial."
+    ],
+    "col": [
+      "mesin pesawat terbang",
+      "industri penerbangan"
+    ],
+    "tip": "Umumnya dipakai sebelum kata benda. aero- juga sering menjadi awalan yang berkaitan dengan udara atau penerbangan."
+  },
+  "computerization": {
+    "src": "9c5197e692df",
+    "senses": [
+      "komputerisasi"
+    ],
+    "ex": [
+      "Berkat komputerisasi, kita tidak lagi memilah berkas-berkas ini secara manual.",
+      "Komputerisasi rekam medis rumah sakit dapat meningkatkan efisiensi, tetapi juga memerlukan perlindungan yang kuat bagi privasi pasien."
+    ],
+    "col": [
+      "komputerisasi arsip",
+      "komputerisasi kantor",
+      "komputerisasi berskala besar"
+    ],
+    "tip": "Ejaan British juga memakai computerisation. Biasanya tak terhitung."
+  },
   "provision": {
     "src": "e10f5b4045f2",
     "senses": [
@@ -678,5 +1551,139 @@
       "penyediaan layanan kesehatan"
     ],
     "tip": "Bermakna 'penyediaan' bersifat tidak dapat dihitung, sedangkan 'ketentuan' dapat dihitung; bentuk jamak provisions juga berarti 'perbekalan'."
+  },
+  "verify": {
+    "src": "e2ac8284b8bd",
+    "senses": [
+      "memverifikasi; memeriksa kebenaran"
+    ],
+    "ex": [
+      "Tolong periksa apakah alamatmu sudah benar sebelum kami mengirim paketnya.",
+      "Peneliti harus memverifikasi temuan mereka melalui percobaan berulang sebelum menyampaikannya kepada komunitas ilmiah yang lebih luas."
+    ],
+    "col": [
+      "memverifikasi informasi",
+      "memverifikasi identitas seseorang",
+      "memeriksa keakuratan"
+    ],
+    "tip": "verify menekankan pemeriksaan benar atau akuratnya sesuatu. Bisa diikuti kata benda atau klausa."
+  },
+  "enumerate": {
+    "src": "cd5d43ee2c5f",
+    "senses": [
+      "menyebutkan satu per satu; memerinci"
+    ],
+    "ex": [
+      "Dia menyebutkan satu per satu perbaikan yang diperlukan sebelum kami bisa pindah ke sana.",
+      "Laporan tersebut memerinci sejumlah hambatan menuju pendidikan tinggi, termasuk biaya kuliah dan terbatasnya akses ke transportasi yang andal."
+    ],
+    "col": [
+      "menyebutkan alasan satu per satu",
+      "memerinci manfaat",
+      "menyebutkan pokok-pokok utama satu per satu"
+    ],
+    "tip": "Kata formal yang menekankan penyebutan satu per satu. Dalam percakapan sehari-hari lebih lazim dipakai list."
+  },
+  "intimidate": {
+    "src": "629a305a2dc6",
+    "senses": [
+      "mengintimidasi; mengancam",
+      "membuat gentar; membuat minder"
+    ],
+    "ex": [
+      "Banyaknya penonton membuatnya gentar sebelum penampilan pertamanya.",
+      "Pemberi kerja tidak boleh mengintimidasi pekerja agar menerima kondisi yang tidak aman atau melepaskan hak hukum mereka."
+    ],
+    "col": [
+      "memaksa seseorang dengan ancaman untuk melakukan sesuatu",
+      "merasa gentar",
+      "mengintimidasi saksi"
+    ],
+    "tip": "intimidate somebody into doing something berarti memaksa seseorang melakukan sesuatu dengan menakut-nakutinya."
+  },
+  "physique": {
+    "src": "93261cb5c6fa",
+    "senses": [
+      "perawakan; bentuk tubuh; fisik"
+    ],
+    "ex": [
+      "Rutin berenang membantu Lena membentuk tubuh yang kuat.",
+      "Meskipun perawakan dapat memengaruhi performa atletik, latihan yang konsisten dan persiapan mental sama pentingnya."
+    ],
+    "col": [
+      "tubuh berotot",
+      "tubuh ramping",
+      "tubuh yang kekar"
+    ],
+    "tip": "physique berarti bentuk tubuh, sedangkan physics adalah 'fisika'. Tekanan suaranya di suku kata kedua."
+  },
+  "deafen": {
+    "src": "201acf4fdfee",
+    "senses": [
+      "memekakkan; menulikan"
+    ],
+    "ex": [
+      "Bunyi klakson yang tiba-tiba itu hampir membuatku tuli.",
+      "Paparan berkepanjangan terhadap mesin industri yang bising dapat membuat pekerja menjadi tuli kecuali pelindung pendengaran yang efektif disediakan secara konsisten."
+    ],
+    "col": [
+      "tidak bisa mendengar karena bisingnya",
+      "hampir membuat seseorang tuli",
+      "kebisingan yang memekakkan telinga"
+    ],
+    "tip": "Berarti membuat orang tidak bisa mendengar. Bentuk deafening sering dipakai untuk suara yang memekakkan telinga."
+  },
+  "analogue": {
+    "src": "79bc0ea50ed5",
+    "senses": [
+      "padanan; hal yang serupa",
+      "analog (bukan digital)"
+    ],
+    "ex": [
+      "Model kayu ini adalah tiruan yang serupa dengan jembatan itu.",
+      "Peneliti menggunakan tiruan mekanis jantung manusia untuk menyelidiki cara darah mengalir melalui katup yang rusak."
+    ],
+    "col": [
+      "padanan dari sesuatu",
+      "sinyal analog",
+      "jam analog (berjarum)"
+    ],
+    "tip": "Ejaan Amerika sering memakai analog. Sebagai kata sifat, analogue merupakan lawan dari digital."
+  },
+  "franchise": {
+    "src": "872a879e10e6",
+    "senses": [
+      "waralaba; hak waralaba",
+      "hak pilih",
+      "mewaralabakan"
+    ],
+    "ex": [
+      "Bibiku membeli hak waralaba dan membuka toko roti.",
+      "Menjalankan waralaba memungkinkan wirausahawan memakai model bisnis yang sudah mapan, tetapi sering kali membatasi kemandirian mereka."
+    ],
+    "col": [
+      "membeli hak waralaba",
+      "perjanjian waralaba",
+      "biaya waralaba",
+      "memperluas hak pilih"
+    ],
+    "tip": "Dalam bisnis, franchise berarti 'waralaba'. the franchise juga bisa berarti hak pilih dalam pemilu."
+  },
+  "mechanically": {
+    "src": "50c69f2ea28b",
+    "senses": [
+      "dengan mesin; secara mekanis",
+      "secara otomatis tanpa berpikir"
+    ],
+    "ex": [
+      "Apel-apel itu disortir dengan mesin sebelum dikemas oleh pekerja.",
+      "Siswa yang mengulang informasi tanpa memikirkan maknanya mungkin kesulitan menerapkan pengetahuan mereka pada situasi yang tidak dikenal."
+    ],
+    "col": [
+      "digerakkan secara mekanis",
+      "dalam kondisi mesin yang baik",
+      "mengulang tanpa berpikir"
+    ],
+    "tip": "Bisa berarti memakai mesin, bisa juga melakukan sesuatu secara otomatis tanpa berpikir atau tanpa perasaan."
   }
 }

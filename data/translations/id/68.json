@@ -1,0 +1,748 @@
+{
+  "oblige": {
+    "src": "e70bc78d6251",
+    "senses": [
+      "mewajibkan; memaksa",
+      "membantu; memenuhi permintaan"
+    ],
+    "ex": [
+      "Badai yang datang tiba-tiba memaksa kami tetap di dalam rumah.",
+      "Peraturan lingkungan mewajibkan produsen mengurangi emisi berbahaya dan melaporkan kemajuannya kepada otoritas publik."
+    ],
+    "col": [
+      "terpaksa atau wajib melakukan sesuatu",
+      "dengan senang hati membantu",
+      "sangat berterima kasih"
+    ],
+    "tip": "Pola be obliged to do something berarti terpaksa atau wajib melakukan sesuatu."
+  },
+  "adornment": {
+    "src": "9d035eddf9fa",
+    "senses": [
+      "perhiasan; hiasan",
+      "tindakan menghias"
+    ],
+    "ex": [
+      "Bros perak menjadi satu-satunya hiasan pada gaunnya.",
+      "Perhiasan tradisional sering berfungsi untuk mempercantik diri sekaligus mengungkapkan identitas budaya dan rasa memiliki dalam masyarakat."
+    ],
+    "col": [
+      "hiasan diri",
+      "hiasan sederhana",
+      "tanpa hiasan"
+    ],
+    "tip": "Dapat dihitung bila berarti benda hiasan, tetapi tidak dapat dihitung bila berarti kegiatan menghias."
+  },
+  "shrewd": {
+    "src": "953664cd06be",
+    "senses": [
+      "cerdik; lihai; jeli"
+    ],
+    "ex": [
+      "Pembelian yang cerdik itu menghemat biaya pemanas kita.",
+      "Investasi yang cermat dalam energi terbarukan dapat membantu pemerintah mengurangi biaya pada masa depan sekaligus meningkatkan ketahanan energi nasional."
+    ],
+    "col": [
+      "investor yang jeli",
+      "penilaian yang tajam",
+      "investasi yang cerdik"
+    ],
+    "tip": "Bukan sekadar pintar: shrewd berarti jeli menilai situasi dan mengambil keputusan yang menguntungkan."
+  },
+  "avalanche": {
+    "src": "2f6476d61b6b",
+    "senses": [
+      "longsoran salju",
+      "banjir (hal yang datang bertubi-tubi)"
+    ],
+    "ex": [
+      "Jalan pegunungan itu ditutup setelah terjadi longsoran salju semalam.",
+      "Masyarakat pegunungan memerlukan sistem peringatan yang andal untuk mengurangi risiko longsoran salju bagi penduduk dan pengunjung."
+    ],
+    "col": [
+      "memicu longsoran salju",
+      "risiko longsoran salju",
+      "banjir keluhan"
+    ],
+    "tip": "Pola an avalanche of diikuti kata benda jamak atau tak terhitung, artinya sesuatu yang datang dalam jumlah sangat banyak."
+  },
+  "consolation": {
+    "src": "345f520d63a0",
+    "senses": [
+      "penghiburan; pelipur lara",
+      "pelipur; hal yang menghibur"
+    ],
+    "ex": [
+      "Setelah kalah dalam pertandingan, dia menemukan penghiburan dalam musik.",
+      "Bagi pekerja yang menghadapi pengangguran, dukungan emosional memberikan sedikit penghiburan, tetapi bantuan praktis tetap penting untuk pemulihan jangka panjang."
+    ],
+    "col": [
+      "mendapat penghiburan dari",
+      "hadiah hiburan",
+      "sedikit sekali penghiburan",
+      "sedikit penghiburan"
+    ],
+    "tip": "Sebagai rasa terhibur, consolation tidak dapat dihitung. Untuk satu hal atau orang yang menghibur, dipakai a consolation."
+  },
+  "migratory": {
+    "src": "b2908caf7944",
+    "senses": [
+      "bermigrasi; berpindah secara musiman"
+    ],
+    "ex": [
+      "Burung-burung migran berkumpul di tepi danau setiap musim semi.",
+      "Melindungi lahan basah di sepanjang jalur migrasi sangat penting karena banyak spesies burung bergantung pada habitat ini untuk mencari makan dan beristirahat."
+    ],
+    "col": [
+      "burung migran",
+      "spesies yang bermigrasi",
+      "jalur migrasi",
+      "pola migrasi"
+    ],
+    "tip": "Biasanya dipakai untuk hewan yang berpindah secara teratur menurut musim, bukan mengembara tanpa tujuan. Kata kerjanya migrate."
+  },
+  "nourish": {
+    "src": "55c5c145afb6",
+    "senses": [
+      "memberi gizi; menutrisi",
+      "memupuk; menumbuhkan"
+    ],
+    "ex": [
+      "Makanan sederhana ini memberi kami gizi setelah seharian bekerja.",
+      "Sekolah dapat memupuk rasa ingin tahu anak dengan mendorong mereka bertanya dan memberi kesempatan untuk bereksplorasi secara mandiri."
+    ],
+    "col": [
+      "menutrisi tubuh",
+      "menutrisi kulit",
+      "memupuk rasa ingin tahu"
+    ],
+    "tip": "Bisa berarti memberi gizi, bisa juga kiasan untuk memupuk harapan atau rasa ingin tahu."
+  },
+  "ailment": {
+    "src": "8f909360fc59",
+    "senses": [
+      "penyakit ringan; gangguan kesehatan"
+    ],
+    "ex": [
+      "Apoteker menyarankan obat untuk gangguan lambungku.",
+      "Menangani penyakit ringan di klinik setempat dapat mengurangi beban rumah sakit dan meningkatkan akses ke layanan kesehatan."
+    ],
+    "col": [
+      "penyakit ringan",
+      "penyakit yang umum",
+      "mengobati penyakit"
+    ],
+    "tip": "Kata benda yang dapat dihitung, biasanya untuk penyakit yang tidak serius dan sering didahului minor."
+  },
+  "withstand": {
+    "src": "d8ea3cc67721",
+    "senses": [
+      "tahan terhadap; mampu menahan"
+    ],
+    "ex": [
+      "Sepatu bot ini tahan terhadap hujan, lumpur, dan jalanan yang kasar.",
+      "Infrastruktur pesisir harus dirancang agar mampu menahan badai yang lebih kuat seiring perubahan iklim meningkatkan frekuensi cuaca ekstrem."
+    ],
+    "col": [
+      "menahan tekanan",
+      "tahan terhadap suhu ekstrem",
+      "mampu menahan angin kencang"
+    ],
+    "tip": "Bentuk lampau dan past participle-nya withstood. Objek langsung mengikutinya tanpa preposisi."
+  },
+  "plausible": {
+    "src": "e50f80361297",
+    "senses": [
+      "masuk akal; dapat dipercaya"
+    ],
+    "ex": [
+      "Penjelasannya terdengar masuk akal, tetapi aku tetap memeriksanya.",
+      "Meskipun kerja jarak jauh menawarkan solusi yang masuk akal untuk kemacetan, dampak jangka panjangnya masih perlu diteliti lebih lanjut."
+    ],
+    "col": [
+      "penjelasan yang masuk akal",
+      "alasan yang terdengar meyakinkan",
+      "solusi yang masuk akal"
+    ],
+    "tip": "Plausible berarti terdengar masuk akal, tetapi belum tentu benar dan tidak selalu menyiratkan kebohongan."
+  },
+  "ingenuity": {
+    "src": "1efb761fea84",
+    "senses": [
+      "kecerdikan; daya cipta"
+    ],
+    "ex": [
+      "Dengan sedikit kecerdikan, Lina mengubah peti-peti tua menjadi rak.",
+      "Kecerdikan manusia dapat membantu masyarakat mengembangkan solusi terjangkau bagi kekurangan air dengan memanfaatkan bahan yang tersedia di daerah setempat."
+    ],
+    "col": [
+      "daya cipta manusia",
+      "menunjukkan kecerdikan",
+      "pencapaian yang penuh kecerdikan"
+    ],
+    "tip": "Kata sifatnya ingenious 'cerdik'. Jangan tertukar dengan ingenuous yang berarti 'lugu, polos'."
+  },
+  "solidarity": {
+    "src": "97e2dd818458",
+    "senses": [
+      "solidaritas; kesetiakawanan"
+    ],
+    "ex": [
+      "Para tetangga menunjukkan solidaritas dengan bersama-sama memperbaiki taman bermain yang rusak.",
+      "Proyek komunitas dapat memperkuat solidaritas sosial dengan menyatukan warga dari berbagai latar belakang untuk memecahkan masalah bersama."
+    ],
+    "col": [
+      "menunjukkan solidaritas kepada",
+      "sebagai wujud solidaritas dengan",
+      "solidaritas sosial"
+    ],
+    "tip": "Sering diikuti with untuk menyebut orang atau kelompok yang didukung, misalnya in solidarity with."
+  },
+  "sectional": {
+    "src": "f01d068cadd8",
+    "senses": [
+      "modular; terdiri atas bagian yang bisa digabung",
+      "golongan; sektoral"
+    ],
+    "ex": [
+      "Kami menata ulang sofa modular kami agar menghadap ke jendela.",
+      "Pemerintah hendaknya menyeimbangkan kepentingan golongan dengan kebutuhan masyarakat yang lebih luas saat merancang kebijakan publik."
+    ],
+    "col": [
+      "sofa modular",
+      "perabot modular",
+      "kepentingan golongan",
+      "tampak potongan"
+    ],
+    "tip": "Untuk perabot, artinya bisa dibongkar pasang per bagian. Sectional interests berarti kepentingan kelompok tertentu."
+  },
+  "regeneration": {
+    "src": "5193bbfc0eb4",
+    "senses": [
+      "revitalisasi; peremajaan",
+      "regenerasi (jaringan tubuh)"
+    ],
+    "ex": [
+      "Revitalisasi lingkungan itu menghadirkan toko-toko baru di jalan kami.",
+      "Peremajaan kota dapat menciptakan lapangan kerja, tetapi kenaikan harga sewa bisa memaksa warga lama meninggalkan lingkungan mereka."
+    ],
+    "col": [
+      "peremajaan kota",
+      "pemulihan ekonomi",
+      "regenerasi jaringan"
+    ],
+    "tip": "Dalam topik perkotaan artinya revitalisasi kawasan yang merosot. Dalam biologi artinya pertumbuhan kembali jaringan."
+  },
+  "defiant": {
+    "src": "635ed5736e85",
+    "senses": [
+      "membangkang; menentang"
+    ],
+    "ex": [
+      "Anak yang membangkang itu melipat tangannya dan menolak pergi.",
+      "Warga tetap menentang ketika pejabat mengusulkan penutupan balai warga, dan mereka menggelar pertemuan damai untuk menolak keputusan tersebut."
+    ],
+    "col": [
+      "sikap membangkang",
+      "tetap menentang",
+      "isyarat perlawanan"
+    ],
+    "tip": "Intinya menolak patuh pada orang atau otoritas secara terbuka, bukan sekadar berkata kasar. Kata kerjanya defy."
+  },
+  "mane": {
+    "src": "faa893a61499",
+    "senses": [
+      "surai",
+      "rambut panjang dan lebat"
+    ],
+    "ex": [
+      "Dia menyikat surai kuda poni itu dengan lembut sebelum mereka berkuda.",
+      "Surai singa jantan dapat memberi peneliti petunjuk tentang kesehatan dan kondisi fisiknya."
+    ],
+    "col": [
+      "surai singa",
+      "surai kuda",
+      "surai yang lebat",
+      "rambut panjang yang lebat"
+    ],
+    "tip": "Pelafalan mane sama dengan main. Mane berarti surai atau rambut panjang yang lebat."
+  },
+  "tonic": {
+    "src": "d403245557b5",
+    "senses": [
+      "tonik; obat penguat",
+      "penyegar semangat",
+      "air tonik"
+    ],
+    "ex": [
+      "Apoteker menyarankan tonik untuk rasa lelahku yang tak kunjung hilang.",
+      "Akses rutin ke ruang hijau dapat menjadi penyegar semangat bagi warga yang menghadapi tekanan hidup di kota."
+    ],
+    "col": [
+      "tonik herbal",
+      "penyegar pikiran",
+      "air tonik"
+    ],
+    "tip": "Dalam arti kiasan, sering dipakai pola a tonic for untuk sesuatu yang membangkitkan semangat."
+  },
+  "majesty": {
+    "src": "82024cf6572a",
+    "senses": [
+      "keagungan; kemegahan",
+      "Yang Mulia (sebutan untuk raja atau ratu)"
+    ],
+    "ex": [
+      "Kami berdiri terdiam, terpukau oleh keagungan pegunungan itu.",
+      "Wisatawan yang tertarik pada kemegahan kuil-kuil kuno dapat mendatangkan pendapatan bagi proyek pelestarian setempat."
+    ],
+    "col": [
+      "keagungan alam",
+      "Yang Mulia (sapaan langsung)",
+      "Sri Baginda Raja"
+    ],
+    "tip": "Sebagai gelar, huruf awalnya kapital. Pakai Your Majesty saat menyapa langsung, His atau Her Majesty saat membicarakannya."
+  },
+  "stirring": {
+    "src": "e3c78e3c10da",
+    "senses": [
+      "menggugah; membangkitkan semangat",
+      "tanda awal; benih (perasaan atau gagasan)"
+    ],
+    "ex": [
+      "Orkestra itu menutup konser dengan sebuah mars yang membangkitkan semangat.",
+      "Pidato yang menggugah dapat menginspirasi aksi masyarakat, tetapi perubahan yang bertahan lama juga memerlukan dukungan praktis dan dana yang memadai."
+    ],
+    "col": [
+      "pidato yang menggugah",
+      "pertunjukan yang menggugah",
+      "benih-benih awal harapan"
+    ],
+    "tip": "Sebagai kata benda bermakna tanda awal, sering berbentuk jamak, misalnya stirrings of hope."
+  },
+  "condemnation": {
+    "src": "f81d7fa21665",
+    "senses": [
+      "kecaman; kutukan",
+      "vonis hukuman; pernyataan tidak layak pakai"
+    ],
+    "ex": [
+      "Ucapannya yang kejam menuai kecaman dari semua orang saat makan malam.",
+      "Perusakan hutan lindung telah menuai kecaman luas dari kelompok lingkungan dan masyarakat setempat."
+    ],
+    "col": [
+      "kecaman luas",
+      "kecaman keras",
+      "menuai kecaman",
+      "kecaman terhadap kekerasan"
+    ],
+    "tip": "Sering dipakai dalam pola condemnation of sesuatu. Nadanya jauh lebih keras daripada criticism."
+  },
+  "ensue": {
+    "src": "dda2091f00c8",
+    "senses": [
+      "menyusul; terjadi sebagai akibat"
+    ],
+    "ex": [
+      "Diskusi seru pun menyusul setelah makan malam di rumah kami.",
+      "Jika layanan publik gagal memenuhi permintaan yang terus meningkat, ketidakpuasan yang meluas dapat timbul di kalangan warga setempat."
+    ],
+    "col": [
+      "kekacauan pun terjadi",
+      "perdebatan pun menyusul",
+      "timbul akibat"
+    ],
+    "tip": "Kata formal dan tidak memakai objek langsung. Jangan tertukar dengan pursue 'mengejar'."
+  },
+  "meteorology": {
+    "src": "bf48f52c62da",
+    "senses": [
+      "meteorologi"
+    ],
+    "ex": [
+      "Kakak perempuanku belajar meteorologi dan senang mengamati awan badai.",
+      "Kemajuan meteorologi memungkinkan masyarakat pesisir bersiap lebih efektif menghadapi badai dahsyat dan banjir."
+    ],
+    "col": [
+      "mempelajari meteorologi",
+      "gelar di bidang meteorologi",
+      "kemajuan meteorologi"
+    ],
+    "tip": "Umumnya tidak dapat dihitung. Ini ilmu tentang cuaca dan atmosfer, bukan tentang meteor."
+  },
+  "warrant": {
+    "src": "92869566b92f",
+    "senses": [
+      "surat perintah (penggeledahan atau penangkapan)",
+      "membenarkan; membuat perlu dilakukan",
+      "alasan yang kuat; dasar pembenaran"
+    ],
+    "ex": [
+      "Para petugas memperoleh surat perintah sebelum menggeledah apartemen itu.",
+      "Potensi risiko lingkungan tersebut membuat penyelidikan lebih lanjut perlu dilakukan sebelum pemerintah menyetujui pembangunan fasilitas industri baru itu."
+    ],
+    "col": [
+      "surat perintah penggeledahan",
+      "surat perintah penangkapan",
+      "perlu diselidiki lebih lanjut",
+      "tanpa alasan yang sah"
+    ],
+    "tip": "Sebagai kata kerja, artinya membuat sesuatu layak atau perlu dilakukan, misalnya warrant attention 'patut diperhatikan'."
+  },
+  "panoramic": {
+    "src": "9f4df7106461",
+    "senses": [
+      "panoramik; berpemandangan luas"
+    ],
+    "ex": [
+      "Balkon kami menyuguhkan pemandangan luas ke arah pelabuhan.",
+      "Hotel dengan pemandangan pesisir yang luas dapat menarik wisatawan, tetapi juga menambah tekanan pada lingkungan laut yang rentan."
+    ],
+    "col": [
+      "pemandangan yang luas",
+      "foto panorama",
+      "jendela panorama"
+    ],
+    "tip": "Sering menerangkan view untuk menekankan pemandangan sekitar yang luas. Kata bendanya panorama."
+  },
+  "martial": {
+    "src": "2b11cbadbee0",
+    "senses": [
+      "militer; berkaitan dengan perang"
+    ],
+    "ex": [
+      "Band itu memainkan musik militer saat para prajurit berbaris lewat.",
+      "Meskipun seni bela diri berawal dari teknik bertarung, kini banyak orang berlatih demi kebugaran dan disiplin diri."
+    ],
+    "col": [
+      "seni bela diri",
+      "darurat militer",
+      "musik militer"
+    ],
+    "tip": "Jangan tertukar: martial berarti 'berkaitan dengan militer atau perang', sedangkan marital berarti 'berkaitan dengan pernikahan'."
+  },
+  "navigable": {
+    "src": "50a64b58fcfa",
+    "senses": [
+      "dapat dilayari",
+      "mudah dinavigasi; dapat dilalui"
+    ],
+    "ex": [
+      "Sungai itu hanya dapat dilayari saat musim hujan.",
+      "Situs web yang tertata jelas dan mudah dinavigasi dapat meningkatkan akses ke layanan publik yang penting."
+    ],
+    "col": [
+      "sungai yang dapat dilayari",
+      "jalur air yang dapat dilayari",
+      "situs web yang mudah dinavigasi"
+    ],
+    "tip": "Sering dipakai untuk sungai atau jalur air. Untuk kapal yang 'laik laut', gunakan seaworthy."
+  },
+  "reap": {
+    "src": "9d66d4104884",
+    "senses": [
+      "menuai (hasil); memperoleh",
+      "memanen; menuai"
+    ],
+    "ex": [
+      "Setelah berbulan-bulan berlatih, dia akhirnya menuai hasilnya.",
+      "Negara yang konsisten berinvestasi dalam pendidikan anak usia dini sering kali menuai manfaat ekonomi dan sosial jangka panjang."
+    ],
+    "col": [
+      "menuai manfaat",
+      "menuai hasil jerih payah",
+      "memanen hasil tanaman"
+    ],
+    "tip": "Dalam makna kiasan, sering dipakai bersama benefits atau rewards, yaitu hasil yang diperoleh dari usaha sebelumnya."
+  },
+  "ore": {
+    "src": "efc127463a8e",
+    "senses": [
+      "bijih"
+    ],
+    "ex": [
+      "Truk itu mengangkut bijih besi menyusuri jalan yang berdebu.",
+      "Mengekstraksi logam dari bijih memerlukan banyak energi dan dapat menimbulkan kerusakan serius pada ekosistem di sekitarnya."
+    ],
+    "col": [
+      "bijih besi",
+      "bijih tembaga",
+      "endapan bijih",
+      "mengekstraksi logam dari bijih"
+    ],
+    "tip": "Ore adalah batuan yang mengandung logam atau zat berharga yang bisa diekstraksi, bukan logamnya (metal)."
+  },
+  "colonial": {
+    "src": "7645bc7bdfd8",
+    "senses": [
+      "kolonial"
+    ],
+    "ex": [
+      "Pemandu kami menunjukkan beberapa bangunan dari masa kolonial.",
+      "Pemerintahan kolonial sering mengubah ekonomi lokal dengan mengarahkan produksi pertanian untuk memenuhi kebutuhan pasar yang jauh."
+    ],
+    "col": [
+      "pemerintahan kolonial",
+      "masa kolonial",
+      "kekuatan kolonial",
+      "warisan kolonial"
+    ],
+    "tip": "Colonial adalah kata sifat, sedangkan colony adalah kata benda yang berarti 'koloni'."
+  },
+  "encircle": {
+    "src": "34c29fc27b9c",
+    "senses": [
+      "mengelilingi; mengepung"
+    ],
+    "ex": [
+      "Pohon-pohon tinggi mengelilingi kolam kecil di belakang rumah kami.",
+      "Sabuk hijau yang mengelilingi kawasan perkotaan dapat melindungi habitat satwa liar dan membatasi pembangunan yang tak terkendali."
+    ],
+    "col": [
+      "dikelilingi pegunungan",
+      "mengelilingi kota",
+      "mengelilingi dengan pagar"
+    ],
+    "tip": "Kata kerja transitif, jadi langsung diikuti objek. Bentuk pasif 'dikelilingi oleh' lazim dinyatakan dengan be encircled by."
+  },
+  "pending": {
+    "src": "44ae8512cace",
+    "senses": [
+      "tertunda; belum diputuskan",
+      "sambil menunggu; sampai"
+    ],
+    "ex": [
+      "Permohonan kami masih diproses, jadi kami belum bisa memesan tiket pesawat.",
+      "Pembangunan harus tetap dihentikan sambil menunggu penilaian menyeluruh atas potensi dampaknya terhadap lingkungan sekitar."
+    ],
+    "col": [
+      "menunggu persetujuan",
+      "permohonan yang masih diproses",
+      "menunggu penyelidikan"
+    ],
+    "tip": "Intinya belum diputuskan atau belum selesai, bukan 'mendesak' (urgent). Sebagai preposisi, langsung diikuti kata benda: pending approval."
+  },
+  "console": {
+    "src": "bf78bd56d868",
+    "senses": [
+      "menghibur (orang yang sedih)",
+      "panel kendali; konsol (gim)"
+    ],
+    "ex": [
+      "Lena mencoba menghibur saudara laki-lakinya setelah timnya kalah.",
+      "Guru sebaiknya menghibur siswa yang kecewa sambil membantu mereka menyusun strategi praktis untuk meningkatkan prestasi akademik."
+    ],
+    "col": [
+      "menghibur seseorang",
+      "menghibur diri dengan",
+      "konsol gim",
+      "panel kendali"
+    ],
+    "tip": "Tekanan kata kerjanya di suku kedua, sedangkan kata bendanya di suku pertama: Inggris British /ˈkɒnsəʊl/."
+  },
+  "terminate": {
+    "src": "06c84bbea734",
+    "senses": [
+      "mengakhiri; berakhir",
+      "berakhir (di tujuan akhir)"
+    ],
+    "ex": [
+      "Kami memutuskan untuk mengakhiri keanggotaan pusat kebugaran kami bulan lalu.",
+      "Pemberi kerja tidak boleh memutus kontrak tanpa memberikan alasan yang jelas dan waktu yang cukup bagi pekerja untuk menanggapi."
+    ],
+    "col": [
+      "memutus kontrak",
+      "memutus hubungan kerja",
+      "berakhir di sebuah stasiun"
+    ],
+    "tip": "Kata formal yang bisa transitif maupun intransitif. Untuk kereta yang perjalanannya berakhir di suatu stasiun, pakai terminate at."
+  },
+  "specimen": {
+    "src": "682b458e5178",
+    "senses": [
+      "spesimen; contoh (untuk penelitian)",
+      "sampel (untuk tes medis)"
+    ],
+    "ex": [
+      "Museum itu menyimpan spesimen kupu-kupu ini di balik kaca.",
+      "Para peneliti memeriksa setiap spesimen tumbuhan untuk menilai pengaruh kekeringan berkepanjangan terhadap pertumbuhannya."
+    ],
+    "col": [
+      "mengambil spesimen",
+      "spesimen tumbuhan",
+      "sampel urine"
+    ],
+    "tip": "Specimen biasanya berarti contoh untuk diteliti atau diuji, bukan 'contoh' dalam arti umum (example)."
+  },
+  "ruthless": {
+    "src": "a7e8cc1a45d4",
+    "senses": [
+      "kejam; tanpa belas kasihan"
+    ],
+    "ex": [
+      "Pemilik rumah yang kejam itu mengusir keluarga tersebut tanpa peringatan apa pun.",
+      "Persaingan yang kejam dapat mendorong perusahaan memangkas biaya tenaga kerja dengan mengorbankan kesejahteraan karyawan."
+    ],
+    "col": [
+      "persaingan yang kejam",
+      "ambisi yang menghalalkan segala cara",
+      "pemimpin yang kejam"
+    ],
+    "tip": "Jauh lebih keras daripada strict 'ketat'. Ruthless menekankan sikap tak peduli pada kerugian orang lain demi mencapai tujuan."
+  },
+  "taxation": {
+    "src": "2adccabd0f4e",
+    "senses": [
+      "perpajakan; pemungutan pajak"
+    ],
+    "ex": [
+      "Pajak membantu membiayai sekolah dan jalan di daerah kita.",
+      "Perpajakan progresif dapat mengurangi ketimpangan pendapatan dengan mewajibkan warga yang lebih kaya menyumbangkan bagian penghasilan yang lebih besar."
+    ],
+    "col": [
+      "perpajakan progresif",
+      "pemungutan pajak langsung",
+      "pajak berganda",
+      "kebijakan perpajakan"
+    ],
+    "tip": "Taxation umumnya tidak dapat dihitung dan merujuk pada sistem atau proses pemungutan pajak. Untuk pajaknya sendiri, pakai tax."
+  },
+  "turbine": {
+    "src": "de616da234b5",
+    "senses": [
+      "turbin"
+    ],
+    "ex": [
+      "Kami memperhatikan turbin angin itu berputar pelan di atas ladang.",
+      "Pemasangan turbin angin lepas pantai dapat meningkatkan pembangkitan listrik terbarukan, meskipun potensi dampaknya terhadap ekosistem laut perlu dinilai dengan cermat."
+    ],
+    "col": [
+      "turbin angin",
+      "turbin uap",
+      "turbin gas",
+      "bilah turbin"
+    ],
+    "tip": "Tekanan ada di suku kata pertama. Wind turbine berarti 'turbin angin'."
+  },
+  "deficit": {
+    "src": "7cfbd376a03b",
+    "senses": [
+      "defisit",
+      "kekurangan"
+    ],
+    "ex": [
+      "Klub kami mengalami defisit setelah membeli peralatan baru.",
+      "Pemerintah dapat mengurangi defisit anggaran dengan menaikkan pajak, tetapi hal ini dapat memperlambat pertumbuhan ekonomi."
+    ],
+    "col": [
+      "defisit anggaran",
+      "defisit perdagangan",
+      "mengurangi defisit"
+    ],
+    "tip": "Bedakan deficit 'defisit, selisih kurang' dengan debt 'utang'."
+  },
+  "importation": {
+    "src": "739957c996dc",
+    "senses": [
+      "pengimporan; impor"
+    ],
+    "ex": [
+      "Pengimporan buah segar memerlukan pengaturan suhu yang cermat.",
+      "Pembatasan impor produk pertanian dapat melindungi petani lokal, tetapi menaikkan harga pangan bagi konsumen."
+    ],
+    "col": [
+      "pengimporan barang",
+      "membatasi impor",
+      "impor ilegal"
+    ],
+    "tip": "Kata yang agak formal, umumnya tidak dapat dihitung, dan sering muncul dalam pola the importation of."
+  },
+  "intent": {
+    "src": "30ca82647b47",
+    "senses": [
+      "niat; maksud",
+      "sangat fokus; penuh perhatian",
+      "bertekad; berniat kuat"
+    ],
+    "ex": [
+      "Niatku membantu, bukan menyela kamu.",
+      "Banyak pemerintah bertekad mengurangi kemacetan lalu lintas melalui investasi pada transportasi umum yang andal."
+    ],
+    "col": [
+      "dengan maksud untuk",
+      "bertekad melakukan sesuatu",
+      "tatapan penuh perhatian",
+      "pernyataan niat"
+    ],
+    "tip": "Intent on diikuti kata benda atau bentuk -ing dan berarti 'bertekad' atau 'sangat fokus pada'."
+  },
+  "arbitrary": {
+    "src": "625a120dc163",
+    "senses": [
+      "asal; tanpa dasar yang jelas",
+      "sewenang-wenang"
+    ],
+    "ex": [
+      "Pilihannya terasa asal saja: dia memilih tanpa melihat sama sekali.",
+      "Pembatasan penerimaan mahasiswa yang tanpa dasar jelas dapat menghalangi siswa yang mampu untuk mengenyam pendidikan dan dapat memperparah ketimpangan sosial yang ada."
+    ],
+    "col": [
+      "keputusan yang sewenang-wenang",
+      "batasan yang ditetapkan secara asal",
+      "kekuasaan yang sewenang-wenang"
+    ],
+    "tip": "Arbitrary menekankan tidak adanya alasan atau aturan yang jelas, bukan sekadar bebas memilih."
+  },
+  "recital": {
+    "src": "ee7f39a157c6",
+    "senses": [
+      "resital",
+      "uraian (fakta satu per satu)"
+    ],
+    "ex": [
+      "Resital piano pertamanya menarik penonton yang sedikit tetapi antusias.",
+      "Kesempatan rutin untuk menggelar resital dapat membantu siswa musik membangun kepercayaan diri dan meningkatkan keterampilan tampil."
+    ],
+    "col": [
+      "resital piano",
+      "menggelar resital",
+      "uraian fakta satu per satu"
+    ],
+    "tip": "Dalam konteks musik, recital biasanya pertunjukan solo atau kelompok kecil, bukan konser besar."
+  },
+  "limp": {
+    "src": "a9bff045ea5b",
+    "senses": [
+      "berjalan pincang; terpincang-pincang",
+      "kepincangan; jalan pincang",
+      "lemas; lunglai"
+    ],
+    "ex": [
+      "Aku terpaksa berjalan pincang ke rumah setelah pergelangan kakiku terkilir.",
+      "Atlet yang masih berjalan pincang setelah cedera sebaiknya menjalani pemeriksaan profesional sebelum kembali ke olahraga kompetitif."
+    ],
+    "col": [
+      "berjalan dengan pincang",
+      "bergerak maju dengan terpincang-pincang",
+      "menjadi lemas",
+      "jabat tangan yang lemah"
+    ],
+    "tip": "Sebagai kata kerja atau kata benda, limp berkaitan dengan jalan pincang. Sebagai kata sifat, artinya 'lemas' atau 'tidak kaku'."
+  },
+  "tropic": {
+    "src": "fb86e3ee03cf",
+    "senses": [
+      "garis balik (utara atau selatan)",
+      "daerah tropis"
+    ],
+    "ex": [
+      "Pemandu kami menunjuk garis balik utara pada bola dunia.",
+      "Masyarakat di daerah tropis sering bergantung pada curah hujan musiman untuk menopang pertanian dan menjaga pasokan air tawar yang andal."
+    ],
+    "col": [
+      "Garis Balik Utara",
+      "Garis Balik Selatan",
+      "di daerah tropis"
+    ],
+    "tip": "Untuk garis balik, pakai bentuk tunggal seperti Tropic of Cancer. Untuk daerah tropis, pakai the tropics."
+  }
+}
