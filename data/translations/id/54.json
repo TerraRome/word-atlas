@@ -1188,5 +1188,504 @@
       "air irigasi"
     ],
     "tip": "Biasanya kata benda tak terhitung; bentuk kata kerjanya adalah irrigate yang berarti 'mengairi'."
+  },
+  "designate": {
+    "src": "ec6534af0e70",
+    "senses": [
+      "menetapkan; menunjuk",
+      "menamai; menandai"
+    ],
+    "ex": [
+      "Kami menetapkan satu lemari khusus untuk semua perlengkapan bersih-bersih kami.",
+      "Pemerintah daerah sebaiknya menetapkan lebih banyak lahan perkotaan sebagai ruang hijau lindung untuk meningkatkan kualitas hidup warga."
+    ],
+    "col": [
+      "menunjuk seseorang sebagai",
+      "menetapkan suatu area untuk",
+      "tempat parkir khusus"
+    ],
+    "tip": "Pola designate A as B berarti 'menetapkan' atau 'menunjuk' A sebagai B."
+  },
+  "diminish": {
+    "src": "81ee029703e0",
+    "senses": [
+      "berkurang; melemah; mengurangi",
+      "meremehkan; merendahkan"
+    ],
+    "ex": [
+      "Rasa sakit di pergelangan kakiku perlahan berkurang semalaman.",
+      "Investasi pada transportasi umum yang andal dapat mengurangi ketergantungan pada mobil pribadi dan meningkatkan kualitas udara di kota-kota padat."
+    ],
+    "col": [
+      "berkurang secara signifikan",
+      "menurun tingkat kepentingannya",
+      "mengurangi dampak",
+      "hasil yang kian menurun"
+    ],
+    "tip": "Bisa transitif maupun intransitif: kepercayaan diri dapat berkurang atau dikurangi."
+  },
+  "midst": {
+    "src": "8aa9f4c81c10",
+    "senses": [
+      "tengah; tengah-tengah"
+    ],
+    "ex": [
+      "Kami menemukan taman yang tenang di tengah-tengah kota.",
+      "Di tengah pertumbuhan kota yang pesat, para perencana harus melestarikan ruang hijau yang mudah diakses warga."
+    ],
+    "col": [
+      "di tengah-tengah",
+      "di tengah-tengah kita"
+    ],
+    "tip": "Umumnya dipakai dalam frasa in the midst of yang berarti 'di tengah-tengah' tempat, kelompok, atau peristiwa."
+  },
+  "cosmos": {
+    "src": "7de6fa6f4767",
+    "senses": [
+      "kosmos; alam semesta"
+    ],
+    "ex": [
+      "Melihat lewat teleskop membuatku penasaran tentang alam semesta.",
+      "Mempelajari kosmos membantu ilmuwan meneliti bagaimana galaksi terbentuk dan bagaimana alam semesta berubah seiring waktu."
+    ],
+    "col": [
+      "menjelajahi kosmos",
+      "asal-usul alam semesta",
+      "luasnya alam semesta"
+    ],
+    "tip": "Biasanya didahului kata sandang the menjadi the cosmos saat merujuk pada alam semesta."
+  },
+  "lurk": {
+    "src": "b912eb141fbf",
+    "senses": [
+      "bersembunyi; mengendap-endap",
+      "mengintai (bahaya); tersembunyi"
+    ],
+    "ex": [
+      "Seekor kucing bersembunyi di balik sofa sambil mengawasi tali sepatuku.",
+      "Risiko keamanan bisa mengintai di balik perangkat lunak yang usang, sehingga pembaruan sistem secara rutin sangat penting untuk melindungi data pribadi."
+    ],
+    "col": [
+      "bersembunyi dalam bayang-bayang",
+      "tersembunyi di balik",
+      "bahaya mengintai"
+    ],
+    "tip": "Umumnya dipakai sebagai kata kerja intransitif dan sering bersubjek hal abstrak seperti bahaya atau risiko."
+  },
+  "enforce": {
+    "src": "a8d86a25d376",
+    "senses": [
+      "menegakkan; memberlakukan"
+    ],
+    "ex": [
+      "Petugas kolam renang menegakkan aturan ketat soal berlari di dalam ruangan.",
+      "Pemerintah harus menegakkan peraturan lingkungan secara konsisten jika ingin industri mengurangi polusi dan melindungi kesehatan masyarakat."
+    ],
+    "col": [
+      "menegakkan hukum",
+      "menegakkan peraturan",
+      "menegakkan dengan ketat"
+    ],
+    "tip": "enforce dipakai bersama hukum atau aturan; untuk 'memaksa' seseorang melakukan sesuatu, gunakan force."
+  },
+  "implicit": {
+    "src": "cc1c79241a5a",
+    "senses": [
+      "tersirat; implisit",
+      "melekat; terkandung",
+      "penuh; tanpa keraguan"
+    ],
+    "ex": [
+      "Senyum ramahnya merupakan ajakan tersirat untuk bergabung.",
+      "Banyak tempat kerja memiliki ekspektasi tersirat mengenai lembur, yang dapat membuat karyawan enggan pulang tepat waktu."
+    ],
+    "col": [
+      "kesepakatan tersirat",
+      "terkandung dalam",
+      "kepercayaan penuh",
+      "asumsi tersirat"
+    ],
+    "tip": "implicit berarti 'tersirat' atau tidak dinyatakan langsung, kebalikan dari explicit yang berarti 'tersurat' atau jelas."
+  },
+  "mediator": {
+    "src": "05d79da268fd",
+    "senses": [
+      "mediator; penengah"
+    ],
+    "ex": [
+      "Seorang penengah membantu tetangga kami menyelesaikan sengketa pagar kebun mereka.",
+      "Mediator independen dapat membantu pemberi kerja dan pekerja merundingkan kondisi kerja yang adil tanpa harus menempuh proses hukum yang panjang."
+    ],
+    "col": [
+      "mediator independen",
+      "bertindak sebagai penengah",
+      "menunjuk mediator"
+    ],
+    "tip": "mediator membantu kedua pihak mencapai kesepakatan dan biasanya tidak menjatuhkan putusan langsung."
+  },
+  "middleman": {
+    "src": "fdbee3093ca1",
+    "senses": [
+      "perantara; tengkulak"
+    ],
+    "ex": [
+      "Kami membeli langsung dari petani tanpa lewat perantara.",
+      "Platform daring memungkinkan produsen kecil menjangkau konsumen secara langsung, sehingga mengurangi ketergantungan pada perantara tradisional."
+    ],
+    "col": [
+      "memotong jalur perantara",
+      "bertindak sebagai perantara"
+    ],
+    "tip": "Bentuk jamaknya adalah middlemen; untuk istilah yang lebih netral dan formal, gunakan intermediary."
+  },
+  "sanction": {
+    "src": "738977a830bc",
+    "senses": [
+      "sanksi; hukuman",
+      "menyetujui; mengesahkan",
+      "menjatuhkan sanksi; menghukum"
+    ],
+    "ex": [
+      "Klub itu menjatuhkan sanksi karena pelanggaran aturannya.",
+      "Sanksi ekonomi dapat memengaruhi kebijakan pemerintah, tetapi juga dapat menimbulkan kesulitan bagi warga biasa."
+    ],
+    "col": [
+      "menjatuhkan sanksi kepada",
+      "mencabut sanksi",
+      "sanksi ekonomi",
+      "menyetujui usulan"
+    ],
+    "tip": "Hati-hati: sebagai kata kerja, sanction bisa berarti 'menjatuhkan sanksi' atau justru 'menyetujui', tergantung konteksnya."
+  },
+  "dagger": {
+    "src": "01725031c533",
+    "senses": [
+      "belati"
+    ],
+    "ex": [
+      "Sebilah belati kuno tersimpan di dalam lemari kaca museum.",
+      "Penemuan sebilah belati berhias memberikan bukti adanya keahlian pengolahan logam yang maju di permukiman kuno tersebut."
+    ],
+    "col": [
+      "belati upacara",
+      "belati bersarung",
+      "menatap tajam penuh amarah kepada seseorang"
+    ],
+    "tip": "Ungkapan look daggers at someone adalah idiom yang berarti 'menatap seseorang dengan sangat marah'."
+  },
+  "hydroelectric": {
+    "src": "31e27b45adf6",
+    "senses": [
+      "pembangkit listrik tenaga air; hidroelektrik"
+    ],
+    "ex": [
+      "Kami mengunjungi bendungan pembangkit listrik tenaga air saat liburan ke pegunungan.",
+      "Listrik tenaga air dapat mengurangi ketergantungan pada bahan bakar fosil, meskipun bendungan besar dapat mengganggu ekosistem sungai."
+    ],
+    "col": [
+      "listrik tenaga air",
+      "bendungan PLTA",
+      "pembangkit listrik tenaga air"
+    ],
+    "tip": "Sering dipasangkan dengan power atau power station; bentuk kata bendanya adalah hydroelectricity."
+  },
+  "persistence": {
+    "src": "89bb157769be",
+    "senses": [
+      "kegigihan; ketekunan",
+      "keberlangsungan; kelanggengan"
+    ],
+    "ex": [
+      "Setelah berminggu-minggu berlatih, kegigihannya akhirnya membuahkan hasil.",
+      "Keberlangsungan kemiskinan menunjukkan bahwa pertumbuhan ekonomi saja tidak dapat menjamin kondisi hidup yang lebih baik bagi setiap rumah tangga."
+    ],
+    "col": [
+      "menunjukkan kegigihan",
+      "kegigihan membuahkan hasil",
+      "keberlangsungan kemiskinan"
+    ],
+    "tip": "Bisa merujuk pada kegigihan seseorang maupun suatu masalah atau fenomena yang terus bertahan."
+  },
+  "ordinarily": {
+    "src": "3acf3b76709d",
+    "senses": [
+      "biasanya; lazimnya"
+    ],
+    "ex": [
+      "Kami biasanya makan di luar, tetapi hari ini hujan.",
+      "Perpustakaan umum biasanya menyediakan akses internet gratis, sehingga membantu warga yang tidak mampu berlangganan di rumah."
+    ],
+    "col": [
+      "biasanya akan",
+      "biasanya tersedia",
+      "berdomisili tetap"
+    ],
+    "tip": "ordinarily berarti 'biasanya' atau 'dalam keadaan normal', bukan untuk menyatakan perkiraan seperti 'mungkin'."
+  },
+  "instantaneous": {
+    "src": "88a7cd83da64",
+    "senses": [
+      "seketika; instan"
+    ],
+    "ex": [
+      "Rasa lega terasa hampir seketika begitu aku melepas sepatuku.",
+      "Jaringan komunikasi modern memungkinkan pertukaran informasi hampir seketika antarpeneliti yang bekerja di benua berbeda."
+    ],
+    "col": [
+      "respons seketika",
+      "komunikasi instan",
+      "hampir seketika"
+    ],
+    "tip": "Menekankan kejadian yang berlangsung langsung tanpa jeda, berbeda dengan simultaneous yang berarti 'bersamaan'."
+  },
+  "eclipse": {
+    "src": "50afc7564fed",
+    "senses": [
+      "gerhana",
+      "membayangi; melampaui"
+    ],
+    "ex": [
+      "Kami menonton gerhana bulan dari kebun kami tadi malam.",
+      "Investasi pada layanan digital dapat melampaui belanja infrastruktur tradisional seiring ekonomi semakin bergantung pada teknologi."
+    ],
+    "col": [
+      "gerhana matahari",
+      "gerhana bulan",
+      "gerhana total",
+      "melampaui pencapaian sebelumnya"
+    ],
+    "tip": "Gunakan solar eclipse untuk 'gerhana matahari' dan lunar eclipse untuk 'gerhana bulan'."
+  },
+  "reclaim": {
+    "src": "cc69e409471a",
+    "senses": [
+      "mengambil kembali; menuntut kembali",
+      "mereklamasi; membuka kembali (lahan)",
+      "mendaur ulang; memanfaatkan kembali"
+    ],
+    "ex": [
+      "Aku kembali ke stasiun untuk mengambil kembali koperku.",
+      "Kota-kota pesisir terkadang mereklamasi lahan dari laut untuk menyediakan ruang bagi perumahan dan transportasi."
+    ],
+    "col": [
+      "mengambil kembali barang hilang",
+      "mereklamasi lahan",
+      "memanfaatkan kembali bahan"
+    ],
+    "tip": "reclaim menekankan upaya mengambil kembali atau memulihkan sesuatu agar bisa dipakai lagi, bukan sekadar mengumpulkan."
+  },
+  "pertinent": {
+    "src": "c4e4dd76d5df",
+    "senses": [
+      "relevan; berkaitan langsung"
+    ],
+    "ex": [
+      "Lena mengajukan pertanyaan yang relevan tentang biaya perbaikan.",
+      "Bukti mengenai kualitas udara setempat sangat relevan dengan pembahasan perluasan jaringan transportasi umum."
+    ],
+    "col": [
+      "pertanyaan yang relevan",
+      "informasi yang relevan",
+      "relevan dengan"
+    ],
+    "tip": "Biasanya diikuti preposisi to (pertinent to) yang berarti 'relevan dengan' dan berkesan formal."
+  },
+  "snout": {
+    "src": "96a50fe0b7da",
+    "senses": [
+      "moncong"
+    ],
+    "ex": [
+      "Babi itu menjulurkan moncongnya melewati pagar kayu.",
+      "Moncong babi yang peka membantunya menemukan makanan di bawah tanah, mendukung perilaku mencari makan alaminya."
+    ],
+    "col": [
+      "moncong babi",
+      "moncong panjang",
+      "moncong runcing"
+    ],
+    "tip": "snout tidak hanya untuk babi, tetapi juga untuk hewan lain yang memiliki moncong menonjol seperti buaya atau anjing."
+  },
+  "gullible": {
+    "src": "a309aeac3bc9",
+    "senses": [
+      "mudah tertipu; mudah percaya"
+    ],
+    "ex": [
+      "Aku terlalu mudah percaya hingga memercayai ceritanya yang konyol.",
+      "Pengajaran literasi media dapat membantu konsumen yang mudah tertipu mengenali iklan menyesatkan dan membuat keputusan pembelian yang lebih bijak."
+    ],
+    "col": [
+      "konsumen yang mudah tertipu",
+      "cukup mudah tertipu hingga percaya",
+      "tampak mudah tertipu"
+    ],
+    "tip": "Berkonotasi negatif karena menekankan sifat terlalu mudah memercayai kebohongan, bukan berarti 'baik hati'."
+  },
+  "scalpel": {
+    "src": "f6fb55d64e8b",
+    "senses": [
+      "pisau bedah"
+    ],
+    "ex": [
+      "Dokter bedah itu meletakkan pisau bedah di atas baki yang bersih.",
+      "Mahasiswa kedokteran berlatih menggunakan pisau bedah pada jaringan buatan sebelum mengembangkan keterampilan bedah yang lebih lanjut."
+    ],
+    "col": [
+      "pisau bedah operasi",
+      "mata pisau bedah",
+      "pisau bedah sekali pakai"
+    ],
+    "tip": "Kata benda yang dapat dihitung, merujuk pada pisau kecil dan sangat tajam untuk operasi atau pembedahan."
+  },
+  "sermon": {
+    "src": "b3df28fc68c0",
+    "senses": [
+      "khotbah",
+      "ceramah (yang menggurui); nasihat panjang"
+    ],
+    "ex": [
+      "Khotbah itu mendorong semua orang untuk membantu tetangga mereka.",
+      "Khotbah dapat mempererat ikatan komunitas dengan mendorong pendengar untuk membantu kelompok rentan dan berpartisipasi dalam kegiatan setempat."
+    ],
+    "col": [
+      "menyampaikan khotbah",
+      "khotbah tentang kebaikan",
+      "berkhotbah"
+    ],
+    "tip": "Arti utamanya adalah 'khotbah' keagamaan; saat dipakai secara kiasan untuk 'ceramah', biasanya bernada kesal atau menyindir."
+  },
+  "whereby": {
+    "src": "4ee5defbec78",
+    "senses": [
+      "yang melaluinya; yang dengan itu"
+    ],
+    "ex": [
+      "Kami punya kesepakatan yang melaluinya kami berbagi tugas memasak.",
+      "Sekolah dapat menerapkan sistem yang melaluinya siswa yang lebih tua memberikan bantuan akademik kepada siswa yang lebih muda setelah jam pelajaran."
+    ],
+    "col": [
+      "sistem yang melaluinya",
+      "proses yang melaluinya",
+      "kesepakatan yang melaluinya"
+    ],
+    "tip": "Kata keterangan penghubung formal yang setara dengan by which, sering muncul setelah kata benda seperti system, process, atau arrangement."
+  },
+  "curb": {
+    "src": "d42a1cb36407",
+    "senses": [
+      "mengendalikan; mengekang; membatasi",
+      "batasan; pengekangan",
+      "tepi trotoar"
+    ],
+    "ex": [
+      "Aku berusaha mengendalikan pengeluaranku dengan memasak di rumah.",
+      "Kota-kota dapat mengendalikan polusi udara dengan memperbaiki transportasi umum dan mendorong warga untuk bersepeda."
+    ],
+    "col": [
+      "mengendalikan pengeluaran",
+      "mengendalikan inflasi",
+      "batasan terhadap emisi"
+    ],
+    "tip": "Sebagai kata kerja berarti 'mengendalikan' atau 'membatasi'; untuk arti 'tepi trotoar', ejaan Inggris Britania adalah kerb."
+  },
+  "infinity": {
+    "src": "25f9e8b8a090",
+    "senses": [
+      "ketidakterbatasan; ketakterhinggaan",
+      "tak hingga"
+    ],
+    "ex": [
+      "Gurun itu tampak membentang menuju ketidakterbatasan.",
+      "Konsep tak hingga memungkinkan matematikawan meneliti besaran yang melampaui batas pengukuran biasa."
+    ],
+    "col": [
+      "membentang tanpa batas",
+      "mendekati tak hingga",
+      "kemungkinan yang tak terbatas"
+    ],
+    "tip": "Berarti 'tak terbatas' atau 'tak hingga', bukan sekadar 'sangat banyak'; dalam matematika sering dipakai dalam frasa approach infinity."
+  },
+  "infer": {
+    "src": "de3bb81a95c5",
+    "senses": [
+      "menyimpulkan; menduga (dari bukti)"
+    ],
+    "ex": [
+      "Dari sepatunya yang berlumpur, aku menyimpulkan dia baru saja berkebun.",
+      "Peneliti tidak dapat menyimpulkan bahwa kelas yang lebih kecil meningkatkan hasil belajar tanpa memeriksa faktor lain yang memengaruhi kinerja siswa."
+    ],
+    "col": [
+      "menyimpulkan dari bukti",
+      "menyimpulkan bahwa",
+      "menyimpulkan secara masuk akal"
+    ],
+    "tip": "Jangan tertukar dengan imply: infer adalah 'menyimpulkan' oleh pendengar atau pembaca, sedangkan imply adalah 'menyiratkan' oleh pembicara."
+  },
+  "elated": {
+    "src": "cab628e7ba9c",
+    "senses": [
+      "sangat gembira; girang sekali"
+    ],
+    "ex": [
+      "Lina sangat gembira saat akhirnya lulus ujian mengemudi.",
+      "Lulusan baru mungkin merasa sangat gembira setelah mendapatkan pekerjaan pertama, meskipun menyesuaikan diri dengan tuntutan tempat kerja bisa menjadi tantangan."
+    ],
+    "col": [
+      "merasa sangat gembira",
+      "sangat gembira mendengar kabar itu",
+      "sangat gembira atas keberhasilan"
+    ],
+    "tip": "Lebih kuat daripada happy, biasanya dipakai setelah meraih keberhasilan atau menerima kabar baik. Sering diikuti preposisi at atau by."
+  },
+  "solvency": {
+    "src": "3d0d73d2a345",
+    "senses": [
+      "solvabilitas; kemampuan membayar utang"
+    ],
+    "ex": [
+      "Akuntan itu memeriksa solvabilitas perusahaan sebelum menyetujui pembelian tersebut.",
+      "Regulasi keuangan yang lebih ketat dapat melindungi solvabilitas bank dan mengurangi risiko krisis ekonomi yang lebih luas."
+    ],
+    "col": [
+      "menjaga solvabilitas",
+      "solvabilitas keuangan",
+      "persyaratan solvabilitas"
+    ],
+    "tip": "Merujuk pada kemampuan melunasi seluruh utang, bukan kemampuan menghasilkan laba. Kata benda ini tidak dapat dihitung."
+  },
+  "alpine": {
+    "src": "5b57c8f97462",
+    "senses": [
+      "pegunungan tinggi; khas Pegunungan Alpen"
+    ],
+    "ex": [
+      "Bunga-bunga pegunungan tinggi yang mungil tumbuh di antara bebatuan di tepi jalan setapak.",
+      "Kenaikan suhu mengancam ekosistem pegunungan tinggi dengan mengurangi tutupan salju dan memaksa spesies gunung berpindah ke tempat yang lebih tinggi."
+    ],
+    "col": [
+      "tumbuhan pegunungan tinggi",
+      "padang rumput pegunungan tinggi",
+      "ski alpen",
+      "ekosistem pegunungan tinggi"
+    ],
+    "tip": "Ditulis huruf kecil jika merujuk pada pegunungan tinggi secara umum, dan sering ditulis kapital Alpine jika khusus merujuk pada Pegunungan Alpen."
+  },
+  "consignment": {
+    "src": "8f116f126cce",
+    "senses": [
+      "kiriman barang",
+      "konsinyasi; titip jual"
+    ],
+    "ex": [
+      "Satu kiriman barang berupa jeruk segar baru tiba di toko.",
+      "Keterlambatan pemeriksaan satu kiriman barang peralatan medis dapat mengganggu layanan penting di komunitas terpencil."
+    ],
+    "col": [
+      "satu kiriman barang",
+      "menerima kiriman barang",
+      "secara konsinyasi"
+    ],
+    "tip": "Frasa on consignment berarti 'secara konsinyasi' atau titip jual, yaitu penjual baru membayar pemasok setelah barang terjual."
   }
 }

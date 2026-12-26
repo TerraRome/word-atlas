@@ -1,4 +1,526 @@
 {
+  "witty": {
+    "src": "b5f9601b0876",
+    "senses": [
+      "jenaka; cerdas dan lucu"
+    ],
+    "ex": [
+      "Balasannya yang jenaka membuat semua orang di meja tertawa.",
+      "Presentasi yang jenaka dapat menarik perhatian siswa, asalkan humor mendukung pelajaran dan tidak mengalihkan fokus."
+    ],
+    "col": [
+      "komentar yang jenaka",
+      "balasan yang jenaka",
+      "dialog yang jenaka"
+    ],
+    "tip": "witty menekankan kelucuan yang cerdas dalam pilihan kata, bukan sekadar lucu seperti funny."
+  },
+  "veto": {
+    "src": "7b510ae354d3",
+    "senses": [
+      "hak veto; veto",
+      "memveto; menolak secara resmi"
+    ],
+    "ex": [
+      "Ketua klub itu menggunakan hak vetonya untuk menghentikan pembelian tersebut.",
+      "Memberikan hak veto kepada setiap anggota dapat melindungi kepentingan minoritas, tetapi juga dapat menunda keputusan bersama yang mendesak."
+    ],
+    "col": [
+      "hak veto",
+      "menggunakan hak veto",
+      "memveto usulan",
+      "membatalkan veto"
+    ],
+    "tip": "Bentuk jamak kata bendanya adalah vetoes, sedangkan bentuk lampau kata kerjanya adalah vetoed."
+  },
+  "wail": {
+    "src": "0a4f75e84ac4",
+    "senses": [
+      "meratap; meraung",
+      "ratapan; raungan"
+    ],
+    "ex": [
+      "Bayi itu mulai meraung ketika mainannya jatuh.",
+      "Warga mendengar sirene meraung sepanjang malam saat tim darurat menangani banjir parah tersebut."
+    ],
+    "col": [
+      "meraung kesakitan",
+      "ratapan yang melengking",
+      "raungan sirene"
+    ],
+    "tip": "Menekankan tangisan panjang dan melengking karena sedih atau sakit; juga sering dipakai untuk menggambarkan bunyi sirene."
+  },
+  "adverbial": {
+    "src": "3c504886fa91",
+    "senses": [
+      "bersifat keterangan; adverbial",
+      "keterangan (tata bahasa)"
+    ],
+    "ex": [
+      "Guru kami menjelaskan frasa keterangan dengan contoh sehari-hari yang sederhana.",
+      "Memahami klausa keterangan membantu pembelajar bahasa menyatakan hubungan antarperistiwa secara lebih tepat dalam tulisan akademik."
+    ],
+    "col": [
+      "frasa keterangan",
+      "klausa keterangan",
+      "pewatas keterangan"
+    ],
+    "tip": "adverb adalah kelas kata (kata keterangan), sedangkan adverbial merujuk pada fungsi keterangan yang bisa berupa kata, frasa, atau klausa."
+  },
+  "bust": {
+    "src": "6705bd587e9f",
+    "senses": [
+      "patung dada",
+      "dada wanita; lingkar dada"
+    ],
+    "ex": [
+      "Sebuah patung dada dari marmer berdiri di samping pintu masuk museum.",
+      "Memajang patung dada seniman setempat dapat membantu museum menghubungkan pengunjung dengan sejarah budaya komunitasnya."
+    ],
+    "col": [
+      "patung dada marmer",
+      "patung dada perunggu",
+      "ukuran lingkar dada"
+    ],
+    "tip": "Sebagai kata benda yang dapat dihitung, bust merujuk pada patung yang hanya menampilkan kepala, bahu, dan dada atas."
+  },
+  "syndrome": {
+    "src": "7f711d56df6d",
+    "senses": [
+      "sindrom"
+    ],
+    "ex": [
+      "Dokter itu menjelaskan bagaimana sindrom tersebut memengaruhi tidur.",
+      "Pengenalan dini terhadap suatu sindrom dapat membantu tenaga kesehatan memberikan dukungan yang tepat dan mengelola gejala secara lebih efektif."
+    ],
+    "col": [
+      "sindrom kelelahan kronis",
+      "sindrom iritasi usus",
+      "sindrom metabolik"
+    ],
+    "tip": "syndrome berarti 'kumpulan gejala' yang muncul bersamaan, berbeda dari symptom yang berarti satu gejala saja."
+  },
+  "platypus": {
+    "src": "243f3005616d",
+    "senses": [
+      "platipus"
+    ],
+    "ex": [
+      "Kami menyaksikan seekor platipus berenang tenang di dekat tepi sungai.",
+      "Melindungi sungai dari pencemaran sangat penting bagi kelangsungan hidup platipus dan hewan air tawar lainnya."
+    ],
+    "col": [
+      "platipus",
+      "habitat platipus"
+    ],
+    "tip": "Meskipun bertelur, platypus tetap termasuk hewan mamalia; bentuk jamaknya platypuses."
+  },
+  "converse": {
+    "src": "8ba0dca02458",
+    "senses": [
+      "berbincang; bercakap-cakap"
+    ],
+    "ex": [
+      "Kami berbincang pelan sambil menunggu kereta.",
+      "Program pertukaran bahasa memungkinkan siswa bercakap-cakap dengan penutur asli dan membangun kepercayaan diri dalam situasi sosial yang belum akrab."
+    ],
+    "col": [
+      "berbincang dengan seseorang",
+      "bercakap-cakap dalam bahasa Inggris",
+      "berbincang tentang suatu topik"
+    ],
+    "tip": "Sebagai kata kerja, tekanan bunyinya di suku kata kedua (con-VERSE); sebagai kata benda yang berarti 'kebalikan', tekanannya di suku kata pertama (CON-verse)."
+  },
+  "execution": {
+    "src": "3eacd1453f88",
+    "senses": [
+      "pelaksanaan; eksekusi",
+      "eksekusi mati; pelaksanaan hukuman mati",
+      "penyajian; penampilan (keterampilan)"
+    ],
+    "ex": [
+      "Rencana piknik itu sederhana, tetapi pelaksanaannya ternyata rumit.",
+      "Pelaksanaan kebijakan lingkungan yang berhasil memerlukan pendanaan yang memadai, tanggung jawab yang jelas, serta pemantauan konsisten oleh otoritas publik."
+    ],
+    "col": [
+      "pelaksanaan rencana",
+      "penyajian yang sempurna",
+      "penangguhan eksekusi mati"
+    ],
+    "tip": "execution bisa berarti 'pelaksanaan rencana' maupun 'hukuman mati', jadi perhatikan konteks kalimatnya."
+  },
+  "doubtless": {
+    "src": "e51306ec1e7f",
+    "senses": [
+      "hampir pasti; tentu saja"
+    ],
+    "ex": [
+      "Kamu pasti merasa lapar setelah berjalan sejauh itu.",
+      "Peningkatan transportasi umum hampir pasti akan menguntungkan para komuter, meskipun pembangunannya dapat menimbulkan gangguan sementara."
+    ],
+    "col": [
+      "hampir pasti akan",
+      "hampir pasti akan",
+      "hampir pasti menyadari"
+    ],
+    "tip": "Meski mengandung akhiran less, doubtless biasanya menyatakan dugaan yang sangat kuat, bukan kepastian mutlak."
+  },
+  "inference": {
+    "src": "785a95276976",
+    "senses": [
+      "simpulan; inferensi"
+    ],
+    "ex": [
+      "Sepatu botnya yang berlumpur mendukung simpulanku tentang jalan paginya.",
+      "Peneliti hendaknya menghindari penarikan simpulan yang pasti dari sampel kecil tanpa mempertimbangkan penjelasan alternatif."
+    ],
+    "col": [
+      "menarik simpulan",
+      "simpulan yang masuk akal",
+      "simpulan berdasarkan bukti"
+    ],
+    "tip": "Sering dipakai dalam frasa draw an inference from untuk menyatakan simpulan yang ditarik dari bukti, bukan dari pernyataan langsung."
+  },
+  "alleviate": {
+    "src": "5db103c760ef",
+    "senses": [
+      "meringankan; meredakan"
+    ],
+    "ex": [
+      "Mandi air hangat membantu meredakan pegal di bahuku.",
+      "Memperluas perumahan terjangkau dapat meringankan tekanan pada keluarga berpenghasilan rendah dan mengurangi risiko tunawisma."
+    ],
+    "col": [
+      "meredakan rasa sakit",
+      "meringankan kemiskinan",
+      "meringankan tekanan",
+      "meredakan gejala"
+    ],
+    "tip": "Langsung diikuti objek berupa rasa sakit atau masalah; artinya mengurangi tingkat keparahan, belum tentu menghilangkan sepenuhnya."
+  },
+  "textual": {
+    "src": "03a3c6a56c65",
+    "senses": [
+      "tekstual; berkaitan dengan teks"
+    ],
+    "ex": [
+      "Editor melakukan beberapa perubahan tekstual pada ceritaku.",
+      "Siswa sebaiknya mendukung penafsiran mereka dengan bukti tekstual daripada hanya mengandalkan reaksi pribadi terhadap sebuah novel."
+    ],
+    "col": [
+      "analisis tekstual",
+      "bukti tekstual",
+      "kritik tekstual",
+      "perubahan tekstual"
+    ],
+    "tip": "textual berkaitan dengan teks atau kata-kata tertulis; jangan tertukar dengan textile yang berarti 'tekstil' atau 'kain'."
+  },
+  "semblance": {
+    "src": "f6296b3663c0",
+    "senses": [
+      "tampilan luar; sedikit kesan"
+    ],
+    "ex": [
+      "Aku merapikan bantal-bantal sofa agar ruangan kembali memberi sedikit kesan rapi.",
+      "Setelah banjir parah, pembukaan kembali sekolah dapat membantu masyarakat memperoleh kembali sedikit kesan kehidupan normal selagi infrastruktur penting diperbaiki."
+    ],
+    "col": [
+      "sedikit kesan kenormalan",
+      "kesan keteraturan",
+      "mempertahankan kesan luar"
+    ],
+    "tip": "Sering dipakai dalam frasa a semblance of untuk menyatakan tampilan luar atau sedikit wujud dari suatu keadaan."
+  },
+  "indicative": {
+    "src": "72a0af8ffc01",
+    "senses": [
+      "menandakan; bersifat menunjukkan",
+      "indikatif (modus tata bahasa)"
+    ],
+    "ex": [
+      "Awan gelap ini menandakan badai akan segera datang.",
+      "Meningkatnya permintaan terhadap transportasi umum mungkin menandakan perubahan sikap terhadap kepemilikan mobil di kawasan perkotaan."
+    ],
+    "col": [
+      "menandakan",
+      "angka indikatif",
+      "modus indikatif"
+    ],
+    "tip": "Sering dipakai dalam pola be indicative of yang berarti 'menandakan' atau 'menjadi tanda adanya sesuatu'."
+  },
+  "barometer": {
+    "src": "1c45d4cd168f",
+    "senses": [
+      "barometer; pengukur tekanan udara",
+      "tolok ukur; penanda perubahan"
+    ],
+    "ex": [
+      "Kami memeriksa barometer sebelum berlayar menyeberangi teluk.",
+      "Kepercayaan konsumen sering dianggap sebagai tolok ukur yang berguna bagi kesehatan ekonomi suatu negara secara keseluruhan."
+    ],
+    "col": [
+      "barometer tekanan udara",
+      "tolok ukur opini publik",
+      "tolok ukur ekonomi"
+    ],
+    "tip": "Saat dipakai secara kiasan sebagai tolok ukur suatu keadaan, biasanya diikuti preposisi of, seperti a barometer of."
+  },
+  "authorize": {
+    "src": "27966bea5949",
+    "senses": [
+      "memberi wewenang; menyetujui secara resmi"
+    ],
+    "ex": [
+      "Hanya manajer yang bisa menyetujui pengembalian dana sebesar ini.",
+      "Pemerintah daerah baru boleh menyetujui pembangunan perumahan baru setelah menilai kemungkinan dampaknya terhadap lalu lintas dan layanan publik."
+    ],
+    "col": [
+      "menyetujui pembayaran",
+      "memberi wewenang kepada seseorang untuk bertindak",
+      "memberi izin akses"
+    ],
+    "tip": "Sering dipakai dalam pola authorize someone to do something. Dalam bahasa Inggris UK juga dieja authorise."
+  },
+  "prudent": {
+    "src": "ff1c76b1dad3",
+    "senses": [
+      "bijaksana; berhati-hati; cermat"
+    ],
+    "ex": [
+      "Membawa jaket tambahan terasa bijaksana sebelum kita mendaki gunung.",
+      "Perencanaan keuangan yang bijaksana dapat membantu rumah tangga menghadapi pengeluaran tak terduga selama masa ketidakpastian ekonomi."
+    ],
+    "col": [
+      "keputusan yang bijaksana",
+      "pengelolaan keuangan yang cermat",
+      "bijaksana untuk melakukan sesuatu"
+    ],
+    "tip": "prudent menekankan pertimbangan risiko dan dampak jangka panjang, bukan sekadar takut atau hemat."
+  },
+  "treble": {
+    "src": "164c0ca28e1c",
+    "senses": [
+      "meningkat tiga kali lipat; melipattigakan",
+      "tiga kali lipat; rangkap tiga",
+      "nada tinggi; trebel"
+    ],
+    "ex": [
+      "Tagihan pemanas kami meningkat tiga kali lipat saat cuaca berubah dingin.",
+      "Investasi pada energi terbarukan dapat meningkat tiga kali lipat selama dekade mendatang jika pemerintah memberikan insentif keuangan yang lebih kuat."
+    ],
+    "col": [
+      "membesar tiga kali lipat",
+      "melipattigakan biaya",
+      "kunci G",
+      "trebel dan bas"
+    ],
+    "tip": "treble berarti menjadi tiga kali lipat dari jumlah semula dan lebih umum dipakai dalam bahasa Inggris UK; di US lebih sering dipakai triple."
+  },
+  "cunning": {
+    "src": "cdd97cc52794",
+    "senses": [
+      "licik; cerdik (untuk menipu)",
+      "cerdik; pintar (dalam rancangan)",
+      "kelicikan; tipu daya"
+    ],
+    "ex": [
+      "Rubah yang licik itu menunggu sampai anjingnya tertidur.",
+      "Taktik iklan yang licik dapat membujuk konsumen membeli produk yang tidak mereka butuhkan maupun mampu mereka beli."
+    ],
+    "col": [
+      "rencana yang cerdik",
+      "tipu muslihat yang licik",
+      "taktik yang licik"
+    ],
+    "tip": "Jika dipakai untuk orang, cunning biasanya bernuansa negatif ('licik'), bukan sekadar pintar."
+  },
+  "inlet": {
+    "src": "63303378bbd3",
+    "senses": [
+      "teluk kecil; ceruk perairan",
+      "saluran masuk; lubang masuk"
+    ],
+    "ex": [
+      "Kami mendayung masuk ke sebuah teluk kecil yang tenang dan terlindung tebing.",
+      "Teluk kecil di pesisir menyediakan habitat terlindung bagi spesies laut, tetapi polusi dapat merusak ekosistem yang rapuh ini secara serius."
+    ],
+    "col": [
+      "teluk kecil yang terlindung",
+      "teluk kecil yang sempit",
+      "saluran masuk udara",
+      "saluran masuk air"
+    ],
+    "tip": "Dalam geografi berarti 'teluk kecil'; dalam teknik berarti 'saluran masuk' untuk cairan atau gas, lawan dari outlet."
+  },
+  "flourish": {
+    "src": "219c954e92eb",
+    "senses": [
+      "berkembang pesat; tumbuh subur",
+      "melambaikan dengan mencolok; mengayunkan",
+      "gerakan mencolok; hiasan bergaya"
+    ],
+    "ex": [
+      "Tanaman herba ini tumbuh subur di ambang jendela dapur kami yang hangat dan terkena matahari.",
+      "Usaha kecil lebih mungkin berkembang pesat ketika pemerintah daerah menyediakan tempat usaha yang terjangkau dan transportasi umum yang andal."
+    ],
+    "col": [
+      "berkembang pesat di",
+      "bisnis yang berkembang pesat",
+      "dengan gerakan mencolok"
+    ],
+    "tip": "Saat berarti 'berkembang pesat' atau 'tumbuh subur', flourish adalah kata kerja intransitif dan tidak diikuti objek langsung."
+  },
+  "coarse": {
+    "src": "62aa1c792069",
+    "senses": [
+      "kasar; berbutir kasar",
+      "kasar (ucapan atau perilaku); tidak sopan"
+    ],
+    "ex": [
+      "Wol yang kasar itu membuat leherku gatal sepanjang sore.",
+      "Partikel kasar di udara perkotaan dapat mengiritasi paru-paru dan memperburuk gangguan pernapasan yang sudah ada pada warga yang rentan."
+    ],
+    "col": [
+      "pasir kasar",
+      "kain kasar",
+      "partikel kasar",
+      "bahasa kasar"
+    ],
+    "tip": "coarse dilafalkan sama dengan course, tetapi artinya 'kasar' untuk tekstur, butiran, atau bahasa."
+  },
+  "inverse": {
+    "src": "c22f1fe37b47",
+    "senses": [
+      "terbalik; berbanding terbalik",
+      "kebalikan; invers"
+    ],
+    "ex": [
+      "Waktu luang dan beban kerja kami memiliki hubungan yang berbanding terbalik.",
+      "Penelitian tersebut menemukan hubungan berbanding terbalik antara aktivitas fisik rutin dan tingkat stres yang dilaporkan pekerja kantoran."
+    ],
+    "col": [
+      "hubungan berbanding terbalik",
+      "perbandingan terbalik",
+      "kebalikan dari",
+      "operasi invers"
+    ],
+    "tip": "inverse relationship berarti ketika satu hal meningkat, hal lainnya justru menurun."
+  },
+  "brink": {
+    "src": "5105c1b7789c",
+    "senses": [
+      "ambang; titik kritis",
+      "tepi jurang; pinggir tebing"
+    ],
+    "ex": [
+      "Toko kecil mereka sudah berada di ambang penutupan.",
+      "Kekeringan berkepanjangan telah mendorong beberapa komunitas pedesaan ke ambang krisis pangan yang parah."
+    ],
+    "col": [
+      "di ambang kehancuran",
+      "menyelamatkan dari titik kritis",
+      "mendorong ke ambang krisis"
+    ],
+    "tip": "Frasa on the brink of diikuti kata benda atau verb-ing, biasanya untuk situasi gawat atau krisis."
+  },
+  "solely": {
+    "src": "8d06ab962a9c",
+    "senses": [
+      "semata-mata; hanya"
+    ],
+    "ex": [
+      "Lemari ini digunakan hanya untuk perlengkapan kebersihan.",
+      "Sekolah tidak seharusnya menilai siswa semata-mata berdasarkan hasil ujian, karena keterampilan praktis juga penting."
+    ],
+    "col": [
+      "bertanggung jawab sepenuhnya",
+      "semata-mata berdasarkan",
+      "hanya bergantung pada"
+    ],
+    "tip": "solely menekankan 'hanya' atau 'semata-mata' tanpa melibatkan hal lain, berbeda dengan alone yang berarti 'sendirian'."
+  },
+  "shun": {
+    "src": "21979be1a365",
+    "senses": [
+      "menghindari; menjauhi"
+    ],
+    "ex": [
+      "Tetanggaku menghindari toko yang ramai dan membeli makanan secara daring.",
+      "Sebagian lulusan menjauhi karier di perusahaan besar karena mereka lebih menghargai kemandirian pribadi daripada gaji tinggi."
+    ],
+    "col": [
+      "menghindari publisitas",
+      "menghindari tanggung jawab",
+      "menjauhi pergaulan"
+    ],
+    "tip": "Kata kerja transitif yang langsung diikuti objek; bentuk lampau dan partisipnya adalah shunned."
+  },
+  "nomination": {
+    "src": "319a2554f351",
+    "senses": [
+      "nominasi; pencalonan"
+    ],
+    "ex": [
+      "Pencalonannya untuk penghargaan guru itu mengejutkan semua orang.",
+      "Proses pencalonan yang transparan dapat membantu memastikan bahwa calon pemimpin mewakili kepentingan masyarakat luas."
+    ],
+    "col": [
+      "menerima nominasi",
+      "nominasi untuk penghargaan",
+      "proses pencalonan",
+      "mengajukan nominasi"
+    ],
+    "tip": "nomination berarti pengusulan atau pencalonan, sedangkan pengangkatan resmi pada suatu jabatan memakai appointment."
+  },
+  "insofar": {
+    "src": "a4940cb65391",
+    "senses": [
+      "sejauh; sepanjang"
+    ],
+    "ex": [
+      "Aku akan membantu sejauh jadwalku yang padat memungkinkan.",
+      "Pembelajaran daring efektif sejauh siswa memiliki akses internet yang andal dan menerima dukungan yang memadai dari guru."
+    ],
+    "col": [
+      "sejauh mungkin",
+      "sejauh hal itu memengaruhi",
+      "sejauh yang kita ketahui"
+    ],
+    "tip": "Hampir selalu dipakai dalam frasa formal insofar as yang diikuti klausa."
+  },
+  "molest": {
+    "src": "655f7694f519",
+    "senses": [
+      "mencabuli; melecehkan secara seksual",
+      "mengganggu; menyerang (pemakaian lama)"
+    ],
+    "ex": [
+      "Klub itu melarang siapa pun yang mencoba melecehkan tamu secara seksual.",
+      "Otoritas transportasi umum sebaiknya menyediakan prosedur pelaporan yang jelas bagi penumpang yang menjadi sasaran pelaku pencabulan."
+    ],
+    "col": [
+      "mencabuli seseorang",
+      "melecehkan secara seksual"
+    ],
+    "tip": "Dalam bahasa Inggris modern, molest hampir selalu merujuk pada pencabulan atau pelecehan seksual, jangan dipakai untuk sekadar mengganggu.",
+    "note": "Kata sensitif yang berkaitan dengan pelecehan atau kekerasan seksual; dalam pemakaian modern bukan berarti 'mengganggu' biasa."
+  },
+  "subdivide": {
+    "src": "3b33ebe41a74",
+    "senses": [
+      "membagi lagi; memecah lebih kecil"
+    ],
+    "ex": [
+      "Kami membagi lagi laci itu dengan sekat kayu kecil.",
+      "Peneliti sering membagi lagi peserta survei ke dalam kelompok usia untuk mengidentifikasi perbedaan sikap terhadap transportasi umum."
+    ],
+    "col": [
+      "membagi lagi ke dalam kelompok",
+      "memecah lahan",
+      "membagi lagi suatu kategori"
+    ],
+    "tip": "Sering dipakai dalam pola subdivide A into B yang berarti 'membagi A lebih lanjut menjadi B'."
+  },
   "integral": {
     "src": "db2ebe1d0b09",
     "senses": [
