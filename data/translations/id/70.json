@@ -114,7 +114,7 @@
     ],
     "col": [
       "pabrik bir setempat",
-      "pabrik bir rumahan",
+      "pabrik bir kecil independen",
       "tur pabrik bir"
     ],
     "tip": "Brewery adalah tempat membuat bir, sedangkan tempat membuat anggur (wine) disebut winery."
@@ -292,7 +292,7 @@
   "radial": {
     "src": "b42319a19ae5",
     "senses": [
-      "radial; menjari; memancar dari pusat"
+      "radial; memancar dari pusat"
     ],
     "ex": [
       "Jari-jari roda yang tersusun memancar dari pusat itu berkilau kena matahari sore.",
@@ -1379,7 +1379,7 @@
   "infinitesimal": {
     "src": "07633ff07994",
     "senses": [
-      "sangat kecil; amat sangat kecil",
+      "sangat kecil; teramat kecil",
       "infinitesimal (besaran matematika)"
     ],
     "ex": [
@@ -1476,7 +1476,7 @@
   "raucous": {
     "src": "af1fa48ec505",
     "senses": [
-      "riuh; bising; parau (suara)"
+      "riuh; bising; kasar (suara)"
     ],
     "ex": [
       "Gelak tawa riuh dari dapur membangunkan kucing yang sedang tidur.",
@@ -1485,7 +1485,7 @@
     "col": [
       "gelak tawa yang riuh",
       "kerumunan yang gaduh",
-      "suara yang parau dan kasar"
+      "suara yang keras dan kasar"
     ],
     "tip": "Menekankan bunyi yang keras, kasar, dan tidak enak didengar. Tidak sama dengan hoarse, yang berarti 'serak'."
   },

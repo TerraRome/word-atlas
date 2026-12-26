@@ -179,7 +179,7 @@
       "nuansa; perbedaan halus"
     ],
     "ex": [
-      "Senyumnya memberi sedikit kesan jenaka pada permintaan maaf itu.",
+      "Senyumnya memberi nuansa jenaka pada permintaan maaf itu.",
       "Pembelajar bahasa memerlukan pengetahuan budaya untuk mengenali nuansa yang mungkin tidak dijelaskan sepenuhnya oleh kamus."
     ],
     "col": [
@@ -441,16 +441,16 @@
   "exceedingly": {
     "src": "ba87f5ba22f7",
     "senses": [
-      "amat sangat; luar biasa"
+      "teramat; luar biasa"
     ],
     "ex": [
       "Toko roti kecil itu luar biasa ramai pada Sabtu pagi.",
-      "Menyediakan transportasi umum yang andal di daerah berpenduduk jarang bisa amat sangat mahal bagi pemerintah daerah."
+      "Menyediakan transportasi umum yang andal di daerah berpenduduk jarang bisa teramat mahal bagi pemerintah daerah."
     ],
     "col": [
-      "amat sangat sulit",
-      "amat sangat langka",
-      "amat sangat mahal"
+      "teramat sulit",
+      "teramat langka",
+      "teramat mahal"
     ],
     "tip": "Lebih formal daripada very dan biasanya menerangkan kata sifat atau kata keterangan: exceedingly difficult."
   },
@@ -702,7 +702,7 @@
       "mencegah kenakalan",
       "tunggakan pinjaman"
     ],
-    "tip": "Sering muncul dalam juvenile delinquency ('kenakalan remaja'). Tidak dipakai untuk kesalahan kecil biasa."
+    "tip": "Sering muncul dalam juvenile delinquency ('kenakalan remaja'). Dalam konteks keuangan, delinquency berarti keterlambatan membayar utang."
   },
   "barge": {
     "src": "513dc41d6a07",
@@ -1434,7 +1434,7 @@
     ],
     "col": [
       "sebagai pengakuan atau ucapan terima kasih atas",
-      "konfirmasi tanda terima",
+      "konfirmasi penerimaan",
       "pengakuan terbuka",
       "ucapan terima kasih atas dukungan"
     ],

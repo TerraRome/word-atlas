@@ -74,7 +74,7 @@
     ],
     "ex": [
       "Kami memadamkan api unggun sebelum masuk ke tenda.",
-      "Pengangguran berkepanjangan dapat memupuskan harapan kaum muda untuk mandiri secara finansial dan memperoleh tempat tinggal yang layak dan tetap."
+      "Pengangguran berkepanjangan dapat memupuskan harapan kaum muda untuk mandiri secara finansial dan memperoleh tempat tinggal yang tetap."
     ],
     "col": [
       "memadamkan kebakaran",
@@ -234,7 +234,7 @@
   "peasant": {
     "src": "cf9ebc16bae8",
     "senses": [
-      "petani kecil; petani penggarap"
+      "petani kecil; petani gurem"
     ],
     "ex": [
       "Lukisan itu menggambarkan seorang petani kecil yang membawa pulang sayuran.",
@@ -425,7 +425,7 @@
       "beban; hal yang merugikan"
     ],
     "ex": [
-      "Asuransi kami menanggung tanggung jawab hukum atas kerusakan pada rumah tetangga.",
+      "Asuransi kami mencakup tanggung jawab hukum atas kerusakan pada rumah tetangga.",
       "Aturan yang jelas tentang tanggung jawab hukum mendorong perusahaan untuk lebih bertanggung jawab atas keamanan produk mereka."
     ],
     "col": [
@@ -1116,7 +1116,7 @@
   "oppression": {
     "src": "e3d1e5b87816",
     "senses": [
-      "penindasan; penekanan"
+      "penindasan"
     ],
     "ex": [
       "Kakek dan neneknya bercerita tentang kehidupan di bawah penindasan.",
