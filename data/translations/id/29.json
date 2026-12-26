@@ -520,6 +520,358 @@
     ],
     "tip": "discovery berarti menemukan sesuatu yang sebenarnya sudah ada, sedangkan invention berarti menciptakan sesuatu yang baru."
   },
+  "process": {
+    "src": "343aa0851da5",
+    "senses": [
+      "proses; prosedur",
+      "memproses; mengolah"
+    ],
+    "ex": [
+      "Membuat roti adalah proses yang lambat, tapi aku menikmatinya.",
+      "Proses pendaftaran harus transparan agar semua kandidat memiliki kesempatan yang sama untuk berpartisipasi."
+    ],
+    "col": [
+      "proses yang bertahap",
+      "dalam proses",
+      "memproses data",
+      "makanan olahan"
+    ],
+    "tip": "Frasa in the process of diikuti kata benda atau kata kerja berakhiran -ing."
+  },
+  "entertainment": {
+    "src": "6888b7a3f90e",
+    "senses": [
+      "hiburan"
+    ],
+    "ex": [
+      "Hotel itu menyediakan hiburan langsung di tepi kolam renang setiap malam.",
+      "Fasilitas hiburan yang terjangkau dapat meningkatkan kualitas hidup perkotaan dengan memberi warga kesempatan untuk bersantai dan bersosialisasi."
+    ],
+    "col": [
+      "hiburan langsung",
+      "industri hiburan",
+      "hiburan keluarga",
+      "suatu bentuk hiburan"
+    ],
+    "tip": "Biasanya tidak dapat dihitung; untuk menyatakan 'menyediakan hiburan', gunakan provide entertainment."
+  },
+  "wonder": {
+    "src": "096b741bf729",
+    "senses": [
+      "bertanya-tanya; ingin tahu",
+      "rasa kagum; ketakjuban",
+      "keajaiban"
+    ],
+    "ex": [
+      "Aku bertanya-tanya kenapa kucing itu terus memperhatikan lemari itu.",
+      "Banyak orang tua bertanya-tanya apakah pelajaran daring dapat memberikan manfaat sosial yang sama seperti pembelajaran di kelas."
+    ],
+    "col": [
+      "bertanya-tanya apakah",
+      "bertanya-tanya tentang",
+      "dengan penuh kekaguman",
+      "keajaiban alam"
+    ],
+    "tip": "Saat diikuti klausa kata tanya (seperti why atau whether), gunakan susunan kalimat pernyataan, bukan kalimat tanya."
+  },
+  "addition": {
+    "src": "2818a22b4307",
+    "senses": [
+      "penambahan",
+      "penjumlahan",
+      "tambahan"
+    ],
+    "ex": [
+      "Penambahan lemon segar membuat supnya jadi lezat.",
+      "Penambahan jalur sepeda dapat membuat transportasi perkotaan lebih aman dan mendorong warga berolahraga secara teratur."
+    ],
+    "col": [
+      "selain",
+      "penambahan",
+      "tambahan yang disambut baik",
+      "penjumlahan sederhana"
+    ],
+    "tip": "in addition dipakai sebagai kata hubung ('selain itu'), sedangkan in addition to diikuti kata benda atau kata kerja berakhiran -ing."
+  },
+  "deliver": {
+    "src": "8159e5ceb79e",
+    "senses": [
+      "mengantarkan; mengirimkan",
+      "menyampaikan (pidato atau presentasi)",
+      "mewujudkan; memenuhi (janji)"
+    ],
+    "ex": [
+      "Toko roti itu mengantarkan roti hangat ke depan pintu rumah kami setiap pagi.",
+      "Proyek transportasi umum harus mewujudkan manfaat yang jelas bagi warga setempat agar investasi besar tersebut dapat dibenarkan."
+    ],
+    "col": [
+      "mengantarkan paket",
+      "menyampaikan pidato",
+      "memberikan hasil",
+      "menepati janji"
+    ],
+    "tip": "Untuk arti 'mengantarkan', gunakan pola deliver something to someone; untuk 'menepati janji', gunakan deliver on."
+  },
+  "dusty": {
+    "src": "eaaeb4c7e264",
+    "senses": [
+      "berdebu"
+    ],
+    "ex": [
+      "Aku mengelap rak yang berdebu itu dengan kain lembap.",
+      "Pekerja di lingkungan yang berdebu membutuhkan alat pelindung yang sesuai untuk mengurangi risiko terkena penyakit pernapasan."
+    ],
+    "col": [
+      "jalan yang berdebu",
+      "rak yang berdebu",
+      "lingkungan yang berdebu"
+    ],
+    "tip": "dusty adalah kata sifat yang berarti 'berdebu', sedangkan dust sebagai kata kerja bisa berarti 'membersihkan debu'."
+  },
+  "frozen": {
+    "src": "224ecd628c2e",
+    "senses": [
+      "membeku; beku",
+      "beku (disimpan dalam suhu rendah)",
+      "kedinginan sekali; kaku kedinginan"
+    ],
+    "ex": [
+      "Genangan air yang membeku retak di bawah sepatu botku pagi ini.",
+      "Sayuran beku dapat membantu rumah tangga mengurangi limbah makanan karena dapat bertahan jauh lebih lama dibandingkan hasil bumi segar."
+    ],
+    "col": [
+      "danau yang membeku",
+      "makanan beku",
+      "beku sepenuhnya",
+      "terpaku karena ketakutan"
+    ],
+    "tip": "frozen juga merupakan bentuk past participle dari freeze, sedangkan bentuk lampaunya adalah froze."
+  },
+  "occur": {
+    "src": "4456b9fa0529",
+    "senses": [
+      "terjadi",
+      "ada; terdapat",
+      "terlintas (di pikiran)"
+    ],
+    "ex": [
+      "Pemadaman listrik sering terjadi di sini selama badai musim dingin yang lebat.",
+      "Kecelakaan lalu lintas lebih mungkin terjadi ketika pengemudi lelah atau teralihkan oleh ponsel."
+    ],
+    "col": [
+      "terdapat secara alami",
+      "sering terjadi",
+      "terlintas di pikiran seseorang"
+    ],
+    "tip": "occur tidak dipakai dalam bentuk pasif. Perhatikan penggandaan huruf r pada occurred dan occurring."
+  },
+  "rafting": {
+    "src": "c678f1b1491f",
+    "senses": [
+      "arung jeram"
+    ],
+    "ex": [
+      "Kami pergi arung jeram menyusuri sungai pegunungan akhir pekan lalu.",
+      "Arung jeram dapat mendukung pariwisata pedesaan, tetapi operator harus menyediakan perlengkapan keselamatan dan melindungi habitat sungai."
+    ],
+    "col": [
+      "pergi arung jeram",
+      "arung jeram di sungai berarus deras",
+      "perjalanan arung jeram"
+    ],
+    "tip": "Untuk kegiatan olahraganya, biasa dipakai frasa go rafting; kata dasarnya raft berarti 'rakit'."
+  },
+  "merry": {
+    "src": "ee98b1829f1d",
+    "senses": [
+      "riang; gembira"
+    ],
+    "ex": [
+      "Tawa riang mereka memenuhi dapur saat mereka memanggang kue.",
+      "Festival komunitas menciptakan suasana yang gembira sehingga mendorong warga dari berbagai usia untuk berinteraksi dan menjalin persahabatan."
+    ],
+    "col": [
+      "tawa yang riang",
+      "kerumunan yang gembira",
+      "bersuka ria"
+    ],
+    "tip": "Sering dipakai untuk menggambarkan suasana perayaan; ungkapan make merry berarti 'bersuka ria'."
+  },
+  "inform": {
+    "src": "36df939a23f2",
+    "senses": [
+      "memberi tahu; menginformasikan",
+      "mendasari; memengaruhi (keputusan atau kebijakan)"
+    ],
+    "ex": [
+      "Tolong beri tahu resepsionis kalau kamu kehilangan kuncimu.",
+      "Penelitian yang andal sebaiknya mendasari keputusan pemerintah tentang cara mengalokasikan dana untuk layanan kesehatan masyarakat."
+    ],
+    "col": [
+      "memberi tahu seseorang tentang sesuatu",
+      "terus memberi kabar terbaru kepada seseorang",
+      "mendasari kebijakan"
+    ],
+    "tip": "Untuk menyatakan 'memberi tahu seseorang tentang sesuatu', gunakan pola inform someone of/about something."
+  },
+  "eyebrow": {
+    "src": "94b0672ad996",
+    "senses": [
+      "alis"
+    ],
+    "ex": [
+      "Dia mengangkat satu alisnya saat melihat kue yang sangat besar itu.",
+      "Gerakan wajah, seperti mengangkat alis, dapat menyampaikan rasa terkejut tanpa bergantung pada bahasa lisan."
+    ],
+    "col": [
+      "mengangkat alis",
+      "alis tebal",
+      "alis melengkung"
+    ],
+    "tip": "Jangan tertukar dengan eyelash: eyebrow berarti 'alis', sedangkan eyelash berarti 'bulu mata'."
+  },
+  "discount": {
+    "src": "f63ab9e7d965",
+    "senses": [
+      "diskon; potongan harga",
+      "memberi diskon; mendiskon",
+      "mengabaikan; mengesampingkan"
+    ],
+    "ex": [
+      "Toko itu menawarkan diskon untuk mantel musim dingin.",
+      "Potongan harga transportasi umum dapat mendorong lebih banyak komuter untuk meninggalkan mobil mereka di rumah."
+    ],
+    "col": [
+      "menawarkan diskon",
+      "dengan harga diskon",
+      "mengesampingkan kemungkinan"
+    ],
+    "tip": "Sebagai kata benda, tekanan suara ada di suku kata pertama (/ˈdɪskaʊnt/); sebagai kata kerja, biasanya di suku kata kedua (/dɪsˈkaʊnt/)."
+  },
+  "ghost": {
+    "src": "cf321e5d5bc7",
+    "senses": [
+      "hantu; arwah",
+      "sedikit tanda; jejak samar"
+    ],
+    "ex": [
+      "Sepupu kecilku berdandan seperti hantu untuk pesta itu.",
+      "Cerita hantu setempat dapat menarik wisatawan sekaligus menunjukkan cara masyarakat menafsirkan sejarah dan tradisi budaya mereka."
+    ],
+    "col": [
+      "cerita hantu",
+      "kota mati",
+      "senyuman tipis",
+      "melihat hantu"
+    ],
+    "tip": "Ungkapan a ghost of a smile berarti 'senyuman yang sangat tipis atau samar'."
+  },
+  "hire": {
+    "src": "ef33e3026dc5",
+    "senses": [
+      "mempekerjakan; merekrut",
+      "menyewa",
+      "penyewaan; sewa"
+    ],
+    "ex": [
+      "Kami menyewa mobil van untuk memindahkan perabotan kami.",
+      "Perusahaan yang mempekerjakan tenaga kerja lokal dapat memperkuat perekonomian daerah dan mengurangi kebutuhan perjalanan pulang-pergi jarak jauh."
+    ],
+    "col": [
+      "merekrut staf",
+      "menyewa mobil",
+      "untuk disewakan",
+      "penyewaan mobil"
+    ],
+    "tip": "Untuk arti 'menyewa' (seperti mobil), bahasa Inggris UK biasa memakai hire, sedangkan US lebih sering memakai rent."
+  },
+  "unemployed": {
+    "src": "05636b2ed3e5",
+    "senses": [
+      "menganggur; tidak bekerja"
+    ],
+    "ex": [
+      "Tetanggaku sudah menganggur sejak pabrik itu tutup.",
+      "Menyediakan pelatihan yang terjangkau bagi orang dewasa yang menganggur dapat membantu mereka mengembangkan keterampilan yang sesuai dengan perubahan kebutuhan pasar kerja."
+    ],
+    "col": [
+      "menjadi pengangguran",
+      "pekerja yang menganggur",
+      "pengangguran jangka panjang"
+    ],
+    "tip": "the unemployed mengacu pada kelompok pengangguran secara keseluruhan, sehingga selalu diikuti kata kerja jamak (seperti are)."
+  },
+  "positive": {
+    "src": "fcb2b07b5f49",
+    "senses": [
+      "positif; optimistis",
+      "yakin; pasti",
+      "positif (hasil tes atau bilangan)"
+    ],
+    "ex": [
+      "Dia tetap optimistis meskipun hujan merusak piknik kami.",
+      "Interaksi rutin dengan alam dapat memberikan dampak positif bagi perkembangan emosional dan kesejahteraan anak secara keseluruhan."
+    ],
+    "col": [
+      "sikap positif",
+      "dampak positif",
+      "hasil positif"
+    ],
+    "tip": "Dalam tes medis, positive berarti kondisi yang diuji terdeteksi ada, jadi tidak selalu berarti kabar baik."
+  },
+  "drummer": {
+    "src": "f689afaf0dd2",
+    "senses": [
+      "penabuh drum; pemain drum"
+    ],
+    "ex": [
+      "Penabuh drum itu mengetukkan kedua stiknya sebelum lagu dimulai.",
+      "Penabuh drum yang terampil membantu para musisi menjaga ritme yang stabil, yang sangat penting untuk pertunjukan langsung yang padu."
+    ],
+    "col": [
+      "penabuh drum yang terampil",
+      "penabuh drum jaz",
+      "penabuh drum band tersebut"
+    ],
+    "tip": "drummer dibentuk dari drum ditambah akhiran -er; perhatikan huruf m yang digandakan."
+  },
+  "divide": {
+    "src": "eab9e5f6dd46",
+    "senses": [
+      "membagi; memisahkan",
+      "membagi (matematika)",
+      "kesenjangan; perbedaan tajam"
+    ],
+    "ex": [
+      "Ayo kita bagi kue ini menjadi beberapa potong sebelum semua orang datang.",
+      "Akses yang tidak merata terhadap layanan internet yang andal dapat memperdalam kesenjangan digital antara masyarakat perkotaan dan pedesaan."
+    ],
+    "col": [
+      "membagi menjadi beberapa kelompok",
+      "membagi rata",
+      "membagi dengan",
+      "kesenjangan digital"
+    ],
+    "tip": "Gunakan divide into untuk arti 'membagi menjadi' dan divide by untuk operasi pembagian ('dibagi dengan')."
+  },
+  "recognise": {
+    "src": "e809b7b8609e",
+    "senses": [
+      "mengenali",
+      "menyadari; mengakui",
+      "mengakui secara resmi; menghargai"
+    ],
+    "ex": [
+      "Aku langsung mengenali kakak laki-lakimu, meskipun potongan rambutnya baru.",
+      "Sekolah semakin menyadari bahwa aktivitas fisik yang teratur dapat meningkatkan kesehatan sekaligus prestasi akademik siswa."
+    ],
+    "col": [
+      "mengenali wajah",
+      "menyadari pentingnya",
+      "mengakui secara resmi"
+    ],
+    "tip": "Ejaan recognise umum dipakai dalam bahasa Inggris UK, sedangkan bahasa Inggris US menggunakan recognize."
+  },
   "upper": {
     "src": "e8310caf6830",
     "senses": [
@@ -1219,5 +1571,178 @@
       "bilangan negatif"
     ],
     "tip": "Dalam tes medis, hasil negative berarti zat atau penyakit tidak terdeteksi, bukan berarti hasilnya buruk."
+  },
+  "consumer": {
+    "src": "bace651ffe21",
+    "senses": [
+      "konsumen"
+    ],
+    "ex": [
+      "Sebagai konsumen, aku selalu membandingkan harga sebelum membeli.",
+      "Pemerintah sebaiknya melindungi konsumen dengan mewajibkan perusahaan memberikan informasi yang akurat tentang produk mereka."
+    ],
+    "col": [
+      "hak konsumen",
+      "permintaan konsumen",
+      "barang konsumsi",
+      "perlindungan konsumen"
+    ],
+    "tip": "consumer menekankan peran sebagai pemakai barang atau jasa, sedangkan customer menekankan hubungan transaksi dengan penjual."
+  },
+  "marriage": {
+    "src": "e3acad82aba7",
+    "senses": [
+      "pernikahan; perkawinan",
+      "perpaduan; kombinasi yang serasi"
+    ],
+    "ex": [
+      "Pernikahan mereka makin kuat seiring mereka belajar saling mendengarkan.",
+      "Perubahan sikap terhadap pernikahan telah memengaruhi struktur rumah tangga dan permintaan perumahan di banyak masyarakat."
+    ],
+    "col": [
+      "pernikahan yang bahagia",
+      "akta nikah",
+      "upacara pernikahan",
+      "pernikahan dengan seseorang"
+    ],
+    "tip": "marriage merujuk pada hubungan pernikahan, sedangkan wedding merujuk pada acara resepsi atau upacara pernikahannya."
+  },
+  "tournament": {
+    "src": "96a6a518fae2",
+    "senses": [
+      "turnamen; kejuaraan"
+    ],
+    "ex": [
+      "Turnamen tenis sekolah kami mulai Sabtu pagi depan.",
+      "Menjadi tuan rumah turnamen internasional dapat mendorong pariwisata, tetapi merawat fasilitas olahraga setelahnya bisa memakan biaya besar."
+    ],
+    "col": [
+      "menyelenggarakan turnamen",
+      "mengikuti turnamen",
+      "memenangkan turnamen",
+      "turnamen tenis"
+    ],
+    "tip": "tournament biasanya terdiri atas beberapa pertandingan, sedangkan satu pertandingan tunggal umumnya disebut match atau game."
+  },
+  "pregnant": {
+    "src": "75b6d2fe1b7c",
+    "senses": [
+      "hamil; mengandung"
+    ],
+    "ex": [
+      "Sepupuku sedang hamil dan diperkirakan melahirkan bulan Juni.",
+      "Layanan kesehatan yang mudah diakses membantu ibu hamil mendapatkan pemeriksaan rutin dan saran yang tepercaya sepanjang kehamilan."
+    ],
+    "col": [
+      "hamil",
+      "ibu hamil",
+      "hamil tua"
+    ],
+    "tip": "Untuk menyatakan usia kehamilan, gunakan pola seperti six months pregnant yang berarti 'hamil enam bulan'."
+  },
+  "mat": {
+    "src": "75b6248fd029",
+    "senses": [
+      "alas; keset; tikar",
+      "mengusutkan; menggumpalkan (rambut atau serat)"
+    ],
+    "ex": [
+      "Tolong bersihkan sepatumu di keset sebelum masuk.",
+      "Meletakkan alas karet di dekat setiap pintu masuk dapat membantu mencegah orang terpeleset di gedung publik yang ramai."
+    ],
+    "col": [
+      "matras yoga",
+      "alas karet",
+      "keset kamar mandi",
+      "matras olahraga"
+    ],
+    "tip": "mat biasanya berupa alas kecil untuk fungsi tertentu, berbeda dengan carpet yang menutupi sebagian besar atau seluruh lantai."
+  },
+  "press": {
+    "src": "85fb8ca85ddd",
+    "senses": [
+      "menekan",
+      "pers; media massa",
+      "mendesak; menekan (seseorang)"
+    ],
+    "ex": [
+      "Tekan tombol ini untuk membuka pintu garasi.",
+      "Pers yang bebas membantu warga memahami urusan publik dan menuntut pertanggungjawaban pihak yang berkuasa."
+    ],
+    "col": [
+      "menekan tombol",
+      "kebebasan pers",
+      "konferensi pers",
+      "mendesak perubahan"
+    ],
+    "tip": "Untuk arti 'pers', kata ini biasanya dipakai dalam bentuk the press. Untuk menekan tombol, gunakan press, bukan push down."
+  },
+  "persuade": {
+    "src": "9a2559973635",
+    "senses": [
+      "membujuk; meyakinkan (untuk melakukan sesuatu)",
+      "meyakinkan; membuat percaya"
+    ],
+    "ex": [
+      "Aku membujuk adikku untuk ikut kelompok jalan kaki kami.",
+      "Kampanye kesehatan masyarakat dapat meyakinkan orang untuk menerapkan kebiasaan yang lebih sehat dengan menjelaskan manfaatnya dalam bahasa yang mudah dipahami."
+    ],
+    "col": [
+      "membujuk seseorang melakukan sesuatu",
+      "meyakinkan seseorang tentang sesuatu",
+      "sulit dibujuk"
+    ],
+    "tip": "Pola persuade someone to do something menekankan bahwa bujukan itu berhasil, bukan sekadar memberi saran."
+  },
+  "racing": {
+    "src": "3aa348c2a6da",
+    "senses": [
+      "balap; olahraga balap",
+      "balap; untuk balapan"
+    ],
+    "ex": [
+      "Sepupuku suka menonton balap sepeda pada sore akhir pekan.",
+      "Olahraga balap bermotor profesional mendorong inovasi teknologi, tetapi dampaknya terhadap lingkungan masih menjadi perdebatan."
+    ],
+    "col": [
+      "pacuan kuda",
+      "olahraga balap bermotor",
+      "mobil balap",
+      "sepeda balap"
+    ],
+    "tip": "Sebagai nama cabang olahraga, racing biasanya tidak dapat dihitung; untuk satu pertandingan balap, gunakan a race."
+  },
+  "lavatory": {
+    "src": "09f1ae39ff25",
+    "senses": [
+      "toilet; kamar kecil"
+    ],
+    "ex": [
+      "Toiletnya tepat setelah ruang tunggu.",
+      "Setiap gerbong penumpang sebaiknya dilengkapi toilet yang mudah diakses oleh penumpang dengan keterbatasan mobilitas."
+    ],
+    "col": [
+      "toilet umum",
+      "pintu toilet",
+      "fasilitas toilet"
+    ],
+    "tip": "lavatory terdengar lebih formal dan lebih sering dipakai dalam bahasa Inggris Britania; sehari-hari lebih umum memakai toilet."
+  },
+  "bomb": {
+    "src": "bd3d53afaa20",
+    "senses": [
+      "bom",
+      "mengebom; membom"
+    ],
+    "ex": [
+      "Museum itu memajang selongsong bom kosong di balik kaca.",
+      "Proyek konstruksi dapat tertunda ketika pekerja menemukan bom yang belum meledak peninggalan konflik masa lalu."
+    ],
+    "col": [
+      "bom yang belum meledak",
+      "menjinakkan bom",
+      "tim penjinak bom"
+    ],
+    "tip": "Huruf b di akhir kata bomb tidak dilafalkan. Bentuk bombing berarti 'pengeboman' atau 'serangan bom'."
   }
 }
